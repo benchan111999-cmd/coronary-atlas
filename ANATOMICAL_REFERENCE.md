@@ -21,3 +21,7 @@ Cavity audit (exploratory, not a clinical test): [{"id":"S1","cavities":[{"id":"
 UI: reference layers default OFF, separate switches for cavities/Ao, LAD–PDA ribbon, mismatch. Bilateral anatomy study enables cavities/ribbon, all branches, segment mode and RAO10/CRA40 + LAO40/CRA30. WebGL renders translucent surfaces, Canvas projects triangle silhouettes; all overlays remain schematic and rotate with views. Reset restores baseline view and switches off anatomy. Real browser and clinical review pending. Original centerlines and eight branch geometries unchanged, GLBs unchanged, main unchanged.
 
 Clinical anatomy: LAD and PDA run along interventricular grooves, RCA and LCx along AV grooves: https://pmc.ncbi.nlm.nih.gov/articles/PMC11242126/ ; https://academic.oup.com/cardiovascres/article/109/2/204/2196618 . These references support anatomy, not this registration.
+
+
+## Revision 0.2.4.1-dev
+See [MYOCARDIAL_REFERENCE.md](MYOCARDIAL_REFERENCE.md) for revised correspondence, wall meshes, residuals and containment. The report above describes the previous fit.

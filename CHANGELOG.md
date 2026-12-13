@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.4.1-dev — 2026-12-14
+- Add ventricular and atrial wall references, groove/ostial proxies and revised RCA landmark fit.
+- Record residuals and exploratory containment. Coronary geometry unchanged.
+
 ## v0.2.4.0-dev — 2026-12-14
 - Add optional BodyParts3D ventricular cavity and ascending aorta reference, LAD–PDA schematic ribbon and fit residual overlay.
 - Add bilateral anatomy study shortcut, preserve default coronary view and Reset.
