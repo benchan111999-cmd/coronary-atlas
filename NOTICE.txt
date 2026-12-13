@@ -21,3 +21,5 @@ Additional BodyParts3D 4.0 branch geometry (Conus*, RV1*, S1*, S2*) extracted fr
 PS1* and PS2*: derived from BodyParts3D 4.0 OBJ FJ2735 and FJ2736, donor parent FJ2692, via https://github.com/jixiangying/anatomy . BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japan; adapted geometry and embedded records retain the same license. See POSTERIOR_SEPTALS.md.
 
 S3*: BodyParts3D 4.0 FJ2732, via https://github.com/jixiangying/anatomy ; BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japan; adapted geometry and embedded records retain same license. See ADDITIONAL_SEPTALS.md.
+
+Anatomical reference meshes FJ2422/FJ2423/FJ3413 and donor-derived landmark curves from BodyParts3D 4.0, © The Database Center for Life Science, CC BY-SA 2.1 Japan, via https://github.com/jixiangying/anatomy . Modified geometry retains same license; see ANATOMICAL_REFERENCE.md and anatomy-reference.json. Not matched patient anatomy.

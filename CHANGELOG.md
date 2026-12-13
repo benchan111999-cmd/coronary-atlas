@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.4.0-dev — 2026-12-14
+- Add optional BodyParts3D ventricular cavity and ascending aorta reference, LAD–PDA schematic ribbon and fit residual overlay.
+- Add bilateral anatomy study shortcut, preserve default coronary view and Reset.
+- Record similarity fit residuals and exploratory cavity checks. Registration is not clinically validated; no coronary geometry changed.
+
 ## v0.2.3.5-dev — 2026-12-14
 - Recover distal S3* from FJ2732 using root-seeded geodesic extraction; add to the existing LCA roadmap.
 - Add bilingual notes on first major septal, LAD segmentation and conduction-system blood supply; no invented nodal or proximal branches.

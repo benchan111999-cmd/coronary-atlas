@@ -73,3 +73,8 @@ Added PS1* and PS2* as right-PDA posterior septal composites. See [POSTERIOR_SEP
 ## v0.2.3.5-dev
 
 Recovered distal S3* by contact-seeded mesh extraction. See [ADDITIONAL_SEPTALS.md](ADDITIONAL_SEPTALS.md) for source audit and screened branches. True proximal first septal and nodal arteries remain absent.
+
+
+## v0.2.4.0-dev
+
+Optional anatomical reference layer added. See [ANATOMICAL_REFERENCE.md](ANATOMICAL_REFERENCE.md). Existing side-branch geometry unchanged; registration mismatch is substantial and not clinical validation.
