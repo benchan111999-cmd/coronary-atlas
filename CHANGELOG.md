@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.5.0-dev — 2026-12-14
+- Add separate same-atlas BodyParts3D native coronary and cardiac anatomy module with 16 coronary meshes and 6 cardiac structures.
+- Add bilingual two-way navigation; preserve cohort roadmap geometry and interaction.
+- Native surface/centreline evidence and cavity audit; no forced fusion or invented branches.
+
 ## 0.2.4.1-dev — 2026-12-14
 - Add ventricular and atrial wall references, groove/ostial proxies and revised RCA landmark fit.
 - Record residuals and exploratory containment. Coronary geometry unchanged.
