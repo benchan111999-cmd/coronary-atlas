@@ -53,3 +53,8 @@ Method: weld vertices on 0.01-unit grid, extract approximate centerline by centr
 References: https://github.com/olivercase/body_parts_3d_api (FJ mesh name cross-reference and licensing); https://pmc.ncbi.nlm.nih.gov/articles/PMC4404747/ (septal branch anatomy); https://pubmed.ncbi.nlm.nih.gov/18024438/ (nodal artery variation); https://doi.org/10.1038/s41598-023-44633-2 (RCA branch research; repository's academic-only code not imported). New candidate dataset https://doi.org/10.5281/zenodo.23243094 (CCTA rooted graphs, CC BY-NC 4.0; 514 MB centerlines, not yet downloaded or anatomically classified).
 
 The manifest is the source of truth. HTML embeds the same four transformed paths and AM; both script bodies compile. Numerical junction and geometry checks are recorded in manifest. Real browser/WebGL and clinical appearance have not yet been verified for this revision. Do not merge to main yet.
+
+
+## v0.2.3.2-dev — First-load visibility fix
+
+Atlas-derived side branches now default to visible, including after Reset, in both languages. The composite warning is synchronized on initial load and history restoration; the checkbox remains available to hide the layer. This changes the default from opt-in to opt-out for teaching preview only. All five geometries, source attributions, baseline centerlines and GLBs remain unchanged. Use an exact commit URL for preview acceptance because branch-based third-party previews can be cached. The original report of an absent control on first load could not be independently reproduced in the live browser.

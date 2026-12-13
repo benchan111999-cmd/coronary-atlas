@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.3.2-dev — 2026-12-14
+- Show atlas-derived side branches by default on first load and reset in both languages, with composite warning immediately visible. Users can still hide the layer.
+- Synchronize checkbox and model on initialization and browser history restoration.
+- Use commit-specific preview URLs during acceptance to avoid stale branch previews. No geometry changes.
+
 ## v0.2.3.1-dev — 2026-12-14
 - Add BodyParts3D mesh-derived Conus*, RV1*, S1* and S2* to existing RCA/LCA roadmaps.
 - Retain AM*, optional composite layer, original CCTA mean data and baseline GLBs.
