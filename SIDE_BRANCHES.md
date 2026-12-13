@@ -58,3 +58,8 @@ The manifest is the source of truth. HTML embeds the same four transformed paths
 ## v0.2.3.2-dev — First-load visibility fix
 
 Atlas-derived side branches now default to visible, including after Reset, in both languages. The composite warning is synchronized on initial load and history restoration; the checkbox remains available to hide the layer. This changes the default from opt-in to opt-out for teaching preview only. All five geometries, source attributions, baseline centerlines and GLBs remain unchanged. Use an exact commit URL for preview acceptance because branch-based third-party previews can be cached. The original report of an absent control on first load could not be independently reproduced in the live browser.
+
+
+## v0.2.3.3-dev
+
+S1* and S2* corrected using local LAD/PDA direction and D2 opposing constraint. Root positions unchanged. See [SEPTAL_ORIENTATION.md](SEPTAL_ORIENTATION.md) for method, numerical results and limitations. No other branch geometry changed.

@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.3.3-dev — 2026-12-14
+- Correct S1*/S2* direction using a local LAD/PDA guide and opposing D2 constraint; retain donor-derived curved paths with one smoothing pass.
+- Keep roots, other branches, original centerlines and GLBs unchanged.
+- Document before/after angles, projection checks, and unvalidated clinical limitations in SEPTAL_ORIENTATION.md.
+
 ## v0.2.3.2-dev — 2026-12-14
 - Show atlas-derived side branches by default on first load and reset in both languages, with composite warning immediately visible. Users can still hide the layer.
 - Synchronize checkbox and model on initialization and browser history restoration.
