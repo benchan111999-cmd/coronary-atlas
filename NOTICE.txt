@@ -1,0 +1,17 @@
+Coronary Angiography Atlas v0.1.0 — Henry HUNG, RN
+
+Third-party source: PS-CTA-Plaque-Atlas, MEI243
+https://github.com/MEI243/PS-CTA-Plaque-Atlas
+Copyright (c) 2024, Shanghai United Imaging Healthcare Technology Co., Ltd.
+Apache License 2.0; full text in THIRD_PARTY_LICENSE.txt.
+
+Yang X, Zhang J, Song Y et al. Nat Commun 16, 10616 (2025).
+https://doi.org/10.1038/s41467-025-64940-8
+Data source: sample_data/average_shape_results/mean_TREE_shapes.json
+Junction reference: sample_data/average_shape_results/TREE_concat_pts.json
+Adaptations: sampled and rounded cohort mean coordinates to two decimals; retained junctions; used approximate segment splits, assumed LPS orientation and illustrative radii; generated independent GLB tube meshes and interactive projection pages. These are modified data/derived models, not the original research outputs. No individual patient records included.
+Affected files: centerlines.json, index.html, en.html, coronary_mean_right_supply.glb, coronary_mean_all_variants.glb.
+
+Three.js r160 is loaded from jsDelivr at runtime, not bundled. MIT license: https://github.com/mrdoob/three.js/blob/r160/LICENSE
+
+No blanket open-source licence is assigned to the original atlas contributions by this notice. Upstream rights and conditions remain intact.

@@ -1,2 +1,32 @@
-# coronary-atlas
-A bilingual, scientific data-based 3D coronary angiography atlas with interactive virtual C-arm projections for cardiac catheterization education.
+# Coronary Angiography Atlas | 冠狀動脈造影圖譜
+
+**Henry HUNG, RN · v0.1.0 · 2026**
+
+A bilingual educational research prototype for CCL nurses and trainees. / 供心導管室護士及學員使用的雙語教學研究原型。
+
+[English](en.html) | [繁體中文](index.html)
+
+## Features / 功能
+
+- Dual projections with independent RAO/LAO and cranial/caudal controls / 雙畫面獨立投照角度。
+- Synchronized segment selection and moving labels / 同步血管選擇及動態標籤。
+- Canvas offline projection and optional Three.js WebGL rendering / 離線投影及選用 WebGL。
+- Separate GLB models and sampled centreline JSON / 獨立模型及中心線數據。
+
+## Deployment / 發佈
+
+Upload the contents of this release directory (not the enclosing directory) to the root of the `main` branch. In Settings → Pages, select Deploy from a branch → main → /(root) → Save. The intended address is https://benchan111999-cmd.github.io/coronary-atlas/ . Open index.html locally for a preview; English is en.html. Switching languages resets view settings.
+
+## Data and limitations / 數據與限制
+
+Yang X, Zhang J, Song Y et al. *Nature Communications* 16, 10616 (2025). https://doi.org/10.1038/s41467-025-64940-8 . The upstream repository provides cohort mean shapes, not an individual normal anatomy. This atlas uses sampled and rounded mean centrelines. Radii and segment boundaries are approximate; assumed orientation is uncalibrated. Minor branches are absent from the source. Variant branches shown together do not represent one individual. Orthographic projection is not a physical X-ray simulation. Not clinically validated, not for diagnosis or PCI planning.
+
+本圖譜採用群體平均中心線，不是個別正常病人的解剖。管徑、分段界線及方向有待核實；沒有自行補畫缺乏數據的小分支。不可用於臨床診斷、量度或 PCI 規劃。
+
+## Attribution / 授權
+
+See [NOTICE](NOTICE.txt) and [third-party Apache 2.0 licence](THIRD_PARTY_LICENSE.txt). Original atlas contributions have no newly selected open-source licence.
+
+## Files
+
+`index.html`, `en.html`: standalone bilingual views; `centerlines.json`: modified source coordinates; `build_glb.py`: model generator (numpy, scipy, trimesh); `*.glb`: independent segment meshes; `.nojekyll`: static Pages deployment.
