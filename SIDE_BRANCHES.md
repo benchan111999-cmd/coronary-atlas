@@ -63,3 +63,8 @@ Atlas-derived side branches now default to visible, including after Reset, in bo
 ## v0.2.3.3-dev
 
 S1* and S2* corrected using local LAD/PDA direction and D2 opposing constraint. Root positions unchanged. See [SEPTAL_ORIENTATION.md](SEPTAL_ORIENTATION.md) for method, numerical results and limitations. No other branch geometry changed.
+
+
+## v0.2.3.4-dev
+
+Added PS1* and PS2* as right-PDA posterior septal composites. See [POSTERIOR_SEPTALS.md](POSTERIOR_SEPTALS.md) for mesh provenance, local frame fitting and limitations. Anterior/posterior septal comparison shortcut added. No changes to other branches.

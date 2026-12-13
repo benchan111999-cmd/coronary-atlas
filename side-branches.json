@@ -1,5 +1,5 @@
 {
-  "version": "0.2.3.3-dev",
+  "version": "0.2.3.4-dev",
   "frame": "atlas-world L/S/A; provisional",
   "branches": [
     {
@@ -1527,6 +1527,412 @@
           }
         }
       }
+    },
+    {
+      "id": "PS1",
+      "label": "PS1*",
+      "parent": "R-PDA",
+      "side": "RCA",
+      "anchorIndex": 3,
+      "kind": "atlas-composite",
+      "color": "#c7a1e6",
+      "points": [
+        [
+          -14,
+          -33.120000000000005,
+          -3.239999999999995
+        ],
+        [
+          -13.962,
+          -32.237,
+          -3.672
+        ],
+        [
+          -14.156,
+          -31.376,
+          -3.918
+        ],
+        [
+          -14.592,
+          -30.528,
+          -4.028
+        ],
+        [
+          -15.18,
+          -29.713,
+          -3.89
+        ],
+        [
+          -16.004,
+          -28.817,
+          -3.264
+        ],
+        [
+          -16.67,
+          -27.853,
+          -2.78
+        ],
+        [
+          -16.814,
+          -27.184,
+          -2.788
+        ],
+        [
+          -16.989,
+          -26.655,
+          -2.596
+        ],
+        [
+          -17.397,
+          -25.883,
+          -2.167
+        ],
+        [
+          -17.862,
+          -25.079,
+          -1.785
+        ]
+      ],
+      "r0": 0.43,
+      "r1": 0.13,
+      "descriptionZh": "較近端的代表性後室間隔穿支，由右側 PDA 分出，向 LAD／室間隔內側近似方向延伸。PS 編號只表示模型排序；並非 AV nodal artery。跨圖譜配接，管徑及走向尚未經同病例驗證。",
+      "descriptionEn": "More proximal represented posterior septal perforator from the right PDA, directed towards the approximate LAD/septal interior. PS number is model order, not an AV nodal artery. Cross-atlas fit; calibre and course are not validated against a matched case.",
+      "source": {
+        "source": "BodyParts3D 4.0, © The Database Center for Life Science; OBJ mirror jixiangying/anatomy",
+        "url": "https://github.com/jixiangying/anatomy/blob/main/isa_BP3D_4.0_obj_99/FJ2735.obj",
+        "sourceBlob": "8a185a6bea29670df19649d3e8ccffe38435151b",
+        "license": "CC BY-SA 2.1 Japan",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+        "changes": "Weld 0.01-unit grid; mesh geodesic endpoint-distance centroid bins (~1.8 units); orient by nearest donor PDA; one 1:2:1 smoothing pass; normalized parent arc-length junction; uniform parent-length scale; rigid local-frame rotation aligning donor transverse chord to LAD-directed inward guide, preserves donor chord angle; translate and round."
+      },
+      "registration": {
+        "donorMesh": "FJ2735",
+        "donorParentMesh": "FJ2692",
+        "donorParentBlob": "423a1a44a4e0625d0c061b9bd8e9904dcb3b7184",
+        "donorConnectedCoverage": 1,
+        "donorNearestParentGapMM": 0.6487129177056251,
+        "donorParentArcFraction": 0.21440333652896626,
+        "scaleRelativeToDonorMM": 0.5251539485917733,
+        "donorLengthMM": 21.605111365278002,
+        "transformedLengthAtlasUnits": 9.761624263658302,
+        "targetJunctionGap": 0,
+        "sourcePoints": [
+          [
+            12.682282352941176,
+            -125.54641176470587,
+            1183.6535294117646
+          ],
+          [
+            13.853145454545455,
+            -124.27927272727271,
+            1184.6254545454547
+          ],
+          [
+            14.257225,
+            -123.23800000000001,
+            1185.8775
+          ],
+          [
+            14.119211111111111,
+            -122.12155555555556,
+            1187.4344444444441
+          ],
+          [
+            13.86109,
+            -120.9279,
+            1188.8529999999998
+          ],
+          [
+            12.64437037037037,
+            -121.03403703703704,
+            1191.1485185185186
+          ],
+          [
+            10.882155576923076,
+            -120.5770576923077,
+            1194.4530769230773
+          ],
+          [
+            12.771999999999998,
+            -119.4645,
+            1194.5700000000002
+          ],
+          [
+            11.758500000000002,
+            -119.826,
+            1195.595
+          ],
+          [
+            11.767175,
+            -119.39325000000001,
+            1197.835
+          ],
+          [
+            11.189040909090911,
+            -119.06527272727273,
+            1199.526818181818
+          ]
+        ],
+        "sourceTangent": [
+          0.8025499753078102,
+          -0.3558786395418774,
+          0.47881513243761986
+        ],
+        "sourceTransverseChord": [
+          0.46236882751493175,
+          0.8782200277827538,
+          -0.12224831345964104
+        ],
+        "targetTangent": [
+          0.984424701666171,
+          -0.16725662406949482,
+          -0.054159287793932344
+        ],
+        "targetInward": [
+          0.17386532651342082,
+          0.9718616934680904,
+          0.15892041091602088
+        ],
+        "referenceLAD": [
+          21.885733411719084,
+          32.80026073921081,
+          6.902619354852087
+        ],
+        "targetParentArcFraction": 0.22850025528523618,
+        "metrics": {
+          "id": "PS1",
+          "parent": "R-PDA",
+          "anchorIndex": 3,
+          "donorRootGap": 0.6487129177056251,
+          "sourceLength": 21.605111365278002,
+          "targetLength": 9.761624263658302,
+          "sourceEarly": 100.2056505855473,
+          "targetEarly": 102.56716903817944,
+          "sourceChord": 125.32243594754473,
+          "targetChord": 125.32132907725368,
+          "delta": [
+            -3.8619999999999983,
+            8.041000000000004,
+            1.454999999999995
+          ],
+          "progress": [
+            0,
+            0.7961071402241146,
+            1.560055763871196,
+            2.2909079523715254,
+            3.0026734372645363,
+            3.8296806627983164,
+            4.72767850672697,
+            5.351546009351862,
+            5.865747131952509,
+            6.6132641623753745,
+            7.374501184064897
+          ]
+        }
+      }
+    },
+    {
+      "id": "PS2",
+      "label": "PS2*",
+      "parent": "R-PDA",
+      "side": "RCA",
+      "anchorIndex": 5,
+      "kind": "atlas-composite",
+      "color": "#ad82d2",
+      "points": [
+        [
+          -8.049999999999997,
+          -34.18000000000001,
+          -2.5999999999999943
+        ],
+        [
+          -7.658,
+          -33.384,
+          -2.656
+        ],
+        [
+          -7.127,
+          -32.575,
+          -2.559
+        ],
+        [
+          -6.66,
+          -31.755,
+          -2.406
+        ],
+        [
+          -6.457,
+          -30.941,
+          -2.157
+        ],
+        [
+          -6.457,
+          -30.028,
+          -1.605
+        ],
+        [
+          -6.489,
+          -28.938,
+          -0.738
+        ],
+        [
+          -6.271,
+          -28.089,
+          -0.26
+        ],
+        [
+          -5.908,
+          -27.818,
+          -0.444
+        ],
+        [
+          -5.619,
+          -27.405,
+          -0.387
+        ],
+        [
+          -5.359,
+          -26.629,
+          0.035
+        ]
+      ],
+      "r0": 0.39,
+      "r1": 0.12,
+      "descriptionZh": "較遠端的代表性後室間隔穿支，由右側 PDA 分出，向 LAD／室間隔內側近似方向延伸。PS 編號只表示模型排序；並非 AV nodal artery。跨圖譜配接，管徑及走向尚未經同病例驗證。",
+      "descriptionEn": "More distal represented posterior septal perforator from the right PDA, directed towards the approximate LAD/septal interior. PS number is model order, not an AV nodal artery. Cross-atlas fit; calibre and course are not validated against a matched case.",
+      "source": {
+        "source": "BodyParts3D 4.0, © The Database Center for Life Science; OBJ mirror jixiangying/anatomy",
+        "url": "https://github.com/jixiangying/anatomy/blob/main/isa_BP3D_4.0_obj_99/FJ2736.obj",
+        "sourceBlob": "2171724217f3cce27fbf915df44bb0b50e50e42d",
+        "license": "CC BY-SA 2.1 Japan",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+        "changes": "Weld 0.01-unit grid; mesh geodesic endpoint-distance centroid bins (~1.8 units); orient by nearest donor PDA; one 1:2:1 smoothing pass; normalized parent arc-length junction; uniform parent-length scale; rigid local-frame rotation aligning donor transverse chord to LAD-directed inward guide, preserves donor chord angle; translate and round."
+      },
+      "registration": {
+        "donorMesh": "FJ2736",
+        "donorParentMesh": "FJ2692",
+        "donorParentBlob": "423a1a44a4e0625d0c061b9bd8e9904dcb3b7184",
+        "donorConnectedCoverage": 1,
+        "donorNearestParentGapMM": 0.37067750134057087,
+        "donorParentArcFraction": 0.38112047863763465,
+        "scaleRelativeToDonorMM": 0.5251539485917733,
+        "donorLengthMM": 21.905188065137047,
+        "transformedLengthAtlasUnits": 9.06814115090924,
+        "targetJunctionGap": 0,
+        "sourcePoints": [
+          [
+            23.39361818181818,
+            -131.1077878787879,
+            1179.6815151515152
+          ],
+          [
+            24.10267333333333,
+            -130.16453333333328,
+            1180.9700000000003
+          ],
+          [
+            25.209466666666668,
+            -129.9126666666667,
+            1182.1966666666667
+          ],
+          [
+            26.62242222222222,
+            -129.27488888888888,
+            1184.0822222222223
+          ],
+          [
+            26.56113333333333,
+            -129.07083333333333,
+            1185.0116666666668
+          ],
+          [
+            27.15495,
+            -129.0845,
+            1187.57
+          ],
+          [
+            26.4873,
+            -129.99733333333333,
+            1189.6066666666668
+          ],
+          [
+            27.590586363636362,
+            -130.46613636363634,
+            1193.3277272727273
+          ],
+          [
+            28.128389999999996,
+            -129.03109999999998,
+            1191.1519999999998
+          ],
+          [
+            28.748683333333332,
+            -129.23100000000002,
+            1192.8733333333332
+          ],
+          [
+            29.325563636363636,
+            -129.25509090909094,
+            1194.498787878788
+          ]
+        ],
+        "sourceTangent": [
+          0.944701189460527,
+          -0.09197650522636773,
+          0.31476973348498694
+        ],
+        "sourceTransverseChord": [
+          0.15827361754490382,
+          0.9685469075245782,
+          -0.19200611946973348
+        ],
+        "targetTangent": [
+          0.9439901686549255,
+          -0.17877335937358632,
+          0.27734932388799494
+        ],
+        "targetInward": [
+          0.10679929289627779,
+          0.9608088541688176,
+          0.2558129331907582
+        ],
+        "referenceLAD": [
+          25.658670054112658,
+          23.889226893247965,
+          22.048924536475077
+        ],
+        "targetParentArcFraction": 0.37346412832527376,
+        "metrics": {
+          "id": "PS2",
+          "parent": "R-PDA",
+          "anchorIndex": 5,
+          "donorRootGap": 0.37067750134057087,
+          "sourceLength": 21.905188065137047,
+          "targetLength": 9.06814115090924,
+          "sourceEarly": 70.53281103948989,
+          "targetEarly": 71.23495496850892,
+          "sourceChord": 76.8409404092694,
+          "targetChord": 76.83962924671563,
+          "delta": [
+            2.690999999999997,
+            7.5510000000000055,
+            2.6349999999999945
+          ],
+          "progress": [
+            0,
+            0.7923436464750415,
+            1.6511622885450397,
+            2.5280401975242217,
+            3.3955162816400826,
+            4.413943504617511,
+            5.679597391365229,
+            6.640884936471126,
+            6.892962699565123,
+            7.3352230891757415,
+            8.216531633970275
+          ]
+        }
+      }
     }
   ],
   "pending": [
@@ -1563,8 +1969,12 @@
       "Donor continuation fragments not yet merged"
     ],
     [
-      "Additional anterior and posterior septals",
-      "FJ2732 gap 11.59 donor units; FJ2735/2736 candidate PDA branches require direction/registration review"
+      "Additional anterior septals / true first septal",
+      "FJ2732 extraction gap 11.59; no proximal source verified"
+    ],
+    [
+      "Additional posterior septals / left-origin PDA variant",
+      "PS1/PS2 from right PDA added; other origins not validated"
     ]
   ]
 }

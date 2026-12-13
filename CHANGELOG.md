@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.3.4-dev — 2026-12-14
+- Integrate BodyParts3D mesh-derived PS1* and PS2* into the existing right PDA; use a local inward frame while preserving donor chord angles.
+- Add bilateral anterior/posterior septal comparison shortcut; retain prior defaults and branch controls.
+- Document geometry, attribution and unresolved clinical validation in POSTERIOR_SEPTALS.md.
+
 ## v0.2.3.3-dev — 2026-12-14
 - Correct S1*/S2* direction using a local LAD/PDA guide and opposing D2 constraint; retain donor-derived curved paths with one smoothing pass.
 - Keep roots, other branches, original centerlines and GLBs unchanged.
