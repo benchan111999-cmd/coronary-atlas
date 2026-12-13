@@ -1,5 +1,5 @@
 {
-  "version": "0.2.3-dev",
+  "version": "0.2.3.1-dev",
   "frame": "atlas-world L/S/A; provisional",
   "branches": [
     {
@@ -724,17 +724,469 @@
           ]
         ]
       }
+    },
+    {
+      "id": "Conus",
+      "parent": "RCA",
+      "side": "RCA",
+      "anchorIndex": 4,
+      "kind": "atlas-composite",
+      "label": "Conus*",
+      "color": "#e6c47c",
+      "points": [
+        [
+          -29.89,
+          20.97,
+          22.099999999999994
+        ],
+        [
+          -29.533,
+          20.788,
+          22.586
+        ],
+        [
+          -29.062,
+          19.686,
+          23.886
+        ],
+        [
+          -28.928,
+          19.955,
+          24.565
+        ],
+        [
+          -28.423,
+          19.664,
+          24.986
+        ],
+        [
+          -27.824,
+          19.115,
+          25.955
+        ],
+        [
+          -27.142,
+          19.076,
+          26.511
+        ],
+        [
+          -26.315,
+          19.357,
+          26.719
+        ],
+        [
+          -25.327,
+          19.457,
+          27.083
+        ],
+        [
+          -24.662,
+          19.278,
+          27.593
+        ],
+        [
+          -23.983,
+          18.916,
+          28.3
+        ],
+        [
+          -23.818,
+          18.241,
+          28.848
+        ],
+        [
+          -23.187,
+          17.533,
+          29.607
+        ],
+        [
+          -22.709,
+          17.069,
+          29.895
+        ],
+        [
+          -21.698,
+          16.982,
+          30.299
+        ],
+        [
+          -21.136,
+          16.604,
+          30.497
+        ],
+        [
+          -20.576,
+          15.653,
+          30.984
+        ],
+        [
+          -19.806,
+          15.081,
+          31.299
+        ]
+      ],
+      "r0": 0.65,
+      "r1": 0.22,
+      "descriptionZh": "圓錐支：此例由 pRCA 起源，向右室流出道走行；另有獨立右冠竇開口變異。 BodyParts3D 網格衍生、跨圖譜配接；分叉、管徑及走向未經同病例臨床驗證。",
+      "descriptionEn": "Conus branch: this example originates from proximal RCA and courses towards the RV outflow tract; a separate right sinus ostium is an alternative. Mesh-derived BodyParts3D composite; junction, calibre and course are not validated against a matched case.",
+      "source": {
+        "source": "BodyParts3D 4.0, © The Database Center for Life Science; OBJ mirror jixiangying/anatomy",
+        "url": "https://github.com/jixiangying/anatomy/blob/main/isa_BP3D_4.0_obj_99/FJ2670.obj",
+        "sourceBlob": "875fad3bb7f3ee3e43b3a6ae9bec6c993ab819e2",
+        "license": "CC BY-SA 2.1 Japan",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+        "changes": "Welded near-identical vertices (0.01 coordinate grid), graph geodesic endpoint-distance bins (1.8 units), centroid polyline, proximal orientation by nearest donor parent, normalized parent arc-length anchor, axis mapping (X,Z,-Y), uniform parent-length scaling, translation and rounding. Not patient registration."
+      },
+      "registration": {
+        "donorMesh": "FJ2670",
+        "donorParentMesh": "FJ2723",
+        "donorParentBlob": "9d8e437f2ec5aeba964d0775b80e4fb3d73ffee2",
+        "donorConnectedCoverage": 1,
+        "donorNearestParentGapMM": 0.46326955636839573,
+        "donorParentArcFraction": 0.14335541386953568,
+        "scaleRelativeToDonorMM": 0.5385395161197354,
+        "donorLengthMM": 31.012340440238173,
+        "transformedLengthAtlasUnits": 16.701510727384065,
+        "targetJunctionGap": 0
+      }
+    },
+    {
+      "id": "RV1",
+      "parent": "RCA",
+      "side": "RCA",
+      "anchorIndex": 7,
+      "kind": "atlas-composite",
+      "label": "RV1*",
+      "color": "#e4a489",
+      "points": [
+        [
+          -37.28,
+          15.200000000000003,
+          25.450000000000003
+        ],
+        [
+          -37.06,
+          14.797,
+          26.168
+        ],
+        [
+          -36.948,
+          14.291,
+          26.961
+        ],
+        [
+          -36.525,
+          13.81,
+          27.424
+        ],
+        [
+          -36.292,
+          12.83,
+          27.974
+        ],
+        [
+          -35.806,
+          12.272,
+          28.538
+        ],
+        [
+          -35.45,
+          11.733,
+          29.207
+        ],
+        [
+          -34.965,
+          11.497,
+          29.758
+        ],
+        [
+          -33.815,
+          11.179,
+          30.53
+        ],
+        [
+          -33.537,
+          10.789,
+          30.862
+        ],
+        [
+          -33.035,
+          10.349,
+          31.376
+        ],
+        [
+          -32.213,
+          9.258,
+          31.912
+        ],
+        [
+          -32.097,
+          9.042,
+          32.196
+        ],
+        [
+          -31.457,
+          8.152,
+          32.478
+        ],
+        [
+          -30.993,
+          7.324,
+          32.891
+        ],
+        [
+          -30.401,
+          6.276,
+          33.287
+        ],
+        [
+          -30.016,
+          5.713,
+          33.457
+        ],
+        [
+          -29.342,
+          5.343,
+          33.708
+        ],
+        [
+          -28.43,
+          4.936,
+          33.866
+        ],
+        [
+          -27.699,
+          4.575,
+          34.03
+        ],
+        [
+          -26.704,
+          3.742,
+          34.075
+        ],
+        [
+          -25.978,
+          3.313,
+          34.145
+        ],
+        [
+          -25.013,
+          3.314,
+          34.137
+        ]
+      ],
+      "r0": 0.72,
+      "r1": 0.24,
+      "descriptionZh": "右室前支：由 RCA 供應右室前方游離壁，與較遠端急性邊緣支區分。 BodyParts3D 網格衍生、跨圖譜配接；分叉、管徑及走向未經同病例臨床驗證。",
+      "descriptionEn": "Anterior RV branch: supplies the anterior RV free wall; distinct from the more distal acute marginal branch. Mesh-derived BodyParts3D composite; junction, calibre and course are not validated against a matched case.",
+      "source": {
+        "source": "BodyParts3D 4.0, © The Database Center for Life Science; OBJ mirror jixiangying/anatomy",
+        "url": "https://github.com/jixiangying/anatomy/blob/main/isa_BP3D_4.0_obj_99/FJ2671.obj",
+        "sourceBlob": "25cbeb581fcb12e95825792ed949f7de5a8b6a25",
+        "license": "CC BY-SA 2.1 Japan",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+        "changes": "Welded near-identical vertices (0.01 coordinate grid), graph geodesic endpoint-distance bins (1.8 units), centroid polyline, proximal orientation by nearest donor parent, normalized parent arc-length anchor, axis mapping (X,Z,-Y), uniform parent-length scaling, translation and rounding. Not patient registration."
+      },
+      "registration": {
+        "donorMesh": "FJ2671",
+        "donorParentMesh": "FJ2723",
+        "donorParentBlob": "9d8e437f2ec5aeba964d0775b80e4fb3d73ffee2",
+        "donorConnectedCoverage": 1,
+        "donorNearestParentGapMM": 1.2755685093455997,
+        "donorParentArcFraction": 0.24374505086225726,
+        "scaleRelativeToDonorMM": 0.5385395161197354,
+        "donorLengthMM": 38.91408507936369,
+        "transformedLengthAtlasUnits": 20.956254138548967,
+        "targetJunctionGap": 0
+      }
+    },
+    {
+      "id": "S1",
+      "parent": "LAD",
+      "side": "LCA",
+      "anchorIndex": 13,
+      "kind": "atlas-composite",
+      "label": "S1*",
+      "color": "#c9b6f0",
+      "points": [
+        [
+          25.730000000000004,
+          23.439999999999998,
+          22.700000000000003
+        ],
+        [
+          24.481,
+          24.123,
+          22.269
+        ],
+        [
+          23.282,
+          24.577,
+          21.31
+        ],
+        [
+          21.859,
+          25.281,
+          19.936
+        ],
+        [
+          20.444,
+          25.671,
+          18.545
+        ],
+        [
+          18.884,
+          27.468,
+          15.446
+        ],
+        [
+          19.148,
+          27.765,
+          14.181
+        ],
+        [
+          20.922,
+          26.818,
+          13.39
+        ],
+        [
+          21.641,
+          26.751,
+          12.018
+        ],
+        [
+          22.982,
+          26.769,
+          10.332
+        ],
+        [
+          23.463,
+          26.792,
+          8.947
+        ]
+      ],
+      "r0": 0.55,
+      "r1": 0.16,
+      "descriptionZh": "較近端的代表性 LAD 前室間隔穿支；由 LAD 向後深入室間隔。S1* 是此圖譜所顯示分支的排序，不代表病人真正第一條 septal。 BodyParts3D 網格衍生、跨圖譜配接；分叉、管徑及走向未經同病例臨床驗證。",
+      "descriptionEn": "More proximal of the represented anterior septal perforators, directed posteriorly from LAD into the septum. S1* is a display order, not proof of the patient's first septal artery. Mesh-derived BodyParts3D composite; junction, calibre and course are not validated against a matched case.",
+      "source": {
+        "source": "BodyParts3D 4.0, © The Database Center for Life Science; OBJ mirror jixiangying/anatomy",
+        "url": "https://github.com/jixiangying/anatomy/blob/main/isa_BP3D_4.0_obj_99/FJ2734.obj",
+        "sourceBlob": "63c904da11f57b2126f2c50d903cf289046680aa",
+        "license": "CC BY-SA 2.1 Japan",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+        "changes": "Welded near-identical vertices (0.01 coordinate grid), graph geodesic endpoint-distance bins (1.8 units), centroid polyline, proximal orientation by nearest donor parent, normalized parent arc-length anchor, axis mapping (X,Z,-Y), uniform parent-length scaling, translation and rounding. Not patient registration."
+      },
+      "registration": {
+        "donorMesh": "FJ2734",
+        "donorParentMesh": "FJ2631",
+        "donorParentBlob": "98ec28a9ee29f86398122d0c0120266427e7b60b",
+        "donorConnectedCoverage": 1,
+        "donorNearestParentGapMM": 0.7558114411523875,
+        "donorParentArcFraction": 0.37876705509494607,
+        "scaleRelativeToDonorMM": 1.0240821718518622,
+        "donorLengthMM": 19.309537829780037,
+        "transformedLengthAtlasUnits": 19.775443585502693,
+        "targetJunctionGap": 0
+      }
+    },
+    {
+      "id": "S2",
+      "parent": "LAD",
+      "side": "LCA",
+      "anchorIndex": 17,
+      "kind": "atlas-composite",
+      "label": "S2*",
+      "color": "#ad99db",
+      "points": [
+        [
+          27.42,
+          9.259999999999998,
+          37.31
+        ],
+        [
+          26.94,
+          9.815,
+          36.259
+        ],
+        [
+          25.279,
+          10.068,
+          35.221
+        ],
+        [
+          24.241,
+          10.891,
+          33.86
+        ],
+        [
+          23.103,
+          11.492,
+          32.036
+        ],
+        [
+          21.806,
+          11.856,
+          30.441
+        ],
+        [
+          20.448,
+          13.2,
+          26.961
+        ],
+        [
+          19.551,
+          11.939,
+          28.987
+        ],
+        [
+          19.081,
+          12.026,
+          27.375
+        ],
+        [
+          18.541,
+          12.003,
+          25.86
+        ],
+        [
+          16.927,
+          11.855,
+          24.594
+        ],
+        [
+          16.242,
+          11.928,
+          23.474
+        ]
+      ],
+      "r0": 0.5,
+      "r1": 0.15,
+      "descriptionZh": "較遠端的代表性 LAD 前室間隔穿支，走向室間隔而非左室外側壁；S2* 只表示本模型排序。 BodyParts3D 網格衍生、跨圖譜配接；分叉、管徑及走向未經同病例臨床驗證。",
+      "descriptionEn": "More distal represented LAD anterior septal perforator, directed into the septum rather than the lateral LV wall; S2* denotes model order only. Mesh-derived BodyParts3D composite; junction, calibre and course are not validated against a matched case.",
+      "source": {
+        "source": "BodyParts3D 4.0, © The Database Center for Life Science; OBJ mirror jixiangying/anatomy",
+        "url": "https://github.com/jixiangying/anatomy/blob/main/isa_BP3D_4.0_obj_99/FJ2733.obj",
+        "sourceBlob": "83ab832d2a4d3c455242e2c70eb1c39bacbaa3b7",
+        "license": "CC BY-SA 2.1 Japan",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+        "changes": "Welded near-identical vertices (0.01 coordinate grid), graph geodesic endpoint-distance bins (1.8 units), centroid polyline, proximal orientation by nearest donor parent, normalized parent arc-length anchor, axis mapping (X,Z,-Y), uniform parent-length scaling, translation and rounding. Not patient registration."
+      },
+      "registration": {
+        "donorMesh": "FJ2733",
+        "donorParentMesh": "FJ2631",
+        "donorParentBlob": "98ec28a9ee29f86398122d0c0120266427e7b60b",
+        "donorConnectedCoverage": 1,
+        "donorNearestParentGapMM": 1.501428008955861,
+        "donorParentArcFraction": 0.5638610086558955,
+        "scaleRelativeToDonorMM": 1.0240821718518622,
+        "donorLengthMM": 22.12624051661984,
+        "transformedLengthAtlasUnits": 22.656848149527406,
+        "targetJunctionGap": 0
+      }
     }
   ],
   "pending": [
-    [
-      "Conus",
-      "RCA or separate right aortic ostium"
-    ],
-    [
-      "RV",
-      "RCA"
-    ],
     [
       "SAN-R",
       "RCA"
@@ -742,10 +1194,6 @@
     [
       "AVN-R",
       "distal RCA or R-PLB"
-    ],
-    [
-      "S1/S2",
-      "LAD"
     ],
     [
       "D3",
@@ -762,6 +1210,18 @@
     [
       "AVN-L",
       "distal LCX or L-PLB"
+    ],
+    [
+      "Conus separate ostium",
+      "Aortic root geometry not available"
+    ],
+    [
+      "Additional RV branches",
+      "Donor continuation fragments not yet merged"
+    ],
+    [
+      "Additional anterior and posterior septals",
+      "FJ2732 gap 11.59 donor units; FJ2735/2736 candidate PDA branches require direction/registration review"
     ]
   ]
 }

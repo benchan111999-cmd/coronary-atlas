@@ -35,3 +35,21 @@ side-branches.json records parent ID, artery side, existing parent anchor index,
 ## Testing
 
 Both HTML files passed syntax compilation and 12 mocked DOM/Canvas checks covering branch visibility, junction continuity, filling, synchronized metrics, LCA isolation, BOTH, selection and reset. Actual browser/WebGL visual acceptance and clinical review are outstanding. User reported 8/9 prior v0.2.0 checks complete; clinical acceptance remains outstanding.
+
+
+## v0.2.3.1-dev — Conus, anterior RV and LAD septal reconstruction (2026-12-14)
+
+Four new curves are integrated in the existing optional side-branch layer, in addition to AM*. Source is the actual BodyParts3D 4.0 OBJ geometry (not the 4.3 Git LFS pointer), mirrored at https://github.com/jixiangying/anatomy/tree/main/isa_BP3D_4.0_obj_99 . Each OBJ contains the original CC BY-SA 2.1 Japan attribution. BodyParts3D is an anatomical reference constructed from MRI plus atlas/medical illustration refinements (https://doi.org/10.1093/nar/gkn613), not patient-specific CCTA. Modified branch geometry and embedded records retain CC BY-SA 2.1 Japan; no claim of clinical measurement.
+
+| Label | Donor OBJ | Donor parent OBJ | Target parent / sample | Donor root gap (source mm) | Uniform scale | Points |
+|---|---|---|---|---:|---:|---:|
+| Conus* | FJ2670 | FJ2723 | RCA / 4 | 0.46 | 0.539 | 18 |
+| RV1* | FJ2671 | FJ2723 | RCA / 7 | 1.28 | 0.539 | 23 |
+| S1* | FJ2734 | FJ2631 | LAD / 13 | 0.76 | 1.024 | 11 |
+| S2* | FJ2733 | FJ2631 | LAD / 17 | 1.50 | 1.024 | 12 |
+
+Method: weld vertices on 0.01-unit grid, extract approximate centerline by centroid bins of two-ended mesh-edge geodesic distances (bin spacing ~1.8 units). Each accepted branch has full connected vertex coverage after welding. Choose root by nearest donor parent centerline endpoint distance. Map donor junction arc-length fraction to nearest target sample; LAD donor starts at the LM split (target index 2). Map donor X,Z,-Y to provisional atlas L,S,A; apply a uniform scale based on donor/target parent polyline lengths and translate branch root exactly to the target. No nonlinear warping, true lumen skeleton validation, same-case registration, radius measurement, or fused mesh. Donor RCA scaling ~0.54 is substantial and must be reviewed. Septal names are model order rather than verified anatomical numbering. FJ2732 is withheld because its extracted root is 11.59 units from parent. FJ2735/2736 are identified posterior septal candidates, not integrated pending direction/registration review. FJ2676/2673/2677 are likely continuation/child fragments rather than established additional independent ostia; do not attach separately. No nodal artery geometry acquired. Independent conus ostium requires aortic root. Existing baseline GLBs unchanged.
+
+References: https://github.com/olivercase/body_parts_3d_api (FJ mesh name cross-reference and licensing); https://pmc.ncbi.nlm.nih.gov/articles/PMC4404747/ (septal branch anatomy); https://pubmed.ncbi.nlm.nih.gov/18024438/ (nodal artery variation); https://doi.org/10.1038/s41598-023-44633-2 (RCA branch research; repository's academic-only code not imported). New candidate dataset https://doi.org/10.5281/zenodo.23243094 (CCTA rooted graphs, CC BY-NC 4.0; 514 MB centerlines, not yet downloaded or anatomically classified).
+
+The manifest is the source of truth. HTML embeds the same four transformed paths and AM; both script bodies compile. Numerical junction and geometry checks are recorded in manifest. Real browser/WebGL and clinical appearance have not yet been verified for this revision. Do not merge to main yet.

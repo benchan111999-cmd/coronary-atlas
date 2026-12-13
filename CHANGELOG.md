@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.3.1-dev — 2026-12-14
+- Add BodyParts3D mesh-derived Conus*, RV1*, S1* and S2* to existing RCA/LCA roadmaps.
+- Retain AM*, optional composite layer, original CCTA mean data and baseline GLBs.
+- Record branch provenance, junction mapping, licensing and outstanding clinical verification.
+
 ## v0.2.3-dev — 2026-12-14
 - Add optional BodyParts3D-derived AM* branch in the existing RCA roadmap, with provenance and clear composite warning.
 - Use common branch manifest and parent-dependent contrast filling. LCA geometry unchanged; remaining branch acquisition pending.
