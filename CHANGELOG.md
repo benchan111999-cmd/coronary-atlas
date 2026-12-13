@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.3-dev — 2026-12-14
+- Add optional BodyParts3D-derived AM* branch in the existing RCA roadmap, with provenance and clear composite warning.
+- Use common branch manifest and parent-dependent contrast filling. LCA geometry unchanged; remaining branch acquisition pending.
+- Keep main and baseline GLBs unchanged; clinical and real-browser review pending.
+
 ## v0.2.0-dev — 2026-12-13
 - Preserve v0.1.0 main and develop independently.
 - Add projected anatomical axes, selected-segment foreshortening metrics, and local reference angiogram comparison.

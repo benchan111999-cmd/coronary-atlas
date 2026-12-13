@@ -63,3 +63,7 @@ Completed for both index.html and en.html: JavaScript syntax compilation; mock D
 ## 6. Merge gate
 
 Keep main unchanged. Before merging: verify real browser rendering and local reference image handling in Chrome and iPhone Safari; ensure selected segment and labels remain synchronized; test independent view controls and reset; document new source permissions, registration accuracy and clinical review before describing it as anatomically validated. Existing v0.1.0 remains public. The develop branch is a work-in-progress, not a released version.
+
+## 2026-12-14 — Optional AM* composite
+
+See [SIDE_BRANCHES.md](SIDE_BRANCHES.md). User reported the first eight v0.2.0 functional acceptance items complete; clinical model limitation acceptance was not checked. This later iteration integrates one optional source-derived AM branch, not a matched-case reconstruction. No clinical validation or real-browser acceptance of the new build is claimed. The preceding historical statements refer to the earlier v0.2.0-dev.
