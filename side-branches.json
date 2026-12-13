@@ -1,5 +1,5 @@
 {
-  "version": "0.2.3.4-dev",
+  "version": "0.2.3.5-dev",
   "frame": "atlas-world L/S/A; provisional",
   "branches": [
     {
@@ -1933,6 +1933,232 @@
           ]
         }
       }
+    },
+    {
+      "id": "S3",
+      "label": "S3*",
+      "parent": "LAD",
+      "side": "LCA",
+      "anchorIndex": 21,
+      "kind": "atlas-composite",
+      "color": "#b699df",
+      "points": [
+        [
+          31.439999999999998,
+          -8.260000000000005,
+          44.6
+        ],
+        [
+          30.218,
+          -7.977,
+          45.101
+        ],
+        [
+          28.538,
+          -7.859,
+          45.234
+        ],
+        [
+          26.856,
+          -7.803,
+          44.864
+        ],
+        [
+          25.543,
+          -7.757,
+          44.077
+        ],
+        [
+          24.335,
+          -7.856,
+          43.205
+        ],
+        [
+          23.165,
+          -8.152,
+          42.438
+        ],
+        [
+          22.181,
+          -8.458,
+          41.616
+        ],
+        [
+          21.167,
+          -8.577,
+          40.779
+        ],
+        [
+          20.171,
+          -8.579,
+          39.854
+        ],
+        [
+          19.641,
+          -8.645,
+          38.414
+        ],
+        [
+          19.471,
+          -8.758,
+          36.643
+        ],
+        [
+          19.297,
+          -8.764,
+          35.191
+        ],
+        [
+          19.115,
+          -8.631,
+          34.162
+        ]
+      ],
+      "r0": 0.43,
+      "r1": 0.13,
+      "descriptionZh": "本模型中較遠段 LAD 的室間隔穿支。以原始 LAD 接合區為起點重新提取 BodyParts3D FJ2732，再按局部室間隔近似方向配接。不是近段第一主要室間隔穿支；排序、走向及管徑非同病例實測。",
+      "descriptionEn": "More distal represented LAD septal perforator. BodyParts3D FJ2732 re-extracted from the donor LAD contact region, then fitted using a local septal proxy. Not the proximal first major septal perforator; model order, course and calibre are not matched-case measurements.",
+      "source": {
+        "source": "BodyParts3D 4.0, © The Database Center for Life Science; OBJ mirror jixiangying/anatomy",
+        "url": "https://github.com/jixiangying/anatomy/blob/main/isa_BP3D_4.0_obj_99/FJ2732.obj",
+        "sourceBlob": "29e95ef43a77e1882495bcede855ceb29f8b67ea",
+        "license": "CC BY-SA 2.1 Japan",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+        "changes": "Weld 0.01-unit vertices; root-seeded graph geodesic distance bins at 1.5 units using vertices within 0.6 of donor LAD centerline; two 1:2:1 smoothing passes; normalized LAD parent arc-length mapping; rigid local-frame rotation preserving donor chord angle; parent-length scaling; translate and round."
+      },
+      "registration": {
+        "donorMesh": "FJ2732",
+        "donorParentMesh": "FJ2631",
+        "donorParentBlob": "98ec28a9ee29f86398122d0c0120266427e7b60b",
+        "donorConnectedCoverage": 1,
+        "donorNearestParentGapMM": 0.5049263776794051,
+        "previousExtractionGap": 11.591311257153704,
+        "donorParentArcFraction": 0.7024409258885362,
+        "targetParentArcFraction": 0.7004240894469536,
+        "scaleRelativeToDonorMM": 1.0240821718518622,
+        "donorLengthMM": 23.17621147290687,
+        "transformedLengthAtlasUnits": 19.04982552065395,
+        "targetJunctionGap": 0,
+        "sourcePoints": [
+          [
+            55.047516666666674,
+            -165.67416666666668,
+            1205.6066666666666
+          ],
+          [
+            54.67001666666666,
+            -166.13333333333333,
+            1206.41875
+          ],
+          [
+            52.55131666666667,
+            -164.57783333333336,
+            1207.4366666666667
+          ],
+          [
+            51.86055000000001,
+            -163.10118749999998,
+            1208.2631250000002
+          ],
+          [
+            51.55789000000001,
+            -162.2371,
+            1208.689
+          ],
+          [
+            52.17551724137932,
+            -160.13675862068968,
+            1208.6789655172413
+          ],
+          [
+            50.34345624999999,
+            -159.2870625,
+            1209.3600000000001
+          ],
+          [
+            50.585509090909085,
+            -157.95922727272725,
+            1208.7109090909091
+          ],
+          [
+            51.13735789473684,
+            -156.60094736842103,
+            1208.7468421052633
+          ],
+          [
+            49.22234482758621,
+            -155.51006896551718,
+            1210.0772413793102
+          ],
+          [
+            50.692295238095234,
+            -154.1257142857143,
+            1209.4561904761906
+          ],
+          [
+            51.95656,
+            -152.2405,
+            1208.651
+          ],
+          [
+            52.30576153846153,
+            -150.94957692307693,
+            1208.6969230769232
+          ],
+          [
+            52.8501,
+            -150.372,
+            1208.75
+          ]
+        ],
+        "sourceTangent": [
+          -0.3943948402558061,
+          -0.9012342481297972,
+          0.17952587550967736
+        ],
+        "sourceTransverseChord": [
+          -0.26943695175192245,
+          -0.07336569425696587,
+          -0.9602193519903802
+        ],
+        "sourceFrameNormal": [
+          0.8785536062245886,
+          -0.4270764625967023,
+          -0.2138907573637959
+        ],
+        "targetTangent": [
+          0.25542534527275634,
+          -0.9470709304146213,
+          0.19445962500189232
+        ],
+        "targetInward": [
+          -0.7194660132469424,
+          -0.32054876429940715,
+          -0.6161307860257219
+        ],
+        "targetFrameNormal": [
+          0.6458533492789551,
+          0.017468327616187856,
+          -0.7632616253654114
+        ],
+        "referencePDA": [
+          4.07462478782848,
+          -36.332437464638076,
+          3.5070449323168855
+        ],
+        "diagonalRegularizer": 0.65,
+        "sourceEarly": 105.21216550313756,
+        "targetEarly": 109.4428709959648,
+        "sourceChord": 107.38422561776866,
+        "targetChord": 107.38296764283066,
+        "rootSeedThreshold": 0.6,
+        "rootSeedCount": 1,
+        "rootSeedParentIndices": [
+          44
+        ],
+        "binSpacing": 1.5,
+        "smoothingPasses": 2
+      }
     }
   ],
   "pending": [
@@ -1969,8 +2195,8 @@
       "Donor continuation fragments not yet merged"
     ],
     [
-      "Additional anterior septals / true first septal",
-      "FJ2732 extraction gap 11.59; no proximal source verified"
+      "Proximal first major septal / other anterior septals",
+      "FJ2732 recovered as distal S3; no proximal measured donor verified"
     ],
     [
       "Additional posterior septals / left-origin PDA variant",

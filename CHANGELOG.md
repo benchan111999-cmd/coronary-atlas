@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.3.5-dev — 2026-12-14
+- Recover distal S3* from FJ2732 using root-seeded geodesic extraction; add to the existing LCA roadmap.
+- Add bilingual notes on first major septal, LAD segmentation and conduction-system blood supply; no invented nodal or proximal branches.
+- Record other mesh candidates and limitations.
+
 ## v0.2.3.4-dev — 2026-12-14
 - Integrate BodyParts3D mesh-derived PS1* and PS2* into the existing right PDA; use a local inward frame while preserving donor chord angles.
 - Add bilateral anterior/posterior septal comparison shortcut; retain prior defaults and branch controls.

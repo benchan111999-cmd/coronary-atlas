@@ -68,3 +68,8 @@ S1* and S2* corrected using local LAD/PDA direction and D2 opposing constraint. 
 ## v0.2.3.4-dev
 
 Added PS1* and PS2* as right-PDA posterior septal composites. See [POSTERIOR_SEPTALS.md](POSTERIOR_SEPTALS.md) for mesh provenance, local frame fitting and limitations. Anterior/posterior septal comparison shortcut added. No changes to other branches.
+
+
+## v0.2.3.5-dev
+
+Recovered distal S3* by contact-seeded mesh extraction. See [ADDITIONAL_SEPTALS.md](ADDITIONAL_SEPTALS.md) for source audit and screened branches. True proximal first septal and nodal arteries remain absent.

@@ -19,3 +19,5 @@ No blanket open-source licence is assigned to the original atlas contributions b
 Additional BodyParts3D 4.0 branch geometry (Conus*, RV1*, S1*, S2*) extracted from FJ2670, FJ2671, FJ2734, FJ2733 OBJ files via https://github.com/jixiangying/anatomy ; BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japan https://creativecommons.org/licenses/by-sa/2.1/jp/ . Adapted coordinates and embedded records retain the same license. See SIDE_BRANCHES.md and side-branches.json for provenance and fitting. Not patient-specific measurements.
 
 PS1* and PS2*: derived from BodyParts3D 4.0 OBJ FJ2735 and FJ2736, donor parent FJ2692, via https://github.com/jixiangying/anatomy . BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japan; adapted geometry and embedded records retain the same license. See POSTERIOR_SEPTALS.md.
+
+S3*: BodyParts3D 4.0 FJ2732, via https://github.com/jixiangying/anatomy ; BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japan; adapted geometry and embedded records retain same license. See ADDITIONAL_SEPTALS.md.
