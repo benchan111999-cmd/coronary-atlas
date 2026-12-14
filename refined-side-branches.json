@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0-alpha.4",
+  "version": "0.3.0-alpha.5",
   "frame": "atlas-world L/S/A; provisional",
   "branches": [
     {
@@ -1304,50 +1304,45 @@
           1.7838490722624707
         ],
         [
-          19.1216,
-          34.43035,
-          2.05045
+          16.28879,
+          33.30984,
+          1.72778
         ],
         [
-          17.10407,
-          34.2143,
-          1.01476
+          13.82676,
+          31.40898,
+          1.43447
         ],
         [
-          13.79702,
-          34.07197,
-          -1.26191
+          11.91462,
+          29.10851,
+          0.99681
         ],
         [
-          12.26711,
-          33.63063,
-          -3.63205
+          10.89652,
+          26.76995,
+          0.57422
         ],
         [
-          11.88685,
-          33.10473,
-          -5.86349
+          10.63576,
+          24.53613,
+          0.2307
         ],
         [
-          11.42288,
-          32.81459,
-          -7.76859
+          11.1023,
+          22.28118,
+          0.03289
         ],
         [
-          11.99372,
-          32.24485,
-          -9.62151
-        ],
-        [
-          13.43064,
-          31.30869,
-          -11.6364
+          12.14703,
+          19.91243,
+          -0.02172
         ]
       ],
       "r0": 0.55,
       "r1": 0.16,
-      "descriptionZh": "代表性 LAD 室間隔穿支；按 LM／D1／D2／遠端地標映射起點及同源局部座標配接，心肌方向尚待驗證，非經核實的第一主要穿支。 此近段候選保留原圖譜較鈍的分叉方向，Cranial 投照下未能通過與 D2 的局部對側分離檢查；尚待修訂。",
-      "descriptionEn": "Representative LAD septal perforator; origin transferred between LM/D1/D2/distal landmarks. Native local frame, approximate myocardial direction; not a verified first major perforator. This proximal candidate has an obtuse native-derived take-off and fails the local D2 separation proxy in tested cranial views; clinical geometry remains unverified.",
+      "descriptionZh": "代表性 LAD 室間隔穿支，位於 D1 與 D2 之間。起點按地標映射，教學曲線在推定座標內向後及向室間隔近似方向延伸；並非經核實的第一主要穿支或個別病人走向。",
+      "descriptionEn": "Representative LAD septal perforator between D1 and D2. Landmark-derived origin and anatomically guided teaching curve; runs posteriorly and inward in the assumed frame. Not a verified first major septal artery or patient-specific route.",
       "source": {
         "source": "BodyParts3D 4.0, © The Database Center for Life Science; OBJ mirror jixiangying/anatomy",
         "url": "https://github.com/jixiangying/anatomy/blob/main/isa_BP3D_4.0_obj_99/FJ2734.obj",
@@ -1656,6 +1651,103 @@
               "oppositeLocalSide": false
             }
           ]
+        },
+        "alpha5": {
+          "method": "representative teaching correction: remove initial reverse-chord sample; rotate chord to local PDA-facing transverse guide plus 0.12 posterior vector; twice smooth interior with 1:2:1 weights; minimal integer roll meeting initial posterior and rightward constraints (27 degrees); retain prior length and root",
+          "previousPoints": [
+            [
+              18.69883429146052,
+              34.73230297251615,
+              1.7838490722624707
+            ],
+            [
+              19.1216,
+              34.43035,
+              2.05045
+            ],
+            [
+              17.10407,
+              34.2143,
+              1.01476
+            ],
+            [
+              13.79702,
+              34.07197,
+              -1.26191
+            ],
+            [
+              12.26711,
+              33.63063,
+              -3.63205
+            ],
+            [
+              11.88685,
+              33.10473,
+              -5.86349
+            ],
+            [
+              11.42288,
+              32.81459,
+              -7.76859
+            ],
+            [
+              11.99372,
+              32.24485,
+              -9.62151
+            ],
+            [
+              13.43064,
+              31.30869,
+              -11.6364
+            ]
+          ],
+          "metrics": {
+            "previousLength": 18.707641252133627,
+            "length": 18.707645740248037,
+            "oldEarlyAngle": 24.77329659940797,
+            "newEarlyAngle": 113.2097174129164,
+            "oldChordAngle": 147.74693941492717,
+            "newChordAngle": 95.24893141491891,
+            "maxTurn": 18.601008952836466,
+            "delta": [
+              -6.55180429146052,
+              -14.819872972516151,
+              -1.8055690722624707
+            ],
+            "checks": [
+              {
+                "a": -10,
+                "b": 40,
+                "D1": true,
+                "D2": false
+              },
+              {
+                "a": 40,
+                "b": 30,
+                "D1": true,
+                "D2": true
+              },
+              {
+                "a": 0,
+                "b": 30,
+                "D1": true,
+                "D2": false
+              }
+            ],
+            "scale": 1.1002592829539086,
+            "rollDeg": 27,
+            "removedSamples": 1,
+            "inwardProgress": [
+              2.2749174433453736,
+              2.7314319674064436,
+              2.873330397469616,
+              2.54680914007242,
+              2.1454798913415045,
+              1.8719853694324795,
+              1.7435123760865574
+            ]
+          },
+          "status": "qualitative representative candidate; not matched CAG or septal tissue validation"
         }
       }
     },
@@ -2860,5 +2952,5 @@
   ],
   "baseSource": "side-branches.json",
   "baseCommit": "8773a49779ad8d22c1f432f27e512c3a98e712ca",
-  "policy": "single representative right-sided roadmap; original cohort trunks retained; no claimed population coverage; developmental branches, S1 unresolved projection"
+  "policy": "Single CCTA-based representative right-sided roadmap, optional Ramus. S1 teaching correction; actual clinical registration pending."
 }

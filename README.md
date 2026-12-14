@@ -38,3 +38,7 @@ See [NOTICE](NOTICE.txt) and [third-party Apache 2.0 licence](THIRD_PARTY_LICENS
 
 ## Single learner-facing roadmap (alpha)
 The native and landmark pages are developer evidence tools only, not alternate learner models. See [refinement record](REFINEMENT_ALPHA.md) and [refined branches](refined-side-branches.json). The main release remains unchanged; S1 and clinical validation still outstanding.
+
+
+## Alpha.5 lumen
+[Method and limitations](LUMEN_ALPHA5.md). Offline export: `python -m pip install numpy scipy scikit-image trimesh` then `python export_alpha5.py`. The web teaching model does not require exported files. Clinical and browser review remain open.

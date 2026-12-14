@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0-alpha.5 — 2026-12-14
+- Correct S1 representative teaching curve while retaining landmark root, length and anatomical caveats.
+- Common arc-length radius profiles and shared segment rings in WebGL, consistent Canvas radii; no claim of fused online lumen.
+- Add developer-only implicit union GLB export and QA script; original data and main unchanged.
+
 ## 0.3.0-alpha.4 — 2026-12-14
 - Single learner-facing CCTA model; remove native/landmark comparison navigation and hide unvalidated anatomy overlay controls.
 - Alpha.2 audit retains original main vessel geometry; alpha.3 remaps Conus/RV1 against fixed AM; alpha.4 remaps S1–S3 with native local-frame geometry. S1 projection limitation explicitly recorded.
