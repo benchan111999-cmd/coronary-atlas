@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0-alpha.8 — 2026-12-14
+- Add mutually exclusive right, left and co-dominant representative models; Ramus independent.
+- Left RCA shortened; LCx synthetic extension, common PDA groove proxy and posterior septal reparenting. Preserve original source geometry and historical GLBs.
+
 ## 0.3.0-alpha.7 — 2026-12-14
 - SCCT 2026 terminology and fractional RCA/LAD segmentation; keep source geometry, radii and junctions unchanged.
 - Display L-PLB† as source-labelled candidate, L-PDA stays hidden; update selected vessel details and limitations.

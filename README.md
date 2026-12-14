@@ -50,3 +50,7 @@ The native and landmark pages are developer evidence tools only, not alternate l
 
 ## Alpha.7 segmentation
 [SCCT-aligned model landmark audit](SEGMENTATION_ALPHA7.md). L-PLB† is a development candidate; AM*, S1* and LAD endpoint are approximate landmarks. The prior GLB exports and alpha.6 projection audit are historical.
+
+
+## Alpha.8 coronary dominance
+[Dominance reconstruction and limitations](DOMINANCE_ALPHA8.md). Right default, left and co options, independent Ramus. Left-sided synthetic anatomy is educational only; source data retained.

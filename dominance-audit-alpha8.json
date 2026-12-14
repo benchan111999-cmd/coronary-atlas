@@ -1,0 +1,257 @@
+{
+  "version": "0.3.0-alpha.8",
+  "sourceCommit": "e38ce279178eaba68538a4ff0105326ae0f34945",
+  "sourceBlob": "a0857cff88ec13fb98a900c03bc30c1608d216f6",
+  "originalCurvesPreserved": true,
+  "configs": {
+    "right": [
+      "pRCA",
+      "mRCA",
+      "dRCA",
+      "R-PDA",
+      "R-PLB",
+      "LM",
+      "pLAD",
+      "mLAD",
+      "dLAD",
+      "D1",
+      "D2",
+      "pLCx",
+      "dLCx",
+      "OM1",
+      "OM2",
+      "AM",
+      "Conus",
+      "RV1",
+      "S1",
+      "S2",
+      "PS1",
+      "PS2",
+      "S3"
+    ],
+    "left": [
+      "pRCA-left",
+      "mRCA-left",
+      "dRCA-left",
+      "LM",
+      "pLAD",
+      "mLAD",
+      "dLAD",
+      "D1",
+      "D2",
+      "pLCx-left",
+      "dLCx-left",
+      "OM1-left",
+      "OM2-left",
+      "L-PLB-left",
+      "AM-left",
+      "Conus-left",
+      "RV1-left",
+      "S1",
+      "S2",
+      "PS1-left",
+      "PS2-left",
+      "S3",
+      "L-PDA-left"
+    ],
+    "co": [
+      "pRCA",
+      "mRCA",
+      "dRCA",
+      "R-PDA",
+      "LM",
+      "pLAD",
+      "mLAD",
+      "dLAD",
+      "D1",
+      "D2",
+      "pLCx",
+      "dLCx",
+      "OM1",
+      "OM2",
+      "L-PLB",
+      "AM",
+      "Conus",
+      "RV1",
+      "S1",
+      "S2",
+      "PS1",
+      "PS2",
+      "S3"
+    ]
+  },
+  "geometry": {
+    "RCAOriginal": 96.81458759915284,
+    "RCALeft": 69.00044307205415,
+    "LCXOriginal": 63.69258082246014,
+    "LCXLeft": 118.3557557089169,
+    "LCXExtensionStartArc": 58.56354302586016,
+    "extensionControlPoints": [
+      [
+        16.36,
+        -5.090000000000003,
+        -35.639999999999986
+      ],
+      [
+        16.66062176232503,
+        -15.511554427267399,
+        -32.13274610620787
+      ],
+      [
+        -10.25,
+        -27.870000000000005,
+        -15.060000000000002
+      ],
+      [
+        -23.25,
+        -30.870000000000005,
+        -2.0600000000000023
+      ]
+    ],
+    "extensionMaxTurn": 8.574856718781632,
+    "sharedPDAExact": true
+  },
+  "junctions": [
+    {
+      "key": "LCX",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "RAMUS",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "D1",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "D2",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "OM1",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "key": "OM2",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "key": "R-PDA",
+      "parent": "RCA",
+      "gap": 0
+    },
+    {
+      "key": "R-PLB",
+      "parent": "RCA",
+      "gap": 0
+    },
+    {
+      "key": "L-PDA",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "key": "L-PLB",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "key": "AM",
+      "parent": "RCA",
+      "gap": 0
+    },
+    {
+      "key": "Conus",
+      "parent": "RCA",
+      "gap": 7.944109290391274e-15
+    },
+    {
+      "key": "RV1",
+      "parent": "RCA",
+      "gap": 5.347542221830668e-15
+    },
+    {
+      "key": "S1",
+      "parent": "LAD",
+      "gap": 8.215650382226158e-15
+    },
+    {
+      "key": "S2",
+      "parent": "LAD",
+      "gap": 6.153480596427404e-15
+    },
+    {
+      "key": "PS1",
+      "parent": "R-PDA",
+      "gap": 0
+    },
+    {
+      "key": "PS2",
+      "parent": "R-PDA",
+      "gap": 0
+    },
+    {
+      "key": "S3",
+      "parent": "LAD",
+      "gap": 1.0658141036401503e-14
+    },
+    {
+      "key": "LCX-left",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "AM-left",
+      "parent": "RCA-left",
+      "gap": 0
+    },
+    {
+      "key": "Conus-left",
+      "parent": "RCA-left",
+      "gap": 7.944109290391274e-15
+    },
+    {
+      "key": "RV1-left",
+      "parent": "RCA-left",
+      "gap": 5.347542221830668e-15
+    },
+    {
+      "key": "OM1-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "key": "OM2-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "key": "L-PLB-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "key": "L-PDA-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "key": "PS1-left",
+      "parent": "L-PDA-left",
+      "gap": 0
+    },
+    {
+      "key": "PS2-left",
+      "parent": "L-PDA-left",
+      "gap": 0
+    }
+  ],
+  "limitations": "All figures model units; no matched left-dominant CTA or true groove validation. Left short RCA and extended LCx are synthetic representative geometry; original L-PDA not displayed. No guarantee of absence of nonlocal vessel contact. Co uses invasive convention, not all SCCT codominant variants."
+}
