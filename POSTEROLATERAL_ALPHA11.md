@@ -222,3 +222,6 @@ Numerical results: {
 }
 
 Sampled clearance for L-PLB (nearest pair after exclusion of proximal 5 arc units): [{"mode":"left","k":"L-PLB-left","o":"LCX-left","clearance":1.3374240300484015},{"mode":"co","k":"L-PLB-co","o":"LCX-co","clearance":3.6372127417712723},{"mode":"co","k":"L-PLB-co","o":"OM2-co","clearance":21.8627278624003},{"mode":"left","k":"L-PLB-left","o":"L-PDA-left","clearance":26.094408184029636},{"mode":"co","k":"L-PLB-co","o":"R-PDA","clearance":26.104395743895566},{"mode":"left","k":"L-PLB-left","o":"PS1-left","clearance":26.761191242962855},{"mode":"left","k":"L-PLB-left","o":"PS2-left","clearance":28.653720574615637},{"mode":"left","k":"L-PLB-left","o":"OM2-left","clearance":28.986251763771605}]. Four orthographic projection checks recorded; not true angiogram validation.
+
+
+Post-commit regression: index.html 354/354; en.html 354/354. Simulated DOM/Canvas and mesh-array checks, not real browser. Main remains 6a67e1bcbf32a04d495861e9f60cd8077441ccb5.

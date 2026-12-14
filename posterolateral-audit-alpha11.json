@@ -838,5 +838,20 @@
       ]
     }
   ],
-  "limits": "Synthetic coordinates in assumed frame. No matched patient or validated groove. Surface distances are weak plausibility proxies. Sampled clearance excludes intended junctions within combined 5 arc units; not watertight or collision proof. Right R-PLB audited but unchanged."
+  "limits": "Synthetic coordinates in assumed frame. No matched patient or validated groove. Surface distances are weak plausibility proxies. Sampled clearance excludes intended junctions within combined 5 arc units; not watertight or collision proof. Right R-PLB audited but unchanged.",
+  "mockTests": {
+    "reports": [
+      {
+        "path": "index.html",
+        "passed": 354
+      },
+      {
+        "path": "en.html",
+        "passed": 354
+      }
+    ],
+    "realBrowser": false,
+    "realWebGL": false
+  },
+  "main": "6a67e1bcbf32a04d495861e9f60cd8077441ccb5"
 }
