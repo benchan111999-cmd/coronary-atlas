@@ -672,5 +672,30 @@
       "pdaRetention": 72.00329731972943
     }
   ],
-  "limitations": "No matched CCTA, myocardial groove segmentation or measured clinical angle. Clearance is sampled centerline distance minus illustrative radii, excludes intended junction within 5 units of combined parent-child arc distance; not a full collision test. Projections use orthographic assumed LPS."
+  "limitations": "No matched CCTA, myocardial groove segmentation or measured clinical angle. Clearance is sampled centerline distance minus illustrative radii, excludes intended junction within 5 units of combined parent-child arc distance; not a full collision test. Projections use orthographic assumed LPS.",
+  "lplbClearanceSensitivity": [
+    {
+      "cutoff": 5,
+      "clearance": -0.9707541595935137
+    },
+    {
+      "cutoff": 8,
+      "clearance": -0.6463326333341072
+    },
+    {
+      "cutoff": 10,
+      "clearance": -0.4528297854714787
+    },
+    {
+      "cutoff": 12,
+      "clearance": -0.22999423238134087
+    }
+  ],
+  "mockTests": {
+    "zh": 281,
+    "en": 281,
+    "realBrowser": false,
+    "actualWebGL": false,
+    "sharedSeam": "identical cross-key vertices and normals, matched radius and center"
+  }
 }
