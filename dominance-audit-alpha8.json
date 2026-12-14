@@ -253,5 +253,51 @@
       "gap": 0
     }
   ],
-  "limitations": "All figures model units; no matched left-dominant CTA or true groove validation. Left short RCA and extended LCx are synthetic representative geometry; original L-PDA not displayed. No guarantee of absence of nonlocal vessel contact. Co uses invasive convention, not all SCCT codominant variants."
+  "limitations": "All figures model units; no matched left-dominant CTA or true groove validation. Left short RCA and extended LCx are synthetic representative geometry; original L-PDA not displayed. No guarantee of absence of nonlocal vessel contact. Co uses invasive convention, not all SCCT codominant variants.",
+  "mockTests": {
+    "zh": 274,
+    "en": 274,
+    "scope": "simulated DOM/Canvas interactions and generated mesh arrays, no real WebGL or browser"
+  },
+  "extensionProximity": {
+    "method": "LCX-left synthetic extension sampled vertices, excluding first/last 6 units to omit intentional junctions; minimum distance to other centerline segments. Not a complete collision or lumen test.",
+    "checks": [
+      {
+        "other": "RCA-left",
+        "minSampleToPolyline": 34.36181235953162
+      },
+      {
+        "other": "AM-left",
+        "minSampleToPolyline": 34.16058585528931
+      },
+      {
+        "other": "L-PLB-left",
+        "minSampleToPolyline": 5.031842408408439
+      },
+      {
+        "other": "OM2-left",
+        "minSampleToPolyline": 26.202878727810557
+      },
+      {
+        "other": "LAD",
+        "minSampleToPolyline": 53.90379111952635
+      },
+      {
+        "other": "S1",
+        "minSampleToPolyline": 44.82324990991133
+      },
+      {
+        "other": "S2",
+        "minSampleToPolyline": 54.384789227755114
+      },
+      {
+        "other": "S3",
+        "minSampleToPolyline": 56.574443882387854
+      },
+      {
+        "other": "L-PDA-left",
+        "minSampleToPolyline": 5.345598136075895
+      }
+    ]
+  }
 }
