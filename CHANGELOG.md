@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0-alpha.4 — 2026-12-14
+- Single learner-facing CCTA model; remove native/landmark comparison navigation and hide unvalidated anatomy overlay controls.
+- Alpha.2 audit retains original main vessel geometry; alpha.3 remaps Conus/RV1 against fixed AM; alpha.4 remaps S1–S3 with native local-frame geometry. S1 projection limitation explicitly recorded.
+- Fractional branch junctions and exact contrast path offsets; retain original source files. Ramus independent variant; left-dominance alternatives withheld.
+
 ## 0.3.0-alpha.1 — 2026-12-14
 - Add separate native/CCTA landmark audit, ten branch origin comparisons and eight unapproved root candidates.
 - Add bilingual comparison viewer. No coronary geometry modified; main unchanged.

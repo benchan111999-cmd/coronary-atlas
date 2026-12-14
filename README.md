@@ -34,3 +34,7 @@ See [NOTICE](NOTICE.txt) and [third-party Apache 2.0 licence](THIRD_PARTY_LICENS
 
 ## Landmark mapping (development only)
 [Interactive audit](landmark.html) · [Method and QA](LANDMARK_MAPPING.md) · [Data](landmark-mapping.json). Candidate roots are not applied to the master CCTA model.
+
+
+## Single learner-facing roadmap (alpha)
+The native and landmark pages are developer evidence tools only, not alternate learner models. See [refinement record](REFINEMENT_ALPHA.md) and [refined branches](refined-side-branches.json). The main release remains unchanged; S1 and clinical validation still outstanding.

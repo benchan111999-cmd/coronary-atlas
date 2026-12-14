@@ -1,0 +1,2864 @@
+{
+  "version": "0.3.0-alpha.4",
+  "frame": "atlas-world L/S/A; provisional",
+  "branches": [
+    {
+      "id": "AM",
+      "parent": "RCA",
+      "side": "RCA",
+      "anchorIndex": 18,
+      "kind": "atlas-composite",
+      "label": "AM*",
+      "color": "#e9b45e",
+      "points": [
+        [
+          -43.87,
+          -20.33,
+          22.319999999999993
+        ],
+        [
+          -43.53,
+          -19.839,
+          22.624
+        ],
+        [
+          -43.078,
+          -19.918,
+          23.429
+        ],
+        [
+          -42.271,
+          -20.806,
+          24.683
+        ],
+        [
+          -41.381,
+          -22.135,
+          25.385
+        ],
+        [
+          -40.66,
+          -23.66,
+          24.791
+        ],
+        [
+          -40.032,
+          -25.242,
+          23.463
+        ],
+        [
+          -39.448,
+          -26.578,
+          22.413
+        ],
+        [
+          -38.752,
+          -27.559,
+          21.909
+        ],
+        [
+          -37.932,
+          -28.311,
+          21.617
+        ],
+        [
+          -37.101,
+          -28.926,
+          21.472
+        ],
+        [
+          -36.057,
+          -29.438,
+          21.783
+        ],
+        [
+          -34.486,
+          -29.818,
+          22.797
+        ],
+        [
+          -32.655,
+          -30.142,
+          24.159
+        ],
+        [
+          -31.202,
+          -30.53,
+          25.169
+        ],
+        [
+          -30.048,
+          -31.056,
+          25.636
+        ],
+        [
+          -28.651,
+          -31.861,
+          25.774
+        ],
+        [
+          -27.076,
+          -32.821,
+          25.843
+        ],
+        [
+          -25.718,
+          -33.539,
+          26.077
+        ],
+        [
+          -24.649,
+          -34.065,
+          26.512
+        ],
+        [
+          -23.6,
+          -34.712,
+          27.027
+        ],
+        [
+          -22.503,
+          -35.382,
+          27.57
+        ],
+        [
+          -21.475,
+          -35.801,
+          28.108
+        ],
+        [
+          -20.48,
+          -36.051,
+          28.485
+        ],
+        [
+          -19.469,
+          -36.34,
+          28.679
+        ],
+        [
+          -18.426,
+          -36.576,
+          29.061
+        ],
+        [
+          -17.28,
+          -36.579,
+          30.06
+        ],
+        [
+          -15.999,
+          -36.392,
+          31.446
+        ],
+        [
+          -14.755,
+          -36.259,
+          32.534
+        ],
+        [
+          -13.621,
+          -36.266,
+          33.154
+        ],
+        [
+          -12.543,
+          -36.358,
+          33.566
+        ],
+        [
+          -11.519,
+          -36.586,
+          33.855
+        ],
+        [
+          -10.375,
+          -37.079,
+          33.828
+        ],
+        [
+          -8.815,
+          -37.862,
+          33.359
+        ],
+        [
+          -7.039,
+          -38.664,
+          32.682
+        ],
+        [
+          -5.59,
+          -39.158,
+          32.198
+        ],
+        [
+          -4.305,
+          -39.396,
+          32.154
+        ],
+        [
+          -2.488,
+          -39.532,
+          32.639
+        ],
+        [
+          -0.121,
+          -39.606,
+          33.44
+        ],
+        [
+          2.279,
+          -39.697,
+          34.077
+        ],
+        [
+          4.361,
+          -39.839,
+          34.428
+        ],
+        [
+          5.916,
+          -39.884,
+          34.719
+        ],
+        [
+          7.061,
+          -39.814,
+          35.044
+        ],
+        [
+          8.303,
+          -39.761,
+          35.243
+        ],
+        [
+          9.815,
+          -39.756,
+          35.294
+        ],
+        [
+          11.307,
+          -39.707,
+          35.398
+        ],
+        [
+          12.708,
+          -39.598,
+          35.563
+        ],
+        [
+          14.075,
+          -39.541,
+          35.63
+        ],
+        [
+          15.348,
+          -39.594,
+          35.486
+        ],
+        [
+          16.519,
+          -39.694,
+          35.234
+        ],
+        [
+          17.622,
+          -39.719,
+          35.084
+        ],
+        [
+          18.668,
+          -39.605,
+          35.142
+        ],
+        [
+          19.696,
+          -39.367,
+          35.344
+        ],
+        [
+          20.825,
+          -39.069,
+          35.494
+        ],
+        [
+          22.134,
+          -38.823,
+          35.433
+        ],
+        [
+          23.627,
+          -38.697,
+          35.161
+        ]
+      ],
+      "r0": 0.85,
+      "r1": 0.3,
+      "descriptionZh": "急性邊緣支：向右室游離壁及心尖方向走行。BodyParts3D 衍生曲線配接到現有 mRCA／dRCA 近似分界；並非同病例 CCTA，管徑及分叉位置未經臨床驗證。",
+      "descriptionEn": "Acute marginal branch towards the RV free wall and apex. A BodyParts3D-derived curve fitted to the approximate mRCA/dRCA boundary; not matched-case CCTA. Calibre and junction are not clinically validated.",
+      "source": {
+        "source": "BodyParts3D, © The Database Center for Life Science; derived centerline via Sam Heuts, GraftViewer",
+        "url": "https://github.com/samuelheuts/GraftViewer",
+        "sourceBlob": "d1b69c32f920b7cc372da3e58bd931bab8dc8fa7",
+        "license": "CC BY-SA 2.1 Japan",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+        "changes": "Similarity placement using approximate acute-margin and LAD-tip landmarks and local RCA tangent; illustrative radii. Not matched-case registration."
+      },
+      "registration": {
+        "donorNearestParentIndex": 53,
+        "donorNearestParentGapMM": 2.6743576798925015,
+        "donorLengthMM": 91.47175114186244,
+        "scaleRelativeToDonorMM": 0.8928096244213644,
+        "transformedLengthAtlasUnits": 81.6660265583891,
+        "sourceTakeoffDeg": 109.83677430163831,
+        "transformedTakeoffDeg": 80.92494115234655,
+        "sourceAM": [
+          [
+            -0.3202,
+            -0.1801,
+            0.254
+          ],
+          [
+            -0.316,
+            -0.1757,
+            0.2571
+          ],
+          [
+            -0.3105,
+            -0.1777,
+            0.2645
+          ],
+          [
+            -0.3015,
+            -0.1886,
+            0.2751
+          ],
+          [
+            -0.2927,
+            -0.2034,
+            0.2796
+          ],
+          [
+            -0.2874,
+            -0.2186,
+            0.2711
+          ],
+          [
+            -0.284,
+            -0.2335,
+            0.2553
+          ],
+          [
+            -0.2805,
+            -0.2462,
+            0.2426
+          ],
+          [
+            -0.2749,
+            -0.256,
+            0.2356
+          ],
+          [
+            -0.2676,
+            -0.2638,
+            0.2308
+          ],
+          [
+            -0.2599,
+            -0.2704,
+            0.2276
+          ],
+          [
+            -0.2494,
+            -0.2766,
+            0.2288
+          ],
+          [
+            -0.2326,
+            -0.2826,
+            0.2365
+          ],
+          [
+            -0.2127,
+            -0.2886,
+            0.2474
+          ],
+          [
+            -0.1971,
+            -0.2946,
+            0.2552
+          ],
+          [
+            -0.1853,
+            -0.3012,
+            0.2578
+          ],
+          [
+            -0.1717,
+            -0.3104,
+            0.2565
+          ],
+          [
+            -0.1565,
+            -0.3212,
+            0.2541
+          ],
+          [
+            -0.1431,
+            -0.3296,
+            0.2539
+          ],
+          [
+            -0.1322,
+            -0.3361,
+            0.2563
+          ],
+          [
+            -0.1215,
+            -0.3439,
+            0.2594
+          ],
+          [
+            -0.1103,
+            -0.352,
+            0.2627
+          ],
+          [
+            -0.0996,
+            -0.3575,
+            0.2663
+          ],
+          [
+            -0.0893,
+            -0.3611,
+            0.2685
+          ],
+          [
+            -0.0791,
+            -0.3649,
+            0.2688
+          ],
+          [
+            -0.0683,
+            -0.3684,
+            0.271
+          ],
+          [
+            -0.0555,
+            -0.3703,
+            0.2795
+          ],
+          [
+            -0.0407,
+            -0.3708,
+            0.2919
+          ],
+          [
+            -0.0267,
+            -0.3715,
+            0.3013
+          ],
+          [
+            -0.0145,
+            -0.373,
+            0.306
+          ],
+          [
+            -0.0032,
+            -0.3751,
+            0.3086
+          ],
+          [
+            0.0073,
+            -0.3784,
+            0.3099
+          ],
+          [
+            0.0184,
+            -0.3841,
+            0.3076
+          ],
+          [
+            0.0329,
+            -0.3925,
+            0.3
+          ],
+          [
+            0.0493,
+            -0.401,
+            0.29
+          ],
+          [
+            0.0629,
+            -0.4064,
+            0.2827
+          ],
+          [
+            0.0756,
+            -0.4096,
+            0.2803
+          ],
+          [
+            0.0944,
+            -0.4127,
+            0.2826
+          ],
+          [
+            0.1192,
+            -0.4159,
+            0.2874
+          ],
+          [
+            0.1441,
+            -0.4191,
+            0.2905
+          ],
+          [
+            0.1654,
+            -0.4223,
+            0.2911
+          ],
+          [
+            0.1814,
+            -0.4241,
+            0.2919
+          ],
+          [
+            0.1934,
+            -0.4245,
+            0.2937
+          ],
+          [
+            0.2062,
+            -0.425,
+            0.2941
+          ],
+          [
+            0.2215,
+            -0.426,
+            0.2926
+          ],
+          [
+            0.2367,
+            -0.4266,
+            0.2917
+          ],
+          [
+            0.2511,
+            -0.4266,
+            0.2916
+          ],
+          [
+            0.265,
+            -0.427,
+            0.2905
+          ],
+          [
+            0.2776,
+            -0.4282,
+            0.2873
+          ],
+          [
+            0.289,
+            -0.4297,
+            0.2831
+          ],
+          [
+            0.2999,
+            -0.4305,
+            0.2801
+          ],
+          [
+            0.3106,
+            -0.4301,
+            0.2794
+          ],
+          [
+            0.3214,
+            -0.4286,
+            0.2803
+          ],
+          [
+            0.3332,
+            -0.4265,
+            0.2806
+          ],
+          [
+            0.3465,
+            -0.4248,
+            0.2785
+          ],
+          [
+            0.3613,
+            -0.4242,
+            0.2739
+          ]
+        ],
+        "sourceAMRadius": [
+          0.0041,
+          0.0053,
+          0.0157,
+          0.0097,
+          0.012,
+          0.0117,
+          0.0078,
+          0.005,
+          0.0087,
+          0.0091,
+          0.0051,
+          0.0061,
+          0.0059,
+          0.0049,
+          0.006,
+          0.0082,
+          0.0071,
+          0.0064,
+          0.0068,
+          0.005,
+          0.0068,
+          0.0066,
+          0.0063,
+          0.0063,
+          0.0065,
+          0.0068,
+          0.0061,
+          0.0064,
+          0.0044,
+          0.0064,
+          0.0067,
+          0.005,
+          0.003,
+          0.008,
+          0.0027,
+          0.0067,
+          0.0062,
+          0.0053,
+          0.004,
+          0.0045,
+          0.0047,
+          0.0056,
+          0.0051,
+          0.0052,
+          0.0049,
+          0.0045,
+          0.002,
+          0.005,
+          0.0045,
+          0.0037,
+          0.0044,
+          0.0047,
+          0.0044,
+          0.0036,
+          0.0033,
+          0.0031
+        ],
+        "sourceRCAWindow": [
+          [
+            -0.312,
+            -0.1422,
+            0.2668
+          ],
+          [
+            -0.3199,
+            -0.1519,
+            0.2552
+          ],
+          [
+            -0.327,
+            -0.1584,
+            0.2454
+          ],
+          [
+            -0.3327,
+            -0.1651,
+            0.2372
+          ],
+          [
+            -0.3356,
+            -0.1742,
+            0.2321
+          ]
+        ],
+        "sourceLADTip": [
+          0.4691,
+          -0.4177,
+          0.2133
+        ],
+        "targetLADTip": [
+          34.84,
+          -37.84,
+          30.53
+        ],
+        "sourceBasis": [
+          [
+            0.956390275225502,
+            -0.28789855491394817,
+            -0.04931595616581521
+          ],
+          [
+            -0.2420935084362185,
+            -0.6868366980489997,
+            -0.6853072912104393
+          ],
+          [
+            0.16342697031742,
+            0.6673603017048644,
+            -0.7265823099148929
+          ]
+        ],
+        "targetBasis": [
+          [
+            0.9711166776489474,
+            -0.2160367555028976,
+            0.10129421831403715
+          ],
+          [
+            -0.10541205519848552,
+            -0.7692970994912732,
+            -0.6301351214883562
+          ],
+          [
+            0.21405769551899329,
+            0.6012570939174815,
+            -0.7698501217789102
+          ]
+        ]
+      },
+      "refinement": {
+        "status": "retained",
+        "reason": "mid/distal RCA teaching landmark kept fixed"
+      }
+    },
+    {
+      "id": "Conus",
+      "parent": "RCA",
+      "side": "RCA",
+      "anchorIndex": 2,
+      "kind": "atlas-composite",
+      "label": "Conus*",
+      "color": "#e6c47c",
+      "points": [
+        [
+          -26.26907888144689,
+          21.378242225576187,
+          20.449719145992333
+        ],
+        [
+          -25.93095,
+          21.17352,
+          20.94015
+        ],
+        [
+          -25.62978,
+          20.13493,
+          22.33903
+        ],
+        [
+          -25.40127,
+          20.43648,
+          22.97794
+        ],
+        [
+          -24.94597,
+          20.08692,
+          23.4109
+        ],
+        [
+          -24.42154,
+          19.52283,
+          24.41387
+        ],
+        [
+          -23.73179,
+          19.39294,
+          24.94599
+        ],
+        [
+          -22.85298,
+          19.50601,
+          25.09112
+        ],
+        [
+          -21.84657,
+          19.42427,
+          25.40591
+        ],
+        [
+          -21.20604,
+          19.15752,
+          25.90883
+        ],
+        [
+          -20.57923,
+          18.73042,
+          26.6276
+        ],
+        [
+          -20.52995,
+          18.09573,
+          27.24234
+        ],
+        [
+          -20.02077,
+          17.34875,
+          28.05367
+        ],
+        [
+          -19.63667,
+          16.82355,
+          28.37515
+        ],
+        [
+          -18.6454,
+          16.55944,
+          28.75004
+        ],
+        [
+          -18.16637,
+          16.09004,
+          28.9694
+        ],
+        [
+          -17.79451,
+          15.09482,
+          29.54075
+        ],
+        [
+          -17.14714,
+          14.40369,
+          29.89085
+        ]
+      ],
+      "r0": 0.65,
+      "r1": 0.22,
+      "descriptionZh": "代表性 Conus；按 RCA 開口至 Acute marginal 地標重新定位，保留原有局部曲線。",
+      "descriptionEn": "Representative Conus; origin remapped between RCA ostium and acute marginal landmark; local curve retained.",
+      "source": {
+        "source": "BodyParts3D 4.0, © The Database Center for Life Science; OBJ mirror jixiangying/anatomy",
+        "url": "https://github.com/jixiangying/anatomy/blob/main/isa_BP3D_4.0_obj_99/FJ2670.obj",
+        "sourceBlob": "875fad3bb7f3ee3e43b3a6ae9bec6c993ab819e2",
+        "license": "CC BY-SA 2.1 Japan",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+        "changes": "Welded near-identical vertices (0.01 coordinate grid), graph geodesic endpoint-distance bins (1.8 units), centroid polyline, proximal orientation by nearest donor parent, normalized parent arc-length anchor, axis mapping (X,Z,-Y), uniform parent-length scaling, translation and rounding. Not patient registration."
+      },
+      "registration": {
+        "donorMesh": "FJ2670",
+        "donorParentMesh": "FJ2723",
+        "donorParentBlob": "9d8e437f2ec5aeba964d0775b80e4fb3d73ffee2",
+        "donorConnectedCoverage": 1,
+        "donorNearestParentGapMM": 0.46326955636839573,
+        "donorParentArcFraction": 0.14335541386953568,
+        "scaleRelativeToDonorMM": 0.5385395161197354,
+        "donorLengthMM": 31.012340440238173,
+        "transformedLengthAtlasUnits": 16.701510727384065,
+        "targetJunctionGap": 0
+      },
+      "anchorSegment": 2,
+      "anchorT": 0.7882815038412393,
+      "refinement": {
+        "status": "alpha candidate displayed in development",
+        "method": "RCA ostium-AM piecewise arc mapping; rotate previous curve by local parent tangent change (no length or radius change)",
+        "frame": {
+          "previousTangent": [
+            -0.8864279417216625,
+            -0.253111209808869,
+            0.3875309272873428
+          ],
+          "targetTangent": [
+            -0.895384287028323,
+            -0.011720041455492311,
+            0.44513999951820005
+          ]
+        },
+        "scale": 1,
+        "previousPoints": [
+          [
+            -29.89,
+            20.97,
+            22.099999999999994
+          ],
+          [
+            -29.533,
+            20.788,
+            22.586
+          ],
+          [
+            -29.062,
+            19.686,
+            23.886
+          ],
+          [
+            -28.928,
+            19.955,
+            24.565
+          ],
+          [
+            -28.423,
+            19.664,
+            24.986
+          ],
+          [
+            -27.824,
+            19.115,
+            25.955
+          ],
+          [
+            -27.142,
+            19.076,
+            26.511
+          ],
+          [
+            -26.315,
+            19.357,
+            26.719
+          ],
+          [
+            -25.327,
+            19.457,
+            27.083
+          ],
+          [
+            -24.662,
+            19.278,
+            27.593
+          ],
+          [
+            -23.983,
+            18.916,
+            28.3
+          ],
+          [
+            -23.818,
+            18.241,
+            28.848
+          ],
+          [
+            -23.187,
+            17.533,
+            29.607
+          ],
+          [
+            -22.709,
+            17.069,
+            29.895
+          ],
+          [
+            -21.698,
+            16.982,
+            30.299
+          ],
+          [
+            -21.136,
+            16.604,
+            30.497
+          ],
+          [
+            -20.576,
+            15.653,
+            30.984
+          ],
+          [
+            -19.806,
+            15.081,
+            31.299
+          ]
+        ],
+        "previousAnchorIndex": 4,
+        "metrics": {
+          "id": "Conus",
+          "parent": "RCA",
+          "previousFraction": 0.13919587302051012,
+          "newFraction": 0.09776881537641675,
+          "rootShift": 4.000144792208347,
+          "rootGap": 7.944109290391274e-15,
+          "previousLength": 16.701510727384065,
+          "length": 16.701508679989026,
+          "earlyAngle": 83.08033515509294,
+          "chordAngle": 105.14268458432625,
+          "delta": [
+            9.12193888144689,
+            -6.974552225576188,
+            9.441130854007667
+          ],
+          "separation": null
+        }
+      }
+    },
+    {
+      "id": "RV1",
+      "parent": "RCA",
+      "side": "RCA",
+      "anchorIndex": 11,
+      "kind": "atlas-composite",
+      "label": "RV1*",
+      "color": "#e4a489",
+      "points": [
+        [
+          -44.00496059807711,
+          0.10998591041176198,
+          27.41419309388425
+        ],
+        [
+          -43.71428,
+          -0.41506,
+          28.01931
+        ],
+        [
+          -43.49889,
+          -1.08668,
+          28.65173
+        ],
+        [
+          -42.97643,
+          -1.54911,
+          29.02302
+        ],
+        [
+          -42.48601,
+          -2.54541,
+          29.31295
+        ],
+        [
+          -41.88597,
+          -3.09135,
+          29.76853
+        ],
+        [
+          -41.42141,
+          -3.68786,
+          30.30999
+        ],
+        [
+          -40.92062,
+          -3.9366,
+          30.8409
+        ],
+        [
+          -39.77606,
+          -4.1435,
+          31.65746
+        ],
+        [
+          -39.41159,
+          -4.52319,
+          31.90767
+        ],
+        [
+          -38.82972,
+          -4.94193,
+          32.35026
+        ],
+        [
+          -37.74497,
+          -5.87233,
+          32.68332
+        ],
+        [
+          -37.58505,
+          -6.12358,
+          32.9115
+        ],
+        [
+          -36.72004,
+          -6.84377,
+          33.0311
+        ],
+        [
+          -36.04895,
+          -7.59597,
+          33.26624
+        ],
+        [
+          -35.18762,
+          -8.50815,
+          33.44406
+        ],
+        [
+          -34.65879,
+          -8.96667,
+          33.50881
+        ],
+        [
+          -33.91964,
+          -9.19401,
+          33.74577
+        ],
+        [
+          -32.93761,
+          -9.36098,
+          33.91926
+        ],
+        [
+          -32.14198,
+          -9.53788,
+          34.08435
+        ],
+        [
+          -30.94343,
+          -10.03585,
+          34.04643
+        ],
+        [
+          -30.1261,
+          -10.24751,
+          34.10287
+        ],
+        [
+          -29.20949,
+          -9.97739,
+          34.23761
+        ]
+      ],
+      "r0": 0.72,
+      "r1": 0.24,
+      "descriptionZh": "代表性 RV1；按 RCA 開口至 Acute marginal 地標重新定位，保留原有局部曲線。",
+      "descriptionEn": "Representative RV1; origin remapped between RCA ostium and acute marginal landmark; local curve retained.",
+      "source": {
+        "source": "BodyParts3D 4.0, © The Database Center for Life Science; OBJ mirror jixiangying/anatomy",
+        "url": "https://github.com/jixiangying/anatomy/blob/main/isa_BP3D_4.0_obj_99/FJ2671.obj",
+        "sourceBlob": "25cbeb581fcb12e95825792ed949f7de5a8b6a25",
+        "license": "CC BY-SA 2.1 Japan",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+        "changes": "Welded near-identical vertices (0.01 coordinate grid), graph geodesic endpoint-distance bins (1.8 units), centroid polyline, proximal orientation by nearest donor parent, normalized parent arc-length anchor, axis mapping (X,Z,-Y), uniform parent-length scaling, translation and rounding. Not patient registration."
+      },
+      "registration": {
+        "donorMesh": "FJ2671",
+        "donorParentMesh": "FJ2723",
+        "donorParentBlob": "9d8e437f2ec5aeba964d0775b80e4fb3d73ffee2",
+        "donorConnectedCoverage": 1,
+        "donorNearestParentGapMM": 1.2755685093455997,
+        "donorParentArcFraction": 0.24374505086225726,
+        "scaleRelativeToDonorMM": 0.5385395161197354,
+        "donorLengthMM": 38.91408507936369,
+        "transformedLengthAtlasUnits": 20.956254138548967,
+        "targetJunctionGap": 0
+      },
+      "anchorSegment": 11,
+      "anchorT": 0.6891536919613601,
+      "refinement": {
+        "status": "alpha candidate displayed in development",
+        "method": "RCA ostium-AM piecewise arc mapping; rotate previous curve by local parent tangent change (no length or radius change)",
+        "frame": {
+          "previousTangent": [
+            -0.5504057994247827,
+            -0.7919165343584262,
+            0.26442703827200753
+          ],
+          "targetTangent": [
+            -0.2946369537754583,
+            -0.9545193570501703,
+            -0.04562743129355219
+          ]
+        },
+        "scale": 1,
+        "previousPoints": [
+          [
+            -37.28,
+            15.200000000000003,
+            25.450000000000003
+          ],
+          [
+            -37.06,
+            14.797,
+            26.168
+          ],
+          [
+            -36.948,
+            14.291,
+            26.961
+          ],
+          [
+            -36.525,
+            13.81,
+            27.424
+          ],
+          [
+            -36.292,
+            12.83,
+            27.974
+          ],
+          [
+            -35.806,
+            12.272,
+            28.538
+          ],
+          [
+            -35.45,
+            11.733,
+            29.207
+          ],
+          [
+            -34.965,
+            11.497,
+            29.758
+          ],
+          [
+            -33.815,
+            11.179,
+            30.53
+          ],
+          [
+            -33.537,
+            10.789,
+            30.862
+          ],
+          [
+            -33.035,
+            10.349,
+            31.376
+          ],
+          [
+            -32.213,
+            9.258,
+            31.912
+          ],
+          [
+            -32.097,
+            9.042,
+            32.196
+          ],
+          [
+            -31.457,
+            8.152,
+            32.478
+          ],
+          [
+            -30.993,
+            7.324,
+            32.891
+          ],
+          [
+            -30.401,
+            6.276,
+            33.287
+          ],
+          [
+            -30.016,
+            5.713,
+            33.457
+          ],
+          [
+            -29.342,
+            5.343,
+            33.708
+          ],
+          [
+            -28.43,
+            4.936,
+            33.866
+          ],
+          [
+            -27.699,
+            4.575,
+            34.03
+          ],
+          [
+            -26.704,
+            3.742,
+            34.075
+          ],
+          [
+            -25.978,
+            3.313,
+            34.145
+          ],
+          [
+            -25.013,
+            3.314,
+            34.137
+          ]
+        ],
+        "previousAnchorIndex": 7,
+        "metrics": {
+          "id": "RV1",
+          "parent": "RCA",
+          "previousFraction": 0.2438919653731144,
+          "newFraction": 0.41690783706170625,
+          "rootShift": 16.637057275243233,
+          "rootGap": 5.347542221830668e-15,
+          "previousLength": 20.956254138548967,
+          "length": 20.9562464101207,
+          "earlyAngle": 58.532424768037906,
+          "chordAngle": 75.00550397536516,
+          "delta": [
+            14.795470598077113,
+            -10.087375910411762,
+            6.823416906115746
+          ],
+          "separation": null
+        }
+      }
+    },
+    {
+      "id": "S1",
+      "parent": "LAD",
+      "side": "LCA",
+      "anchorIndex": 7,
+      "kind": "atlas-composite",
+      "label": "S1*",
+      "color": "#c9b6f0",
+      "points": [
+        [
+          18.69883429146052,
+          34.73230297251615,
+          1.7838490722624707
+        ],
+        [
+          19.1216,
+          34.43035,
+          2.05045
+        ],
+        [
+          17.10407,
+          34.2143,
+          1.01476
+        ],
+        [
+          13.79702,
+          34.07197,
+          -1.26191
+        ],
+        [
+          12.26711,
+          33.63063,
+          -3.63205
+        ],
+        [
+          11.88685,
+          33.10473,
+          -5.86349
+        ],
+        [
+          11.42288,
+          32.81459,
+          -7.76859
+        ],
+        [
+          11.99372,
+          32.24485,
+          -9.62151
+        ],
+        [
+          13.43064,
+          31.30869,
+          -11.6364
+        ]
+      ],
+      "r0": 0.55,
+      "r1": 0.16,
+      "descriptionZh": "代表性 LAD 室間隔穿支；按 LM／D1／D2／遠端地標映射起點及同源局部座標配接，心肌方向尚待驗證，非經核實的第一主要穿支。 此近段候選保留原圖譜較鈍的分叉方向，Cranial 投照下未能通過與 D2 的局部對側分離檢查；尚待修訂。",
+      "descriptionEn": "Representative LAD septal perforator; origin transferred between LM/D1/D2/distal landmarks. Native local frame, approximate myocardial direction; not a verified first major perforator. This proximal candidate has an obtuse native-derived take-off and fails the local D2 separation proxy in tested cranial views; clinical geometry remains unverified.",
+      "source": {
+        "source": "BodyParts3D 4.0, © The Database Center for Life Science; OBJ mirror jixiangying/anatomy",
+        "url": "https://github.com/jixiangying/anatomy/blob/main/isa_BP3D_4.0_obj_99/FJ2734.obj",
+        "sourceBlob": "63c904da11f57b2126f2c50d903cf289046680aa",
+        "license": "CC BY-SA 2.1 Japan",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+        "changes": "Welded near-identical vertices (0.01 coordinate grid), graph geodesic endpoint-distance bins (1.8 units), centroid polyline, proximal orientation by nearest donor parent, normalized parent arc-length anchor, axis mapping (X,Z,-Y), uniform parent-length scaling, translation and rounding. Not patient registration. Subsequent orientation correction: one pass of interior 1:2:1 smoothing, rigid frame rotation of chord to local LAD/PDA-derived inward direction with opposing D2 regularizer (0.65), no measured septal surface. Original attachment unchanged."
+      },
+      "registration": {
+        "donorMesh": "FJ2734",
+        "donorParentMesh": "FJ2631",
+        "donorParentBlob": "98ec28a9ee29f86398122d0c0120266427e7b60b",
+        "donorConnectedCoverage": 1,
+        "donorNearestParentGapMM": 0.7558114411523875,
+        "donorParentArcFraction": 0.37876705509494607,
+        "scaleRelativeToDonorMM": 1.0240821718518622,
+        "donorLengthMM": 19.309537829780037,
+        "transformedLengthAtlasUnits": 18.70763805912952,
+        "targetJunctionGap": 0,
+        "orientationCorrection": {
+          "version": "0.2.3.3-dev",
+          "previousPoints": [
+            [
+              25.730000000000004,
+              23.439999999999998,
+              22.700000000000003
+            ],
+            [
+              24.481,
+              24.123,
+              22.269
+            ],
+            [
+              23.282,
+              24.577,
+              21.31
+            ],
+            [
+              21.859,
+              25.281,
+              19.936
+            ],
+            [
+              20.444,
+              25.671,
+              18.545
+            ],
+            [
+              18.884,
+              27.468,
+              15.446
+            ],
+            [
+              19.148,
+              27.765,
+              14.181
+            ],
+            [
+              20.922,
+              26.818,
+              13.39
+            ],
+            [
+              21.641,
+              26.751,
+              12.018
+            ],
+            [
+              22.982,
+              26.769,
+              10.332
+            ],
+            [
+              23.463,
+              26.792,
+              8.947
+            ]
+          ],
+          "sourceLocalTangent": [
+            0.702488819875775,
+            -2.080000000000382,
+            2.7428198757763766
+          ],
+          "targetLADUnitTangent": [
+            0.07754847123405306,
+            -0.584007005589791,
+            0.8080359224881696
+          ],
+          "matchedParentArcFraction": 0.37981851171992737,
+          "referencePDA": [
+            -7.80426097971114,
+            -34.22736061118295,
+            -2.5052787776341088
+          ],
+          "inwardFromPDA": [
+            -0.4874251061346977,
+            -0.7292206987899315,
+            -0.480264446285484
+          ],
+          "projectedDiagonalDirection": [
+            0.8655527150456656,
+            -0.3627797437792714,
+            -0.34526707775361815
+          ],
+          "diagonalRegularizer": 0.65,
+          "guideUnit": [
+            -0.8838234929179719,
+            -0.41531094409164504,
+            -0.21534356986913367
+          ],
+          "sourceChordUnit": [
+            -0.1581336375276341,
+            0.23381735906159212,
+            -0.9593347670567046
+          ],
+          "sourceFrameTangent": [
+            0.13856548753726033,
+            -0.9566904749862571,
+            -0.2560135557624457
+          ],
+          "sourceFrameNormal": [
+            -0.9776468474586518,
+            -0.1734150445377557,
+            0.11888592844457273
+          ],
+          "targetFrameNormal": [
+            -0.4613483152408136,
+            0.6974615667832548,
+            0.5483658403700129
+          ],
+          "method": "one pass 1:2:1 interior smoothing; rigid rotation between chord-aligned frames; target chord approximately perpendicular to LAD by design; exact root unchanged; not anatomical registration",
+          "monotonicInward": true,
+          "metrics": {
+            "id": "S1",
+            "oldEarlyAngle": 130.63093558434977,
+            "newEarlyAngle": 110.65781623028435,
+            "oldChordAngle": 157.51668756964688,
+            "newChordAngle": 89.99907399946895,
+            "oldLength": 19.775443585502693,
+            "newLength": 18.70763805912952,
+            "delta": [
+              -12.670000000000003,
+              -5.953999999999997,
+              -3.0870000000000033
+            ],
+            "projections": [
+              {
+                "view": "RAO 10 / CRA 40",
+                "oldDelta": [
+                  -4.620742563531972,
+                  -11.020695546832503
+                ],
+                "newDelta": [
+                  -13.013566155122493,
+                  4.021100441986441
+                ],
+                "oldSeparationSign": -1,
+                "newSeparationSign": -1
+              },
+              {
+                "view": "LAO 40 / CRA 30",
+                "oldDelta": [
+                  7.1036352434682515,
+                  -8.899221522172788
+                ],
+                "newDelta": [
+                  -7.721497743215105,
+                  -0.09813385118582474
+                ],
+                "oldSeparationSign": 1,
+                "newSeparationSign": -1
+              },
+              {
+                "view": "AP / CRA 30",
+                "oldDelta": [
+                  -2.267000000000003,
+                  -9.779417153485443
+                ],
+                "newDelta": [
+                  -12.670000000000003,
+                  3.612815254132544
+                ],
+                "oldSeparationSign": -1,
+                "newSeparationSign": -1
+              }
+            ]
+          }
+        }
+      },
+      "anchorSegment": 7,
+      "anchorT": 0.1720118246415592,
+      "refinement": {
+        "status": "alpha candidate displayed in development",
+        "method": "native mesh centreline, one interior smoothing pass, native/target LAD-PDA local frame rotation, preserve prior teaching length",
+        "frame": {
+          "nativeTangent": [
+            0.2264689100556855,
+            -0.6188364045380066,
+            0.7521657644407
+          ],
+          "nativeInward": [
+            -0.4948180536159435,
+            -0.7382538943186493,
+            -0.45840624051061746
+          ],
+          "targetTangent": [
+            0.5894274681672997,
+            -0.25339306042841453,
+            0.7670509870253793
+          ],
+          "targetInward": [
+            -0.4043292873744772,
+            -0.9145733013901989,
+            0.008573433120982066
+          ]
+        },
+        "scale": 1.1646947704330697,
+        "previousPoints": [
+          [
+            25.730000000000004,
+            23.439999999999998,
+            22.700000000000003
+          ],
+          [
+            24.425,
+            24.16,
+            22.571
+          ],
+          [
+            22.828,
+            24.652,
+            22.478
+          ],
+          [
+            20.908,
+            24.991,
+            22.411
+          ],
+          [
+            18.467,
+            25.14,
+            22.107
+          ],
+          [
+            15.898,
+            24.852,
+            21.396
+          ],
+          [
+            14.696,
+            23.833,
+            20.888
+          ],
+          [
+            14.646,
+            22.236,
+            20.76
+          ],
+          [
+            14.375,
+            20.529,
+            20.475
+          ],
+          [
+            13.774,
+            18.885,
+            19.999
+          ],
+          [
+            13.06,
+            17.486,
+            19.613
+          ]
+        ],
+        "previousAnchorIndex": 13,
+        "metrics": {
+          "id": "S1",
+          "parent": "LAD",
+          "previousFraction": 0.3798185117199275,
+          "newFraction": 0.17763796068148735,
+          "rootShift": 24.78787540867378,
+          "rootGap": 6.7787275892400296e-15,
+          "previousLength": 18.70763805912952,
+          "length": 18.707641252133627,
+          "earlyAngle": 139.30488824932434,
+          "chordAngle": 147.74693941492717,
+          "delta": [
+            -5.268194291460521,
+            -3.4236129725161533,
+            -13.420249072262472
+          ],
+          "separation": [
+            {
+              "a": -10,
+              "c": 40,
+              "oppositeLocalSide": false
+            },
+            {
+              "a": 40,
+              "c": 30,
+              "oppositeLocalSide": false
+            },
+            {
+              "a": 0,
+              "c": 30,
+              "oppositeLocalSide": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "S2",
+      "parent": "LAD",
+      "side": "LCA",
+      "anchorIndex": 12,
+      "kind": "atlas-composite",
+      "label": "S2*",
+      "color": "#ad99db",
+      "points": [
+        [
+          25.60634228574533,
+          24.21878049828473,
+          21.571294480526525
+        ],
+        [
+          24.34259,
+          24.09218,
+          21.55228
+        ],
+        [
+          22.47507,
+          24.10838,
+          20.49524
+        ],
+        [
+          20.67882,
+          23.99742,
+          19.0334
+        ],
+        [
+          19.15118,
+          23.65738,
+          17.73148
+        ],
+        [
+          17.49275,
+          23.33969,
+          16.74811
+        ],
+        [
+          15.91961,
+          23.03181,
+          15.99655
+        ],
+        [
+          14.74994,
+          22.60375,
+          14.75757
+        ],
+        [
+          13.57091,
+          21.98398,
+          13.47974
+        ],
+        [
+          12.05012,
+          21.17018,
+          12.9126
+        ],
+        [
+          10.62578,
+          20.466,
+          12.35195
+        ]
+      ],
+      "r0": 0.5,
+      "r1": 0.15,
+      "descriptionZh": "代表性 LAD 室間隔穿支；按 LM／D1／D2／遠端地標映射起點及同源局部座標配接，心肌方向尚待驗證，非經核實的第一主要穿支。",
+      "descriptionEn": "Representative LAD septal perforator; origin transferred between LM/D1/D2/distal landmarks. Native local frame, approximate myocardial direction; not a verified first major perforator.",
+      "source": {
+        "source": "BodyParts3D 4.0, © The Database Center for Life Science; OBJ mirror jixiangying/anatomy",
+        "url": "https://github.com/jixiangying/anatomy/blob/main/isa_BP3D_4.0_obj_99/FJ2733.obj",
+        "sourceBlob": "83ab832d2a4d3c455242e2c70eb1c39bacbaa3b7",
+        "license": "CC BY-SA 2.1 Japan",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+        "changes": "Welded near-identical vertices (0.01 coordinate grid), graph geodesic endpoint-distance bins (1.8 units), centroid polyline, proximal orientation by nearest donor parent, normalized parent arc-length anchor, axis mapping (X,Z,-Y), uniform parent-length scaling, translation and rounding. Not patient registration. Subsequent orientation correction: one pass of interior 1:2:1 smoothing, rigid frame rotation of chord to local LAD/PDA-derived inward direction with opposing D2 regularizer (0.65), no measured septal surface. Original attachment unchanged."
+      },
+      "registration": {
+        "donorMesh": "FJ2733",
+        "donorParentMesh": "FJ2631",
+        "donorParentBlob": "98ec28a9ee29f86398122d0c0120266427e7b60b",
+        "donorConnectedCoverage": 1,
+        "donorNearestParentGapMM": 1.501428008955861,
+        "donorParentArcFraction": 0.5638610086558955,
+        "scaleRelativeToDonorMM": 1.0240821718518622,
+        "donorLengthMM": 22.12624051661984,
+        "transformedLengthAtlasUnits": 18.598268990510107,
+        "targetJunctionGap": 0,
+        "orientationCorrection": {
+          "version": "0.2.3.3-dev",
+          "previousPoints": [
+            [
+              27.42,
+              9.259999999999998,
+              37.31
+            ],
+            [
+              26.94,
+              9.815,
+              36.259
+            ],
+            [
+              25.279,
+              10.068,
+              35.221
+            ],
+            [
+              24.241,
+              10.891,
+              33.86
+            ],
+            [
+              23.103,
+              11.492,
+              32.036
+            ],
+            [
+              21.806,
+              11.856,
+              30.441
+            ],
+            [
+              20.448,
+              13.2,
+              26.961
+            ],
+            [
+              19.551,
+              11.939,
+              28.987
+            ],
+            [
+              19.081,
+              12.026,
+              27.375
+            ],
+            [
+              18.541,
+              12.003,
+              25.86
+            ],
+            [
+              16.927,
+              11.855,
+              24.594
+            ],
+            [
+              16.242,
+              11.928,
+              23.474
+            ]
+          ],
+          "sourceLocalTangent": [
+            -1.4455800000000139,
+            -3.6476666666669644,
+            1.6136499999999785
+          ],
+          "targetLADUnitTangent": [
+            0.126723221932783,
+            -0.8182129290148215,
+            0.5607752025686954
+          ],
+          "matchedParentArcFraction": 0.5441417310997037,
+          "referencePDA": [
+            -1.6026927167585248,
+            -35.37526642332999,
+            0.3210398285404139
+          ],
+          "inwardFromPDA": [
+            -0.4797659424213453,
+            -0.5453665021956782,
+            -0.6873136247561296
+          ],
+          "projectedDiagonalDirection": [
+            0.9722509274467421,
+            -0.009618881942930068,
+            -0.23374261740024588
+          ],
+          "diagonalRegularizer": 0.65,
+          "guideUnit": [
+            -0.8256080120904561,
+            -0.40036466505566537,
+            -0.39759218471558316
+          ],
+          "sourceChordUnit": [
+            -0.6214789496863171,
+            0.14833653943130218,
+            -0.7692595050867673
+          ],
+          "sourceFrameTangent": [
+            -0.4807837111874632,
+            -0.8474793174729688,
+            0.22500184335325088
+          ],
+          "sourceFrameNormal": [
+            -0.6185555255218421,
+            0.5096813490065107,
+            0.5980083480364643
+          ],
+          "targetFrameNormal": [
+            -0.5498296421574779,
+            0.41259633755991054,
+            0.7262586500945296
+          ],
+          "method": "one pass 1:2:1 interior smoothing; rigid rotation between chord-aligned frames; target chord approximately perpendicular to LAD by design; exact root unchanged; not anatomical registration",
+          "monotonicInward": true,
+          "metrics": {
+            "id": "S2",
+            "oldEarlyAngle": 132.76585954372888,
+            "newEarlyAngle": 96.29866813880503,
+            "oldChordAngle": 129.16149330260438,
+            "newChordAngle": 89.99957087631866,
+            "oldLength": 22.656848149527406,
+            "newLength": 18.598268990510107,
+            "delta": [
+              -14.849000000000002,
+              -7.200999999999998,
+              -7.151000000000003
+            ],
+            "projections": [
+              {
+                "view": "RAO 10 / CRA 40",
+                "oldDelta": [
+                  -13.41077724937011,
+                  -9.554626000525367
+                ],
+                "newDelta": [
+                  -15.865168442974499,
+                  2.6469731308077042
+                ],
+                "oldSeparationSign": -1,
+                "newSeparationSign": -1
+              },
+              {
+                "view": "LAO 40 / CRA 30",
+                "oldDelta": [
+                  0.33076458243902174,
+                  -11.202591185332043
+                ],
+                "newDelta": [
+                  -6.778419739005261,
+                  -1.2751195818378758
+                ],
+                "oldSeparationSign": -1,
+                "newSeparationSign": -1
+              },
+              {
+                "view": "AP / CRA 30",
+                "oldDelta": [
+                  -11.178,
+                  -9.228555777296885
+                ],
+                "newDelta": [
+                  -14.849000000000002,
+                  2.66074893265174
+                ],
+                "oldSeparationSign": -1,
+                "newSeparationSign": -1
+              }
+            ]
+          }
+        }
+      },
+      "anchorSegment": 12,
+      "anchorT": 0.7368984803092133,
+      "refinement": {
+        "status": "alpha candidate displayed in development",
+        "method": "native mesh centreline, one interior smoothing pass, native/target LAD-PDA local frame rotation, preserve prior teaching length",
+        "frame": {
+          "nativeTangent": [
+            -0.13203442915492858,
+            -0.8846563567655487,
+            0.44715773497954664
+          ],
+          "nativeInward": [
+            -0.3155274065970347,
+            -0.39013379335983694,
+            -0.8650075600622308
+          ],
+          "targetTangent": [
+            0.08430050691372269,
+            -0.5739353152415398,
+            0.8145499852388949
+          ],
+          "targetInward": [
+            -0.4907550134471069,
+            -0.7353558590519624,
+            -0.46734492330021127
+          ]
+        },
+        "scale": 1.0235622872940746,
+        "previousPoints": [
+          [
+            27.42,
+            9.259999999999998,
+            37.31
+          ],
+          [
+            26.21,
+            8.977,
+            36.689
+          ],
+          [
+            24.636,
+            8.49,
+            36.211
+          ],
+          [
+            22.884,
+            8.029,
+            35.474
+          ],
+          [
+            21.113,
+            7.475,
+            34.489
+          ],
+          [
+            19.053,
+            6.76,
+            33.14
+          ],
+          [
+            17.306,
+            6.058,
+            32.232
+          ],
+          [
+            16.641,
+            5.381,
+            32.479
+          ],
+          [
+            16.084,
+            4.665,
+            32.217
+          ],
+          [
+            14.977,
+            3.789,
+            31.315
+          ],
+          [
+            13.693,
+            2.828,
+            30.731
+          ],
+          [
+            12.571,
+            2.059,
+            30.159
+          ]
+        ],
+        "previousAnchorIndex": 17,
+        "metrics": {
+          "id": "S2",
+          "parent": "LAD",
+          "previousFraction": 0.5441417310997038,
+          "newFraction": 0.36880254197109724,
+          "rootShift": 21.789018328714214,
+          "rootGap": 5.0242958677880805e-15,
+          "previousLength": 18.598268990510107,
+          "length": 18.59826927547294,
+          "earlyAngle": 108.97344542924417,
+          "chordAngle": 111.59156168253863,
+          "delta": [
+            -14.98056228574533,
+            -3.7527804982847286,
+            -9.219344480526525
+          ],
+          "separation": [
+            {
+              "a": -10,
+              "c": 40,
+              "oppositeLocalSide": true
+            },
+            {
+              "a": 40,
+              "c": 30,
+              "oppositeLocalSide": true
+            },
+            {
+              "a": 0,
+              "c": 30,
+              "oppositeLocalSide": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "PS1",
+      "label": "PS1*",
+      "parent": "R-PDA",
+      "side": "RCA",
+      "anchorIndex": 3,
+      "kind": "atlas-composite",
+      "color": "#c7a1e6",
+      "points": [
+        [
+          -14,
+          -33.120000000000005,
+          -3.239999999999995
+        ],
+        [
+          -13.962,
+          -32.237,
+          -3.672
+        ],
+        [
+          -14.156,
+          -31.376,
+          -3.918
+        ],
+        [
+          -14.592,
+          -30.528,
+          -4.028
+        ],
+        [
+          -15.18,
+          -29.713,
+          -3.89
+        ],
+        [
+          -16.004,
+          -28.817,
+          -3.264
+        ],
+        [
+          -16.67,
+          -27.853,
+          -2.78
+        ],
+        [
+          -16.814,
+          -27.184,
+          -2.788
+        ],
+        [
+          -16.989,
+          -26.655,
+          -2.596
+        ],
+        [
+          -17.397,
+          -25.883,
+          -2.167
+        ],
+        [
+          -17.862,
+          -25.079,
+          -1.785
+        ]
+      ],
+      "r0": 0.43,
+      "r1": 0.13,
+      "descriptionZh": "較近端的代表性後室間隔穿支，由右側 PDA 分出，向 LAD／室間隔內側近似方向延伸。PS 編號只表示模型排序；並非 AV nodal artery。跨圖譜配接，管徑及走向尚未經同病例驗證。",
+      "descriptionEn": "More proximal represented posterior septal perforator from the right PDA, directed towards the approximate LAD/septal interior. PS number is model order, not an AV nodal artery. Cross-atlas fit; calibre and course are not validated against a matched case.",
+      "source": {
+        "source": "BodyParts3D 4.0, © The Database Center for Life Science; OBJ mirror jixiangying/anatomy",
+        "url": "https://github.com/jixiangying/anatomy/blob/main/isa_BP3D_4.0_obj_99/FJ2735.obj",
+        "sourceBlob": "8a185a6bea29670df19649d3e8ccffe38435151b",
+        "license": "CC BY-SA 2.1 Japan",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+        "changes": "Weld 0.01-unit grid; mesh geodesic endpoint-distance centroid bins (~1.8 units); orient by nearest donor PDA; one 1:2:1 smoothing pass; normalized parent arc-length junction; uniform parent-length scale; rigid local-frame rotation aligning donor transverse chord to LAD-directed inward guide, preserves donor chord angle; translate and round."
+      },
+      "registration": {
+        "donorMesh": "FJ2735",
+        "donorParentMesh": "FJ2692",
+        "donorParentBlob": "423a1a44a4e0625d0c061b9bd8e9904dcb3b7184",
+        "donorConnectedCoverage": 1,
+        "donorNearestParentGapMM": 0.6487129177056251,
+        "donorParentArcFraction": 0.21440333652896626,
+        "scaleRelativeToDonorMM": 0.5251539485917733,
+        "donorLengthMM": 21.605111365278002,
+        "transformedLengthAtlasUnits": 9.761624263658302,
+        "targetJunctionGap": 0,
+        "sourcePoints": [
+          [
+            12.682282352941176,
+            -125.54641176470587,
+            1183.6535294117646
+          ],
+          [
+            13.853145454545455,
+            -124.27927272727271,
+            1184.6254545454547
+          ],
+          [
+            14.257225,
+            -123.23800000000001,
+            1185.8775
+          ],
+          [
+            14.119211111111111,
+            -122.12155555555556,
+            1187.4344444444441
+          ],
+          [
+            13.86109,
+            -120.9279,
+            1188.8529999999998
+          ],
+          [
+            12.64437037037037,
+            -121.03403703703704,
+            1191.1485185185186
+          ],
+          [
+            10.882155576923076,
+            -120.5770576923077,
+            1194.4530769230773
+          ],
+          [
+            12.771999999999998,
+            -119.4645,
+            1194.5700000000002
+          ],
+          [
+            11.758500000000002,
+            -119.826,
+            1195.595
+          ],
+          [
+            11.767175,
+            -119.39325000000001,
+            1197.835
+          ],
+          [
+            11.189040909090911,
+            -119.06527272727273,
+            1199.526818181818
+          ]
+        ],
+        "sourceTangent": [
+          0.8025499753078102,
+          -0.3558786395418774,
+          0.47881513243761986
+        ],
+        "sourceTransverseChord": [
+          0.46236882751493175,
+          0.8782200277827538,
+          -0.12224831345964104
+        ],
+        "targetTangent": [
+          0.984424701666171,
+          -0.16725662406949482,
+          -0.054159287793932344
+        ],
+        "targetInward": [
+          0.17386532651342082,
+          0.9718616934680904,
+          0.15892041091602088
+        ],
+        "referenceLAD": [
+          21.885733411719084,
+          32.80026073921081,
+          6.902619354852087
+        ],
+        "targetParentArcFraction": 0.22850025528523618,
+        "metrics": {
+          "id": "PS1",
+          "parent": "R-PDA",
+          "anchorIndex": 3,
+          "donorRootGap": 0.6487129177056251,
+          "sourceLength": 21.605111365278002,
+          "targetLength": 9.761624263658302,
+          "sourceEarly": 100.2056505855473,
+          "targetEarly": 102.56716903817944,
+          "sourceChord": 125.32243594754473,
+          "targetChord": 125.32132907725368,
+          "delta": [
+            -3.8619999999999983,
+            8.041000000000004,
+            1.454999999999995
+          ],
+          "progress": [
+            0,
+            0.7961071402241146,
+            1.560055763871196,
+            2.2909079523715254,
+            3.0026734372645363,
+            3.8296806627983164,
+            4.72767850672697,
+            5.351546009351862,
+            5.865747131952509,
+            6.6132641623753745,
+            7.374501184064897
+          ]
+        }
+      },
+      "refinement": {
+        "status": "retained",
+        "reason": "posterior septal roots already closely match normalized donor proportions; direction unvalidated"
+      }
+    },
+    {
+      "id": "PS2",
+      "label": "PS2*",
+      "parent": "R-PDA",
+      "side": "RCA",
+      "anchorIndex": 5,
+      "kind": "atlas-composite",
+      "color": "#ad82d2",
+      "points": [
+        [
+          -8.049999999999997,
+          -34.18000000000001,
+          -2.5999999999999943
+        ],
+        [
+          -7.658,
+          -33.384,
+          -2.656
+        ],
+        [
+          -7.127,
+          -32.575,
+          -2.559
+        ],
+        [
+          -6.66,
+          -31.755,
+          -2.406
+        ],
+        [
+          -6.457,
+          -30.941,
+          -2.157
+        ],
+        [
+          -6.457,
+          -30.028,
+          -1.605
+        ],
+        [
+          -6.489,
+          -28.938,
+          -0.738
+        ],
+        [
+          -6.271,
+          -28.089,
+          -0.26
+        ],
+        [
+          -5.908,
+          -27.818,
+          -0.444
+        ],
+        [
+          -5.619,
+          -27.405,
+          -0.387
+        ],
+        [
+          -5.359,
+          -26.629,
+          0.035
+        ]
+      ],
+      "r0": 0.39,
+      "r1": 0.12,
+      "descriptionZh": "較遠端的代表性後室間隔穿支，由右側 PDA 分出，向 LAD／室間隔內側近似方向延伸。PS 編號只表示模型排序；並非 AV nodal artery。跨圖譜配接，管徑及走向尚未經同病例驗證。",
+      "descriptionEn": "More distal represented posterior septal perforator from the right PDA, directed towards the approximate LAD/septal interior. PS number is model order, not an AV nodal artery. Cross-atlas fit; calibre and course are not validated against a matched case.",
+      "source": {
+        "source": "BodyParts3D 4.0, © The Database Center for Life Science; OBJ mirror jixiangying/anatomy",
+        "url": "https://github.com/jixiangying/anatomy/blob/main/isa_BP3D_4.0_obj_99/FJ2736.obj",
+        "sourceBlob": "2171724217f3cce27fbf915df44bb0b50e50e42d",
+        "license": "CC BY-SA 2.1 Japan",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+        "changes": "Weld 0.01-unit grid; mesh geodesic endpoint-distance centroid bins (~1.8 units); orient by nearest donor PDA; one 1:2:1 smoothing pass; normalized parent arc-length junction; uniform parent-length scale; rigid local-frame rotation aligning donor transverse chord to LAD-directed inward guide, preserves donor chord angle; translate and round."
+      },
+      "registration": {
+        "donorMesh": "FJ2736",
+        "donorParentMesh": "FJ2692",
+        "donorParentBlob": "423a1a44a4e0625d0c061b9bd8e9904dcb3b7184",
+        "donorConnectedCoverage": 1,
+        "donorNearestParentGapMM": 0.37067750134057087,
+        "donorParentArcFraction": 0.38112047863763465,
+        "scaleRelativeToDonorMM": 0.5251539485917733,
+        "donorLengthMM": 21.905188065137047,
+        "transformedLengthAtlasUnits": 9.06814115090924,
+        "targetJunctionGap": 0,
+        "sourcePoints": [
+          [
+            23.39361818181818,
+            -131.1077878787879,
+            1179.6815151515152
+          ],
+          [
+            24.10267333333333,
+            -130.16453333333328,
+            1180.9700000000003
+          ],
+          [
+            25.209466666666668,
+            -129.9126666666667,
+            1182.1966666666667
+          ],
+          [
+            26.62242222222222,
+            -129.27488888888888,
+            1184.0822222222223
+          ],
+          [
+            26.56113333333333,
+            -129.07083333333333,
+            1185.0116666666668
+          ],
+          [
+            27.15495,
+            -129.0845,
+            1187.57
+          ],
+          [
+            26.4873,
+            -129.99733333333333,
+            1189.6066666666668
+          ],
+          [
+            27.590586363636362,
+            -130.46613636363634,
+            1193.3277272727273
+          ],
+          [
+            28.128389999999996,
+            -129.03109999999998,
+            1191.1519999999998
+          ],
+          [
+            28.748683333333332,
+            -129.23100000000002,
+            1192.8733333333332
+          ],
+          [
+            29.325563636363636,
+            -129.25509090909094,
+            1194.498787878788
+          ]
+        ],
+        "sourceTangent": [
+          0.944701189460527,
+          -0.09197650522636773,
+          0.31476973348498694
+        ],
+        "sourceTransverseChord": [
+          0.15827361754490382,
+          0.9685469075245782,
+          -0.19200611946973348
+        ],
+        "targetTangent": [
+          0.9439901686549255,
+          -0.17877335937358632,
+          0.27734932388799494
+        ],
+        "targetInward": [
+          0.10679929289627779,
+          0.9608088541688176,
+          0.2558129331907582
+        ],
+        "referenceLAD": [
+          25.658670054112658,
+          23.889226893247965,
+          22.048924536475077
+        ],
+        "targetParentArcFraction": 0.37346412832527376,
+        "metrics": {
+          "id": "PS2",
+          "parent": "R-PDA",
+          "anchorIndex": 5,
+          "donorRootGap": 0.37067750134057087,
+          "sourceLength": 21.905188065137047,
+          "targetLength": 9.06814115090924,
+          "sourceEarly": 70.53281103948989,
+          "targetEarly": 71.23495496850892,
+          "sourceChord": 76.8409404092694,
+          "targetChord": 76.83962924671563,
+          "delta": [
+            2.690999999999997,
+            7.5510000000000055,
+            2.6349999999999945
+          ],
+          "progress": [
+            0,
+            0.7923436464750415,
+            1.6511622885450397,
+            2.5280401975242217,
+            3.3955162816400826,
+            4.413943504617511,
+            5.679597391365229,
+            6.640884936471126,
+            6.892962699565123,
+            7.3352230891757415,
+            8.216531633970275
+          ]
+        }
+      },
+      "refinement": {
+        "status": "retained",
+        "reason": "posterior septal roots already closely match normalized donor proportions; direction unvalidated"
+      }
+    },
+    {
+      "id": "S3",
+      "label": "S3*",
+      "parent": "LAD",
+      "side": "LCA",
+      "anchorIndex": 17,
+      "kind": "atlas-composite",
+      "color": "#b699df",
+      "points": [
+        [
+          28.0117768422933,
+          5.742678486651075,
+          39.452065471399706
+        ],
+        [
+          26.33363,
+          5.60393,
+          39.18306
+        ],
+        [
+          24.16635,
+          5.63557,
+          38.90801
+        ],
+        [
+          22.57718,
+          5.51247,
+          37.97765
+        ],
+        [
+          21.56941,
+          5.18877,
+          36.64025
+        ],
+        [
+          20.40814,
+          4.72901,
+          35.85242
+        ],
+        [
+          19.27116,
+          4.04117,
+          35.13093
+        ],
+        [
+          17.96742,
+          3.64549,
+          34.22654
+        ],
+        [
+          16.9786,
+          3.36971,
+          33.10399
+        ],
+        [
+          17.02645,
+          2.49319,
+          31.14881
+        ],
+        [
+          17.04975,
+          1.67882,
+          29.24368
+        ],
+        [
+          16.93737,
+          1.38446,
+          28.03603
+        ]
+      ],
+      "r0": 0.43,
+      "r1": 0.13,
+      "descriptionZh": "代表性 LAD 室間隔穿支；按 LM／D1／D2／遠端地標映射起點及同源局部座標配接，心肌方向尚待驗證，非經核實的第一主要穿支。",
+      "descriptionEn": "Representative LAD septal perforator; origin transferred between LM/D1/D2/distal landmarks. Native local frame, approximate myocardial direction; not a verified first major perforator.",
+      "source": {
+        "source": "BodyParts3D 4.0, © The Database Center for Life Science; OBJ mirror jixiangying/anatomy",
+        "url": "https://github.com/jixiangying/anatomy/blob/main/isa_BP3D_4.0_obj_99/FJ2732.obj",
+        "sourceBlob": "29e95ef43a77e1882495bcede855ceb29f8b67ea",
+        "license": "CC BY-SA 2.1 Japan",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+        "changes": "Weld 0.01-unit vertices; root-seeded graph geodesic distance bins at 1.5 units using vertices within 0.6 of donor LAD centerline; two 1:2:1 smoothing passes; normalized LAD parent arc-length mapping; rigid local-frame rotation preserving donor chord angle; parent-length scaling; translate and round."
+      },
+      "registration": {
+        "donorMesh": "FJ2732",
+        "donorParentMesh": "FJ2631",
+        "donorParentBlob": "98ec28a9ee29f86398122d0c0120266427e7b60b",
+        "donorConnectedCoverage": 1,
+        "donorNearestParentGapMM": 0.5049263776794051,
+        "previousExtractionGap": 11.591311257153704,
+        "donorParentArcFraction": 0.7024409258885362,
+        "targetParentArcFraction": 0.7004240894469536,
+        "scaleRelativeToDonorMM": 1.0240821718518622,
+        "donorLengthMM": 23.17621147290687,
+        "transformedLengthAtlasUnits": 19.04982552065395,
+        "targetJunctionGap": 0,
+        "sourcePoints": [
+          [
+            55.047516666666674,
+            -165.67416666666668,
+            1205.6066666666666
+          ],
+          [
+            54.67001666666666,
+            -166.13333333333333,
+            1206.41875
+          ],
+          [
+            52.55131666666667,
+            -164.57783333333336,
+            1207.4366666666667
+          ],
+          [
+            51.86055000000001,
+            -163.10118749999998,
+            1208.2631250000002
+          ],
+          [
+            51.55789000000001,
+            -162.2371,
+            1208.689
+          ],
+          [
+            52.17551724137932,
+            -160.13675862068968,
+            1208.6789655172413
+          ],
+          [
+            50.34345624999999,
+            -159.2870625,
+            1209.3600000000001
+          ],
+          [
+            50.585509090909085,
+            -157.95922727272725,
+            1208.7109090909091
+          ],
+          [
+            51.13735789473684,
+            -156.60094736842103,
+            1208.7468421052633
+          ],
+          [
+            49.22234482758621,
+            -155.51006896551718,
+            1210.0772413793102
+          ],
+          [
+            50.692295238095234,
+            -154.1257142857143,
+            1209.4561904761906
+          ],
+          [
+            51.95656,
+            -152.2405,
+            1208.651
+          ],
+          [
+            52.30576153846153,
+            -150.94957692307693,
+            1208.6969230769232
+          ],
+          [
+            52.8501,
+            -150.372,
+            1208.75
+          ]
+        ],
+        "sourceTangent": [
+          -0.3943948402558061,
+          -0.9012342481297972,
+          0.17952587550967736
+        ],
+        "sourceTransverseChord": [
+          -0.26943695175192245,
+          -0.07336569425696587,
+          -0.9602193519903802
+        ],
+        "sourceFrameNormal": [
+          0.8785536062245886,
+          -0.4270764625967023,
+          -0.2138907573637959
+        ],
+        "targetTangent": [
+          0.25542534527275634,
+          -0.9470709304146213,
+          0.19445962500189232
+        ],
+        "targetInward": [
+          -0.7194660132469424,
+          -0.32054876429940715,
+          -0.6161307860257219
+        ],
+        "targetFrameNormal": [
+          0.6458533492789551,
+          0.017468327616187856,
+          -0.7632616253654114
+        ],
+        "referencePDA": [
+          4.07462478782848,
+          -36.332437464638076,
+          3.5070449323168855
+        ],
+        "diagonalRegularizer": 0.65,
+        "sourceEarly": 105.21216550313756,
+        "targetEarly": 109.4428709959648,
+        "sourceChord": 107.38422561776866,
+        "targetChord": 107.38296764283066,
+        "rootSeedThreshold": 0.6,
+        "rootSeedCount": 1,
+        "rootSeedParentIndices": [
+          44
+        ],
+        "binSpacing": 1.5,
+        "smoothingPasses": 2
+      },
+      "anchorSegment": 17,
+      "anchorT": 0.8334885102722572,
+      "refinement": {
+        "status": "alpha candidate displayed in development",
+        "method": "native mesh centreline, one interior smoothing pass, native/target LAD-PDA local frame rotation, preserve prior teaching length",
+        "frame": {
+          "nativeTangent": [
+            -0.38146837592069244,
+            -0.9159247880265449,
+            0.12475440213057869
+          ],
+          "nativeInward": [
+            -0.03520839613711268,
+            -0.12046521673920813,
+            -0.9920929897935112
+          ],
+          "targetTangent": [
+            0.15941118440798865,
+            -0.8615092311974889,
+            0.48206837569701005
+          ],
+          "targetInward": [
+            -0.4905240657834402,
+            -0.4928900606829714,
+            -0.7186414467362845
+          ]
+        },
+        "scale": 1.020633926960843,
+        "previousPoints": [
+          [
+            31.439999999999998,
+            -8.260000000000005,
+            44.6
+          ],
+          [
+            30.218,
+            -7.977,
+            45.101
+          ],
+          [
+            28.538,
+            -7.859,
+            45.234
+          ],
+          [
+            26.856,
+            -7.803,
+            44.864
+          ],
+          [
+            25.543,
+            -7.757,
+            44.077
+          ],
+          [
+            24.335,
+            -7.856,
+            43.205
+          ],
+          [
+            23.165,
+            -8.152,
+            42.438
+          ],
+          [
+            22.181,
+            -8.458,
+            41.616
+          ],
+          [
+            21.167,
+            -8.577,
+            40.779
+          ],
+          [
+            20.171,
+            -8.579,
+            39.854
+          ],
+          [
+            19.641,
+            -8.645,
+            38.414
+          ],
+          [
+            19.471,
+            -8.758,
+            36.643
+          ],
+          [
+            19.297,
+            -8.764,
+            35.191
+          ],
+          [
+            19.115,
+            -8.631,
+            34.162
+          ]
+        ],
+        "previousAnchorIndex": 21,
+        "metrics": {
+          "id": "S3",
+          "parent": "LAD",
+          "previousFraction": 0.7004240894469536,
+          "newFraction": 0.5774292401935602,
+          "rootShift": 15.30780679033782,
+          "rootGap": 5.687116766346677e-15,
+          "previousLength": 19.04982552065395,
+          "length": 19.04982129603188,
+          "earlyAngle": 101.6266957756479,
+          "chordAngle": 102.30321494609223,
+          "delta": [
+            -11.0744068422933,
+            -4.358218486651075,
+            -11.416035471399706
+          ],
+          "separation": [
+            {
+              "a": -10,
+              "c": 40,
+              "oppositeLocalSide": true
+            },
+            {
+              "a": 40,
+              "c": 30,
+              "oppositeLocalSide": true
+            },
+            {
+              "a": 0,
+              "c": 30,
+              "oppositeLocalSide": true
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "pending": [
+    [
+      "SAN-R",
+      "RCA"
+    ],
+    [
+      "AVN-R",
+      "distal RCA or R-PLB"
+    ],
+    [
+      "D3",
+      "LAD"
+    ],
+    [
+      "OM3",
+      "LCX"
+    ],
+    [
+      "SAN-L",
+      "LCX"
+    ],
+    [
+      "AVN-L",
+      "distal LCX or L-PLB"
+    ],
+    [
+      "Conus separate ostium",
+      "Aortic root geometry not available"
+    ],
+    [
+      "Additional RV branches",
+      "Donor continuation fragments not yet merged"
+    ],
+    [
+      "Proximal first major septal / other anterior septals",
+      "FJ2732 recovered as distal S3; no proximal measured donor verified"
+    ],
+    [
+      "Additional posterior septals / left-origin PDA variant",
+      "PS1/PS2 from right PDA added; other origins not validated"
+    ]
+  ],
+  "baseSource": "side-branches.json",
+  "baseCommit": "8773a49779ad8d22c1f432f27e512c3a98e712ca",
+  "policy": "single representative right-sided roadmap; original cohort trunks retained; no claimed population coverage; developmental branches, S1 unresolved projection"
+}
