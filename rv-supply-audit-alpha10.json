@@ -1,0 +1,826 @@
+{
+  "version": "0.3.0-alpha.10",
+  "sourceCommit": "7d42d0e219c66aa5658c726bce2707505cf0678b",
+  "sourceBlob": "652a06762c06f1d24f706a72d4075f5fe29e6e40",
+  "AM": {
+    "before": 81.6660265583891,
+    "after": 46.30911140426921,
+    "root": [
+      -43.87,
+      -20.33,
+      22.319999999999993
+    ],
+    "tip": [
+      -10.375,
+      -37.079,
+      33.828
+    ],
+    "preservedSourcePrefix": 33
+  },
+  "RCA": {
+    "before": 69.00044307205415,
+    "after": 75.26713482402508,
+    "AMarc": 62.04690694027948,
+    "terminalContinuationLength": 13.251937408643048,
+    "terminalJoinAngle": 2.5447965979543015
+  },
+  "terminalBranches": [
+    {
+      "id": "RVt1-left",
+      "controls": [
+        [
+          -39.61,
+          -26.049999999999997,
+          15.739999999999995
+        ],
+        [
+          -38.61,
+          -29.049999999999997,
+          17.139999999999993
+        ],
+        [
+          -35,
+          -33.5,
+          19.3
+        ],
+        [
+          -31.7,
+          -35.5,
+          19.5
+        ]
+      ],
+      "length": 13.125476448046761,
+      "anchor": 71.84326274697548
+    },
+    {
+      "id": "RVt2-left",
+      "controls": [
+        [
+          -37.88,
+          -27.25,
+          13.040000000000006
+        ],
+        [
+          -36.263117162259626,
+          -28.37153722849044,
+          10.516541235896534
+        ],
+        [
+          -31.3,
+          -32.4,
+          8.1
+        ],
+        [
+          -27.8,
+          -34,
+          9.5
+        ]
+      ],
+      "length": 13.251937408643048,
+      "anchor": 75.26713482402508
+    }
+  ],
+  "joins": [
+    {
+      "k": "LCX",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "k": "RAMUS",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "k": "D1",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "k": "D2",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "k": "OM1",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "k": "OM2",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "k": "R-PDA",
+      "parent": "RCA",
+      "gap": 0
+    },
+    {
+      "k": "R-PLB",
+      "parent": "RCA",
+      "gap": 0
+    },
+    {
+      "k": "L-PDA",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "k": "L-PLB",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "k": "AM",
+      "parent": "RCA",
+      "gap": 0
+    },
+    {
+      "k": "Conus",
+      "parent": "RCA",
+      "gap": 7.944109290391274e-15
+    },
+    {
+      "k": "RV1",
+      "parent": "RCA",
+      "gap": 5.347542221830668e-15
+    },
+    {
+      "k": "S1",
+      "parent": "LAD",
+      "gap": 8.215650382226158e-15
+    },
+    {
+      "k": "S2",
+      "parent": "LAD",
+      "gap": 6.153480596427404e-15
+    },
+    {
+      "k": "PS1",
+      "parent": "R-PDA",
+      "gap": 0
+    },
+    {
+      "k": "PS2",
+      "parent": "R-PDA",
+      "gap": 0
+    },
+    {
+      "k": "S3",
+      "parent": "LAD",
+      "gap": 1.0658141036401503e-14
+    },
+    {
+      "k": "LCX-left",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "k": "AM-left",
+      "parent": "RCA-left",
+      "gap": 0
+    },
+    {
+      "k": "Conus-left",
+      "parent": "RCA-left",
+      "gap": 7.944109290391274e-15
+    },
+    {
+      "k": "RV1-left",
+      "parent": "RCA-left",
+      "gap": 5.347542221830668e-15
+    },
+    {
+      "k": "OM1-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "k": "OM2-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "k": "L-PLB-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "k": "L-PDA-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "k": "PS1-left",
+      "parent": "L-PDA-left",
+      "gap": 0
+    },
+    {
+      "k": "PS2-left",
+      "parent": "L-PDA-left",
+      "gap": 0
+    },
+    {
+      "k": "RVt1-left",
+      "parent": "RCA-left",
+      "gap": 0
+    },
+    {
+      "k": "RVt2-left",
+      "parent": "RCA-left",
+      "gap": 0
+    }
+  ],
+  "clearance": [
+    {
+      "mode": "left",
+      "k": "RCA-left",
+      "o": "RV1-left",
+      "min": 0.738338631323701
+    },
+    {
+      "mode": "right",
+      "k": "RCA",
+      "o": "AM",
+      "min": 0.9005690134745175
+    },
+    {
+      "mode": "co",
+      "k": "RCA",
+      "o": "AM",
+      "min": 0.9005690134745175
+    },
+    {
+      "mode": "left",
+      "k": "RCA-left",
+      "o": "Conus-left",
+      "min": 1.2356966226303818
+    },
+    {
+      "mode": "left",
+      "k": "RCA-left",
+      "o": "AM-left",
+      "min": 1.2693983855577167
+    },
+    {
+      "mode": "left",
+      "k": "RCA-left",
+      "o": "RVt1-left",
+      "min": 2.4932644408694022
+    },
+    {
+      "mode": "left",
+      "k": "RVt1-left",
+      "o": "RVt2-left",
+      "min": 2.7592684081883565
+    },
+    {
+      "mode": "left",
+      "k": "AM-left",
+      "o": "RVt1-left",
+      "min": 3.0966411335666892
+    },
+    {
+      "mode": "left",
+      "k": "RCA-left",
+      "o": "RVt2-left",
+      "min": 4.1562529834620054
+    },
+    {
+      "mode": "left",
+      "k": "AM-left",
+      "o": "RVt2-left",
+      "min": 7.55444184840869
+    },
+    {
+      "mode": "right",
+      "k": "AM",
+      "o": "RV1",
+      "min": 15.477983953097985
+    },
+    {
+      "mode": "left",
+      "k": "AM-left",
+      "o": "RV1-left",
+      "min": 15.477983953097985
+    },
+    {
+      "mode": "co",
+      "k": "AM",
+      "o": "RV1",
+      "min": 15.477983953097985
+    },
+    {
+      "mode": "left",
+      "k": "RV1-left",
+      "o": "RVt1-left",
+      "min": 24.448697687843065
+    },
+    {
+      "mode": "left",
+      "k": "L-PDA-left",
+      "o": "RVt2-left",
+      "min": 24.998248897716618
+    },
+    {
+      "mode": "right",
+      "k": "R-PDA",
+      "o": "AM",
+      "min": 25.553948105218886
+    },
+    {
+      "mode": "co",
+      "k": "R-PDA",
+      "o": "AM",
+      "min": 25.553948105218886
+    },
+    {
+      "mode": "right",
+      "k": "R-PLB",
+      "o": "AM",
+      "min": 25.603948105218887
+    },
+    {
+      "mode": "left",
+      "k": "PS1-left",
+      "o": "RVt2-left",
+      "min": 25.811797909244326
+    },
+    {
+      "mode": "left",
+      "k": "RV1-left",
+      "o": "RVt2-left",
+      "min": 26.913943077130316
+    },
+    {
+      "mode": "left",
+      "k": "LAD",
+      "o": "RCA-left",
+      "min": 27.144586435032902
+    },
+    {
+      "mode": "left",
+      "k": "LCX-left",
+      "o": "RVt2-left",
+      "min": 27.624805697160184
+    },
+    {
+      "mode": "left",
+      "k": "S2",
+      "o": "RCA-left",
+      "min": 28.22344838758529
+    },
+    {
+      "mode": "left",
+      "k": "PS2-left",
+      "o": "RVt2-left",
+      "min": 28.45960364322451
+    },
+    {
+      "mode": "right",
+      "k": "AM",
+      "o": "PS1",
+      "min": 29.3339447292059
+    },
+    {
+      "mode": "co",
+      "k": "AM",
+      "o": "PS1",
+      "min": 29.3339447292059
+    },
+    {
+      "mode": "left",
+      "k": "S1",
+      "o": "RCA-left",
+      "min": 31.502903559551452
+    },
+    {
+      "mode": "left",
+      "k": "AM-left",
+      "o": "L-PDA-left",
+      "min": 32.14370742770637
+    },
+    {
+      "mode": "right",
+      "k": "AM",
+      "o": "PS2",
+      "min": 32.391933214191816
+    },
+    {
+      "mode": "co",
+      "k": "AM",
+      "o": "PS2",
+      "min": 32.391933214191816
+    },
+    {
+      "mode": "left",
+      "k": "AM-left",
+      "o": "PS1-left",
+      "min": 32.72725115848838
+    },
+    {
+      "mode": "left",
+      "k": "AM-left",
+      "o": "PS2-left",
+      "min": 32.746222429713136
+    },
+    {
+      "mode": "left",
+      "k": "L-PDA-left",
+      "o": "RVt1-left",
+      "min": 33.60114957318644
+    },
+    {
+      "mode": "left",
+      "k": "RCA-left",
+      "o": "LCX-left",
+      "min": 33.719217409449364
+    },
+    {
+      "mode": "left",
+      "k": "PS1-left",
+      "o": "RVt1-left",
+      "min": 34.17704548023358
+    },
+    {
+      "mode": "left",
+      "k": "RCA-left",
+      "o": "L-PDA-left",
+      "min": 35.99949639761183
+    },
+    {
+      "mode": "left",
+      "k": "PS2-left",
+      "o": "RVt1-left",
+      "min": 36.03738210644492
+    },
+    {
+      "mode": "left",
+      "k": "RCA-left",
+      "o": "PS1-left",
+      "min": 36.9436129495009
+    },
+    {
+      "mode": "left",
+      "k": "LCX-left",
+      "o": "RVt1-left",
+      "min": 36.954036797869314
+    },
+    {
+      "mode": "left",
+      "k": "LCX-left",
+      "o": "AM-left",
+      "min": 37.07745104650517
+    },
+    {
+      "mode": "left",
+      "k": "D1",
+      "o": "RCA-left",
+      "min": 38.58084018701473
+    },
+    {
+      "mode": "left",
+      "k": "RCA-left",
+      "o": "PS2-left",
+      "min": 39.6569588911164
+    },
+    {
+      "mode": "left",
+      "k": "S3",
+      "o": "RCA-left",
+      "min": 41.58295433920095
+    },
+    {
+      "mode": "right",
+      "k": "AM",
+      "o": "Conus",
+      "min": 42.26770504807676
+    },
+    {
+      "mode": "left",
+      "k": "AM-left",
+      "o": "Conus-left",
+      "min": 42.26770504807676
+    },
+    {
+      "mode": "co",
+      "k": "AM",
+      "o": "Conus",
+      "min": 42.26770504807676
+    },
+    {
+      "mode": "left",
+      "k": "D2",
+      "o": "RCA-left",
+      "min": 42.28904784987107
+    },
+    {
+      "mode": "right",
+      "k": "LAD",
+      "o": "AM",
+      "min": 44.84150581972328
+    },
+    {
+      "mode": "left",
+      "k": "LAD",
+      "o": "AM-left",
+      "min": 44.84150581972328
+    },
+    {
+      "mode": "co",
+      "k": "LAD",
+      "o": "AM",
+      "min": 44.84150581972328
+    },
+    {
+      "mode": "left",
+      "k": "RCA-left",
+      "o": "OM1-left",
+      "min": 46.162618546725206
+    },
+    {
+      "mode": "right",
+      "k": "AM",
+      "o": "S3",
+      "min": 47.24841493958535
+    },
+    {
+      "mode": "left",
+      "k": "S3",
+      "o": "AM-left",
+      "min": 47.24841493958535
+    },
+    {
+      "mode": "co",
+      "k": "AM",
+      "o": "S3",
+      "min": 47.24841493958535
+    },
+    {
+      "mode": "left",
+      "k": "Conus-left",
+      "o": "RVt1-left",
+      "min": 47.700586924610924
+    },
+    {
+      "mode": "left",
+      "k": "Conus-left",
+      "o": "RVt2-left",
+      "min": 48.79658579445302
+    },
+    {
+      "mode": "left",
+      "k": "RCA-left",
+      "o": "OM2-left",
+      "min": 56.873670995524684
+    },
+    {
+      "mode": "left",
+      "k": "S3",
+      "o": "RVt2-left",
+      "min": 59.73563415395788
+    },
+    {
+      "mode": "left",
+      "k": "S3",
+      "o": "RVt1-left",
+      "min": 61.39538722332651
+    },
+    {
+      "mode": "left",
+      "k": "RCA-left",
+      "o": "L-PLB-left",
+      "min": 64.34012490049358
+    },
+    {
+      "mode": "right",
+      "k": "AM",
+      "o": "S2",
+      "min": 64.56980468849514
+    },
+    {
+      "mode": "left",
+      "k": "S2",
+      "o": "AM-left",
+      "min": 64.56980468849514
+    },
+    {
+      "mode": "co",
+      "k": "AM",
+      "o": "S2",
+      "min": 64.56980468849514
+    },
+    {
+      "mode": "left",
+      "k": "LAD",
+      "o": "RVt2-left",
+      "min": 65.7274315863669
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "RVt2-left",
+      "min": 65.93314457845447
+    },
+    {
+      "mode": "left",
+      "k": "S2",
+      "o": "RVt2-left",
+      "min": 66.457459059911
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "AM-left",
+      "min": 66.81355885618899
+    },
+    {
+      "mode": "co",
+      "k": "L-PLB",
+      "o": "AM",
+      "min": 66.81355885618899
+    },
+    {
+      "mode": "left",
+      "k": "LAD",
+      "o": "RVt1-left",
+      "min": 67.02857755205692
+    },
+    {
+      "mode": "left",
+      "k": "S1",
+      "o": "RVt2-left",
+      "min": 67.50151662818385
+    },
+    {
+      "mode": "left",
+      "k": "S2",
+      "o": "RVt1-left",
+      "min": 67.99816358598456
+    },
+    {
+      "mode": "right",
+      "k": "AM",
+      "o": "S1",
+      "min": 69.68597061082198
+    },
+    {
+      "mode": "left",
+      "k": "S1",
+      "o": "AM-left",
+      "min": 69.68597061082198
+    },
+    {
+      "mode": "co",
+      "k": "AM",
+      "o": "S1",
+      "min": 69.68597061082198
+    },
+    {
+      "mode": "left",
+      "k": "S1",
+      "o": "RVt1-left",
+      "min": 70.43131597092844
+    },
+    {
+      "mode": "right",
+      "k": "D2",
+      "o": "AM",
+      "min": 72.02786059245435
+    },
+    {
+      "mode": "left",
+      "k": "D2",
+      "o": "AM-left",
+      "min": 72.02786059245435
+    },
+    {
+      "mode": "co",
+      "k": "D2",
+      "o": "AM",
+      "min": 72.02786059245435
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "RVt1-left",
+      "min": 75.22398255119927
+    },
+    {
+      "mode": "right",
+      "k": "LCX",
+      "o": "AM",
+      "min": 75.95676576746023
+    },
+    {
+      "mode": "co",
+      "k": "LCX",
+      "o": "AM",
+      "min": 75.95676576746023
+    },
+    {
+      "mode": "right",
+      "k": "D1",
+      "o": "AM",
+      "min": 77.89792805173599
+    },
+    {
+      "mode": "left",
+      "k": "D1",
+      "o": "AM-left",
+      "min": 77.89792805173599
+    },
+    {
+      "mode": "co",
+      "k": "D1",
+      "o": "AM",
+      "min": 77.89792805173599
+    },
+    {
+      "mode": "left",
+      "k": "OM1-left",
+      "o": "RVt2-left",
+      "min": 79.4294589371801
+    },
+    {
+      "mode": "left",
+      "k": "OM2-left",
+      "o": "RVt2-left",
+      "min": 80.09015226834565
+    },
+    {
+      "mode": "left",
+      "k": "D2",
+      "o": "RVt2-left",
+      "min": 81.01846725482837
+    },
+    {
+      "mode": "right",
+      "k": "OM2",
+      "o": "AM",
+      "min": 81.10562821057205
+    },
+    {
+      "mode": "left",
+      "k": "OM2-left",
+      "o": "AM-left",
+      "min": 81.10562821057205
+    },
+    {
+      "mode": "co",
+      "k": "OM2",
+      "o": "AM",
+      "min": 81.10562821057205
+    },
+    {
+      "mode": "left",
+      "k": "D1",
+      "o": "RVt2-left",
+      "min": 81.87642048007622
+    },
+    {
+      "mode": "right",
+      "k": "OM1",
+      "o": "AM",
+      "min": 82.40719298890109
+    },
+    {
+      "mode": "left",
+      "k": "OM1-left",
+      "o": "AM-left",
+      "min": 82.40719298890109
+    },
+    {
+      "mode": "co",
+      "k": "OM1",
+      "o": "AM",
+      "min": 82.40719298890109
+    },
+    {
+      "mode": "left",
+      "k": "OM1-left",
+      "o": "RVt1-left",
+      "min": 82.75993639279487
+    },
+    {
+      "mode": "left",
+      "k": "D2",
+      "o": "RVt1-left",
+      "min": 83.23905497752655
+    },
+    {
+      "mode": "left",
+      "k": "D1",
+      "o": "RVt1-left",
+      "min": 83.30812549631388
+    },
+    {
+      "mode": "left",
+      "k": "OM2-left",
+      "o": "RVt1-left",
+      "min": 86.69185408552629
+    }
+  ],
+  "limits": "Synthetic model units, not mm. No measured RV wall, matched CCTA, or clinical normal lengths. Sampled clearance excludes local junctions within 5 arc units; not a full collision test."
+}

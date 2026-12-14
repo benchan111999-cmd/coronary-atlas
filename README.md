@@ -58,3 +58,7 @@ The native and landmark pages are developer evidence tools only, not alternate l
 
 ## Alpha.9 peri-crux
 [Reconstruction and evidence](PERICRUX_ALPHA9.md) · [Numerical QA](pericrux-audit-alpha9.json). Representative left-sided teaching reconstruction, not clinically validated.
+
+
+## Alpha.10 RV supply
+[Method and limitations](RV_SUPPLY_ALPHA10.md). Synthetic terminal RV branches are not measured anatomy.

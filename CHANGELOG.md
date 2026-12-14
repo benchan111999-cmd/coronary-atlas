@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.0-alpha.10 — 2026-12-14
+- Shorten AM teaching branch across dominance modes; refine left RCA terminal taper and add two representative terminal RV branches. Retain original source and right/co trunks.
+
 ## 0.3.0-alpha.9 — 2026-12-14
 - Replace left LCx/PDA hairpin with tangent-guided peri-crux transition and shared distal landmarks; reparent PS local frames and share tube seam. Preserve right/co and source geometry.
 
