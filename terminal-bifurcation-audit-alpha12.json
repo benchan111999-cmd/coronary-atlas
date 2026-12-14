@@ -392,5 +392,21 @@
       "projectedChildAngle": 56.49412439564079
     }
   ],
-  "limits": "Case 329 raw CT/VTK absent from provided ZIP; low PLB contrast. No clinical prevalence, independently validated epicardium or matched registration. Sampled nonlocal clearance excludes first 5 combined arc units at shared junction, not a fused watertight mesh."
+  "limits": "Case 329 raw CT/VTK absent from provided ZIP; low PLB contrast. No clinical prevalence, independently validated epicardium or matched registration. Sampled nonlocal clearance excludes first 5 combined arc units at shared junction, not a fused watertight mesh.",
+  "mockTests": {
+    "reports": [
+      {
+        "path": "index.html",
+        "passed": 357
+      },
+      {
+        "path": "en.html",
+        "passed": 357
+      }
+    ],
+    "realBrowser": false,
+    "realWebGL": false
+  },
+  "main": "6a67e1bcbf32a04d495861e9f60cd8077441ccb5",
+  "interpretation": "Fitted LV vertex distance worsens from 3.98 to 10.96 and RV distance reduces from 32.32 to 14.03; wall distance improves slightly. This weak reference does not confirm inferolateral epicardial course. Treat alpha.12 as teaching candidate requiring same-case landmarks, not anatomy acceptance."
 }

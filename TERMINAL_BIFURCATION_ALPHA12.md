@@ -138,3 +138,8 @@ Only L-PLB-left changed. Both daughters now anchor at terminal LCX-left, arc 105
 }
 
 Chord angles use scaled windows (case mm times model LCx length/case LCx length) solely for exploratory relative comparison, not anatomical calibration. Four standard orthographic projections plus pooled JACC mean recorded; no clinical angiographic proof. No actual browser testing or offline GLB export in this revision. Main unchanged.
+
+
+Post-commit regression: index.html 357/357; en.html 357/357. Simulated DOM/Canvas and mesh-array checks; main remains 6a67e1bcbf32a04d495861e9f60cd8077441ccb5.
+
+Caution: Fitted LV vertex distance worsens from 3.98 to 10.96 and RV distance reduces from 32.32 to 14.03; wall distance improves slightly. This weak reference does not confirm inferolateral epicardial course. Treat alpha.12 as teaching candidate requiring same-case landmarks, not anatomy acceptance.
