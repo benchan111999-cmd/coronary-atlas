@@ -1,0 +1,842 @@
+{
+  "version": "0.3.0-alpha.11",
+  "sourceCommit": "9eb5f06dd99dfc2e112bbeae3584d7e1c5d5b0a5",
+  "sourceBlob": "5d85c6669ce4f521e09fbcece8c610e967f58cdd",
+  "anatomyReference": {
+    "sourceBlob": "e115ea85a52db1ed89a165826e048ff51d9c0298",
+    "fitRMS": 11.475683481354347,
+    "maxError": 20.308733929748968,
+    "method": "nearest vertex distance to coarse fitted V-wall/LV/RV meshes; not true epicardial containment or validated registration"
+  },
+  "controls": {
+    "left": [
+      [
+        13.67608955,
+        -18.21026633,
+        -25.36787933
+      ],
+      [
+        17.67608955,
+        -24.21026633,
+        -23.36787933
+      ],
+      [
+        28,
+        -23,
+        -19
+      ],
+      [
+        27,
+        -32,
+        -13
+      ]
+    ],
+    "co": [
+      [
+        17.22,
+        -9.540000000000006,
+        -33.30000000000001
+      ],
+      [
+        19.205803117317558,
+        -15.125071267455795,
+        -29.57661915502972
+      ],
+      [
+        27,
+        -24,
+        -20
+      ],
+      [
+        27,
+        -32,
+        -13
+      ]
+    ]
+  },
+  "measures": {
+    "left": {
+      "old": {
+        "length": 36.0940796881684,
+        "root": [
+          16.36,
+          -5.090000000000003,
+          -35.639999999999986
+        ],
+        "tip": [
+          35.75,
+          -20.760000000000005,
+          -12.329999999999998
+        ],
+        "parentArc": 58.56354302586016,
+        "parentFraction": 0.5529535947914207,
+        "angle": 22.95911274342968,
+        "distances": [
+          {
+            "arc": 2,
+            "nearestParent": 0.7323106632326706
+          },
+          {
+            "arc": 5,
+            "nearestParent": 1.4137584429110233
+          },
+          {
+            "arc": 10,
+            "nearestParent": 3.3614876701901495
+          },
+          {
+            "arc": 15,
+            "nearestParent": 7.1298988943055885
+          },
+          {
+            "arc": 20,
+            "nearestParent": 11.401062738907797
+          }
+        ],
+        "meanWallVertexDistance": 3.1279787831108417,
+        "maxWallVertexDistance": 4.202174957191869,
+        "meanLVVertexDistance": 6.085847921260203,
+        "meanRVVertexDistance": 41.06045039712447
+      },
+      "new": {
+        "length": 24.165312304672394,
+        "root": [
+          13.67608955,
+          -18.21026633,
+          -25.36787933
+        ],
+        "tip": [
+          27,
+          -32,
+          -13
+        ],
+        "parentArc": 76.35389045282467,
+        "parentFraction": 0.7209290288935627,
+        "angle": 74.545649741472,
+        "distances": [
+          {
+            "arc": 2,
+            "nearestParent": 1.9302642961051928
+          },
+          {
+            "arc": 5,
+            "nearestParent": 4.877321797442108
+          },
+          {
+            "arc": 10,
+            "nearestParent": 9.790685843172632
+          },
+          {
+            "arc": 15,
+            "nearestParent": 14.648834769986212
+          },
+          {
+            "arc": 20,
+            "nearestParent": 18.98643441051855
+          }
+        ],
+        "meanWallVertexDistance": 2.5768574845522436,
+        "maxWallVertexDistance": 4.025775543349349,
+        "meanLVVertexDistance": 3.9768579586488446,
+        "meanRVVertexDistance": 32.3212604429011
+      }
+    },
+    "co": {
+      "old": {
+        "length": 36.0940796881684,
+        "root": [
+          16.36,
+          -5.090000000000003,
+          -35.639999999999986
+        ],
+        "tip": [
+          35.75,
+          -20.760000000000005,
+          -12.329999999999998
+        ],
+        "parentArc": 58.56354302586016,
+        "parentFraction": 0.919471974123691,
+        "angle": 22.95911274342968,
+        "distances": [
+          {
+            "arc": 2,
+            "nearestParent": 0.7323106632326706
+          },
+          {
+            "arc": 5,
+            "nearestParent": 1.4137584429110233
+          },
+          {
+            "arc": 10,
+            "nearestParent": 5.157551498583579
+          },
+          {
+            "arc": 15,
+            "nearestParent": 9.981710772204947
+          },
+          {
+            "arc": 20,
+            "nearestParent": 14.786803626245291
+          }
+        ],
+        "meanWallVertexDistance": 3.1279787831108417,
+        "maxWallVertexDistance": 4.202174957191869,
+        "meanLVVertexDistance": 6.085847921260203,
+        "meanRVVertexDistance": 41.06045039712447
+      },
+      "new": {
+        "length": 32.02957496175056,
+        "root": [
+          17.22,
+          -9.540000000000006,
+          -33.30000000000001
+        ],
+        "tip": [
+          27,
+          -32,
+          -13
+        ],
+        "parentArc": 63.69258082246014,
+        "parentFraction": 1,
+        "angle": 5.830141406960971,
+        "distances": [
+          {
+            "arc": 2,
+            "nearestParent": 1.9992684014734838
+          },
+          {
+            "arc": 5,
+            "nearestParent": 4.995146383449046
+          },
+          {
+            "arc": 10,
+            "nearestParent": 9.986569519448263
+          },
+          {
+            "arc": 15,
+            "nearestParent": 14.980501899502224
+          },
+          {
+            "arc": 20,
+            "nearestParent": 19.97350458258224
+          }
+        ],
+        "meanWallVertexDistance": 3.4423552073796935,
+        "maxWallVertexDistance": 4.3580888012981,
+        "meanLVVertexDistance": 4.600048931407592,
+        "meanRVVertexDistance": 36.456417542076146
+      }
+    },
+    "right": {
+      "length": 45.75039780404496,
+      "root": [
+        -23.25,
+        -30.870000000000005,
+        -2.0600000000000023
+      ],
+      "tip": [
+        14.489999999999995,
+        -29.03,
+        -15.39
+      ],
+      "parentArc": 96.81458759915284,
+      "parentFraction": 1,
+      "angle": 28.653631971295994,
+      "distances": [
+        {
+          "arc": 2,
+          "nearestParent": 1.9999999999999996
+        },
+        {
+          "arc": 5,
+          "nearestParent": 4.993444306136013
+        },
+        {
+          "arc": 10,
+          "nearestParent": 9.978714621525148
+        },
+        {
+          "arc": 15,
+          "nearestParent": 14.949090322832
+        },
+        {
+          "arc": 20,
+          "nearestParent": 19.777756933016295
+        }
+      ],
+      "meanWallVertexDistance": 2.6594060049976043,
+      "maxWallVertexDistance": 5.557011327762295,
+      "meanLVVertexDistance": 7.343130646791604,
+      "meanRVVertexDistance": 13.41027592156768
+    }
+  },
+  "joins": [
+    {
+      "key": "LCX",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "RAMUS",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "D1",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "D2",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "OM1",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "key": "OM2",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "key": "R-PDA",
+      "parent": "RCA",
+      "gap": 0
+    },
+    {
+      "key": "R-PLB",
+      "parent": "RCA",
+      "gap": 0
+    },
+    {
+      "key": "L-PDA",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "key": "L-PLB",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "key": "AM",
+      "parent": "RCA",
+      "gap": 0
+    },
+    {
+      "key": "Conus",
+      "parent": "RCA",
+      "gap": 7.944109290391274e-15
+    },
+    {
+      "key": "RV1",
+      "parent": "RCA",
+      "gap": 5.347542221830668e-15
+    },
+    {
+      "key": "S1",
+      "parent": "LAD",
+      "gap": 8.215650382226158e-15
+    },
+    {
+      "key": "S2",
+      "parent": "LAD",
+      "gap": 6.153480596427404e-15
+    },
+    {
+      "key": "PS1",
+      "parent": "R-PDA",
+      "gap": 0
+    },
+    {
+      "key": "PS2",
+      "parent": "R-PDA",
+      "gap": 0
+    },
+    {
+      "key": "S3",
+      "parent": "LAD",
+      "gap": 1.0658141036401503e-14
+    },
+    {
+      "key": "LCX-left",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "AM-left",
+      "parent": "RCA-left",
+      "gap": 0
+    },
+    {
+      "key": "Conus-left",
+      "parent": "RCA-left",
+      "gap": 7.944109290391274e-15
+    },
+    {
+      "key": "RV1-left",
+      "parent": "RCA-left",
+      "gap": 5.347542221830668e-15
+    },
+    {
+      "key": "OM1-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "key": "OM2-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "key": "L-PLB-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "key": "L-PDA-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "key": "PS1-left",
+      "parent": "L-PDA-left",
+      "gap": 0
+    },
+    {
+      "key": "PS2-left",
+      "parent": "L-PDA-left",
+      "gap": 0
+    },
+    {
+      "key": "RVt1-left",
+      "parent": "RCA-left",
+      "gap": 0
+    },
+    {
+      "key": "RVt2-left",
+      "parent": "RCA-left",
+      "gap": 0
+    },
+    {
+      "key": "LCX-co",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "OM1-co",
+      "parent": "LCX-co",
+      "gap": 0
+    },
+    {
+      "key": "OM2-co",
+      "parent": "LCX-co",
+      "gap": 0
+    },
+    {
+      "key": "L-PLB-co",
+      "parent": "LCX-co",
+      "gap": 0
+    }
+  ],
+  "clearance": [
+    {
+      "mode": "right",
+      "k": "R-PLB",
+      "o": "R-PDA",
+      "clearance": 0.757433960076756
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "LCX-left",
+      "clearance": 1.3374240300484015
+    },
+    {
+      "mode": "right",
+      "k": "R-PLB",
+      "o": "RCA",
+      "clearance": 2.9819268111188153
+    },
+    {
+      "mode": "co",
+      "k": "L-PLB-co",
+      "o": "LCX-co",
+      "clearance": 3.6372127417712723
+    },
+    {
+      "mode": "right",
+      "k": "R-PLB",
+      "o": "PS1",
+      "clearance": 3.9701908995736948
+    },
+    {
+      "mode": "right",
+      "k": "R-PLB",
+      "o": "PS2",
+      "clearance": 11.651532394532842
+    },
+    {
+      "mode": "co",
+      "k": "L-PLB-co",
+      "o": "OM2-co",
+      "clearance": 21.8627278624003
+    },
+    {
+      "mode": "right",
+      "k": "R-PLB",
+      "o": "LCX",
+      "clearance": 25.247055691045922
+    },
+    {
+      "mode": "right",
+      "k": "R-PLB",
+      "o": "AM",
+      "clearance": 25.59190250983785
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "L-PDA-left",
+      "clearance": 26.094408184029636
+    },
+    {
+      "mode": "co",
+      "k": "L-PLB-co",
+      "o": "R-PDA",
+      "clearance": 26.104395743895566
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "PS1-left",
+      "clearance": 26.761191242962855
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "PS2-left",
+      "clearance": 28.653720574615637
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "OM2-left",
+      "clearance": 28.986251763771605
+    },
+    {
+      "mode": "co",
+      "k": "L-PLB-co",
+      "o": "OM1-co",
+      "clearance": 31.365926093558127
+    },
+    {
+      "mode": "co",
+      "k": "L-PLB-co",
+      "o": "PS2",
+      "clearance": 34.65577455355163
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "OM1-left",
+      "clearance": 37.183720205707615
+    },
+    {
+      "mode": "right",
+      "k": "R-PLB",
+      "o": "OM2",
+      "clearance": 38.06596690489571
+    },
+    {
+      "mode": "right",
+      "k": "R-PLB",
+      "o": "RV1",
+      "clearance": 41.05813731934211
+    },
+    {
+      "mode": "co",
+      "k": "L-PLB-co",
+      "o": "PS1",
+      "clearance": 41.35194936143318
+    },
+    {
+      "mode": "co",
+      "k": "L-PLB-co",
+      "o": "S1",
+      "clearance": 43.86834199122745
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "LAD",
+      "clearance": 44.01425893142236
+    },
+    {
+      "mode": "co",
+      "k": "L-PLB-co",
+      "o": "LAD",
+      "clearance": 44.01425893142236
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "S1",
+      "clearance": 44.925084776240595
+    },
+    {
+      "mode": "right",
+      "k": "R-PLB",
+      "o": "OM1",
+      "clearance": 45.266338419368076
+    },
+    {
+      "mode": "co",
+      "k": "L-PLB-co",
+      "o": "D1",
+      "clearance": 49.9366930826326
+    },
+    {
+      "mode": "co",
+      "k": "L-PLB-co",
+      "o": "RCA",
+      "clearance": 50.13950816250094
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "D1",
+      "clearance": 50.268610348604916
+    },
+    {
+      "mode": "right",
+      "k": "R-PLB",
+      "o": "LAD",
+      "clearance": 50.34397023178329
+    },
+    {
+      "mode": "right",
+      "k": "R-PLB",
+      "o": "S1",
+      "clearance": 50.89206902242792
+    },
+    {
+      "mode": "right",
+      "k": "R-PLB",
+      "o": "S3",
+      "clearance": 52.64399625588222
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "S2",
+      "clearance": 53.240474866371684
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "S3",
+      "clearance": 53.36627426896911
+    },
+    {
+      "mode": "co",
+      "k": "L-PLB-co",
+      "o": "S3",
+      "clearance": 53.469182446620295
+    },
+    {
+      "mode": "co",
+      "k": "L-PLB-co",
+      "o": "S2",
+      "clearance": 54.176759964683555
+    },
+    {
+      "mode": "right",
+      "k": "R-PLB",
+      "o": "Conus",
+      "clearance": 54.627723918723355
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "RVt2-left",
+      "clearance": 55.60891124659114
+    },
+    {
+      "mode": "right",
+      "k": "R-PLB",
+      "o": "D1",
+      "clearance": 56.013826049826385
+    },
+    {
+      "mode": "right",
+      "k": "R-PLB",
+      "o": "S2",
+      "clearance": 56.4218032245409
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "D2",
+      "clearance": 57.04470947029041
+    },
+    {
+      "mode": "co",
+      "k": "L-PLB-co",
+      "o": "D2",
+      "clearance": 57.401071734630115
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "AM-left",
+      "clearance": 59.72943081387018
+    },
+    {
+      "mode": "co",
+      "k": "L-PLB-co",
+      "o": "AM",
+      "clearance": 59.72943081387018
+    },
+    {
+      "mode": "right",
+      "k": "R-PLB",
+      "o": "D2",
+      "clearance": 62.348324302003476
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "RCA-left",
+      "clearance": 62.48528628469327
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "RVt1-left",
+      "clearance": 65.28204740350732
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "Conus-left",
+      "clearance": 70.24475113781983
+    },
+    {
+      "mode": "left",
+      "k": "L-PLB-left",
+      "o": "RV1-left",
+      "clearance": 72.9302398444693
+    },
+    {
+      "mode": "co",
+      "k": "L-PLB-co",
+      "o": "Conus",
+      "clearance": 74.38816734348123
+    },
+    {
+      "mode": "co",
+      "k": "L-PLB-co",
+      "o": "RV1",
+      "clearance": 76.16437962559152
+    }
+  ],
+  "projections": [
+    {
+      "name": "RAO caudal",
+      "left": [
+        {
+          "retention": 88.0519391325161,
+          "angle": 13.76612258255386
+        },
+        {
+          "retention": 85.75804721877425,
+          "angle": 108.66838601794888
+        }
+      ],
+      "co": [
+        {
+          "retention": 88.0519391325161,
+          "angle": 13.76612258255386
+        },
+        {
+          "retention": 71.2551886073454,
+          "angle": 6.934946424760499
+        }
+      ]
+    },
+    {
+      "name": "LAO caudal",
+      "left": [
+        {
+          "retention": 26.626113979786368,
+          "angle": 28.44067323611155
+        },
+        {
+          "retention": 40.235690096341195,
+          "angle": 89.80650664943376
+        }
+      ],
+      "co": [
+        {
+          "retention": 26.626113979786368,
+          "angle": 28.44067323611155
+        },
+        {
+          "retention": 46.56477618166416,
+          "angle": 2.381348803980824
+        }
+      ]
+    },
+    {
+      "name": "RAO cranial",
+      "left": [
+        {
+          "retention": 94.60696992127659,
+          "angle": 24.042341152905234
+        },
+        {
+          "retention": 99.21888575536686,
+          "angle": 69.48973569196735
+        }
+      ],
+      "co": [
+        {
+          "retention": 94.60696992127659,
+          "angle": 24.042341152905234
+        },
+        {
+          "retention": 99.9135761663757,
+          "angle": 5.2168321951193155
+        }
+      ]
+    },
+    {
+      "name": "LAO cranial",
+      "left": [
+        {
+          "retention": 80.33719050563674,
+          "angle": 21.461475726025544
+        },
+        {
+          "retention": 90.89418991616756,
+          "angle": 72.25983173204925
+        }
+      ],
+      "co": [
+        {
+          "retention": 80.33719050563674,
+          "angle": 21.461475726025544
+        },
+        {
+          "retention": 96.86646163853979,
+          "angle": 2.32861694596343
+        }
+      ]
+    }
+  ],
+  "limits": "Synthetic coordinates in assumed frame. No matched patient or validated groove. Surface distances are weak plausibility proxies. Sampled clearance excludes intended junctions within combined 5 arc units; not watertight or collision proof. Right R-PLB audited but unchanged."
+}

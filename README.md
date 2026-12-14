@@ -62,3 +62,7 @@ The native and landmark pages are developer evidence tools only, not alternate l
 
 ## Alpha.10 RV supply
 [Method and limitations](RV_SUPPLY_ALPHA10.md). Synthetic terminal RV branches are not measured anatomy.
+
+
+## Alpha.11 posterolateral supply
+[Evidence and reconstruction](POSTEROLATERAL_ALPHA11.md) · [Numerical audit](posterolateral-audit-alpha11.json). Synthetic teaching geometry; not matched CCTA.

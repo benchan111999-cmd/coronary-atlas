@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.0-alpha.11 — 2026-12-14
+- Reconstruct left and co-dominant L-PLB separately; co LCx terminal continuation with shared ring, preserve left peri-crux and right geometry. Record reference-surface and sampled clearance audit.
+
 ## 0.3.0-alpha.10 — 2026-12-14
 - Shorten AM teaching branch across dominance modes; refine left RCA terminal taper and add two representative terminal RV branches. Retain original source and right/co trunks.
 
