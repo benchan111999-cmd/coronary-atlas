@@ -46,3 +46,7 @@ The native and landmark pages are developer evidence tools only, not alternate l
 
 ## Alpha.6 angiographic presentation
 [Internal audit and limitations](ANGIO_ALPHA6.md) · [Projection audit JSON](projection-audit-alpha6.json). Single learner-facing model; clinical validation remains open.
+
+
+## Alpha.7 segmentation
+[SCCT-aligned model landmark audit](SEGMENTATION_ALPHA7.md). L-PLB† is a development candidate; AM*, S1* and LAD endpoint are approximate landmarks. The prior GLB exports and alpha.6 projection audit are historical.

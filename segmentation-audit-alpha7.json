@@ -1,0 +1,42 @@
+{
+  "version": "0.3.0-alpha.7",
+  "baseCommit": "e0de73aeb409b3adf60c6b18d810b9027d1b363d",
+  "sourceBlob": "a9f2425d87191eda0963f5cc9a2494404fe70f86",
+  "definitions": "SCCT 2026 Table 1, doi:10.1016/j.jcct.2026.08.014; approximate model landmark proxies",
+  "boundaries": {
+    "RCA": {
+      "old": 23.612300046344927,
+      "new": 31.02345347013974,
+      "acuteMarginProxy": 62.04690694027948,
+      "total": 96.81458759915284
+    },
+    "LAD": {
+      "oldProx": 26.80300331479583,
+      "newProx": 32.46120345961872,
+      "oldMid": 83.2616536052979,
+      "newMid": 83.85405798746126,
+      "start": 10.258520370083835,
+      "apexProxy": 135.2469125153038
+    },
+    "LCX": {
+      "proxEnd": 17.44370841004179,
+      "total": 63.69258082246014,
+      "LPLBOrigin": 58.56354302586016
+    }
+  },
+  "lplb": {
+    "sourceCurveUnchanged": true,
+    "rootGap": 0,
+    "nearestSampleToPolyline": {
+      "RPLB": 19.49507373671616,
+      "RPDA": 35.14093055113936,
+      "OM2": 20.613401722828982,
+      "LPDA": 1.4686728703152392
+    },
+    "tipGapLPDA": 2.1725791124835894,
+    "status": "visible development candidate; no verified AV groove/epicardial surface or clinical angiogram; L-PDA hidden"
+  },
+  "sourceCurvesUnchanged": true,
+  "radiusProfilesUnchanged": true,
+  "anchorsUnchanged": true
+}

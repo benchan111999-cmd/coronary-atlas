@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0-alpha.7 — 2026-12-14
+- SCCT 2026 terminology and fractional RCA/LAD segmentation; keep source geometry, radii and junctions unchanged.
+- Display L-PLB† as source-labelled candidate, L-PDA stays hidden; update selected vessel details and limitations.
+- Exact cut points in rendering and contrast timing; historical GLBs unchanged.
+
 ## 0.3.0-alpha.6 — 2026-12-14
 - Literature-guided projection presets and branch-specific notes; internal projection retention/overlap audit.
 - Remove hidden anatomy payload and reference uploader; improve contrast masks, mobile Canvas resolution, animation-frame scheduling and line hit testing. Geometry and main unchanged.
