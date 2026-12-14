@@ -1,0 +1,396 @@
+{
+  "version": "0.3.0-alpha.12",
+  "sourceCommit": "7ea8bffec50fef689272e0dadef25b4322926d32",
+  "sourceBlob": "006c45548fd8d9853369fe13207ec6786579aaca",
+  "case329": {
+    "LCX": 85.23507264421208,
+    "PDA": 42.593322649297974,
+    "PLB": 20.597387646551482,
+    "angle2": [
+      24.929035126411552,
+      67.61785925518588,
+      92.4344430780851
+    ],
+    "angle5": [
+      20.17951700678816,
+      46.722767755255695,
+      64.3073395843231
+    ],
+    "separation5": 5.075827560901661,
+    "source": "User-provided Case_329_Phase_2B_Review.zip/case329_metrics.json; source VTK node 643, weak L-PLB contrast; no raw images in ZIP."
+  },
+  "method": "User-selected Model B. Only L-PLB-left geometry and ostium changed. Cubic candidate chosen using approximate wall distance, length, chord angles, curvature and clearance; not a fitted patient model.",
+  "control": [
+    [
+      -3.76238368,
+      -32.1888916,
+      -6.13975532
+    ],
+    [
+      -2.069086116909525,
+      -40.65537941545237,
+      -3.5998089753642875
+    ],
+    [
+      13,
+      -41,
+      -7
+    ],
+    [
+      19,
+      -42,
+      -8
+    ]
+  ],
+  "measures": {
+    "before": {
+      "length": 24.165312304672394,
+      "ratio": 0.22816748471357862,
+      "anchor": 76.35389045282467,
+      "relative": 0.7209290288935627,
+      "root": [
+        13.67608955,
+        -18.21026633,
+        -25.36787933
+      ],
+      "tip": [
+        27,
+        -32,
+        -13
+      ],
+      "separationToPDARoot": 29.482589200686693,
+      "meanWallVertexDistance": 2.5768574845522436,
+      "meanLVVertexDistance": 3.9768579586488446,
+      "meanRVVertexDistance": 32.3212604429011,
+      "maximumOneUnitChordTurn": 6.023808965013072
+    },
+    "after": {
+      "length": 26.611936544179947,
+      "ratio": 0.25126836964026644,
+      "anchor": 105.91041197218526,
+      "relative": 1,
+      "root": [
+        -3.76238368,
+        -32.1888916,
+        -6.13975532
+      ],
+      "tip": [
+        19,
+        -42,
+        -8
+      ],
+      "separationToPDARoot": 0,
+      "meanWallVertexDistance": 2.1362866760324883,
+      "meanLVVertexDistance": 10.956352669515326,
+      "meanRVVertexDistance": 14.029349831688808,
+      "maximumOneUnitChordTurn": 8.046695549364289
+    }
+  },
+  "angles": [
+    {
+      "caseWindowMM": 2,
+      "modelWindow": 2.4851368969737635,
+      "LCXtoPDA": 9.657758941393073,
+      "LCXtoPLB": 64.59189889216943,
+      "PDAvsPLB": 59.34712064713237,
+      "childSeparation": 2.45181847178424
+    },
+    {
+      "caseWindowMM": 5,
+      "modelWindow": 6.212842242434409,
+      "LCXtoPDA": 32.11276933851504,
+      "LCXtoPLB": 79.21298920067821,
+      "PDAvsPLB": 58.74024944192024,
+      "childSeparation": 5.8231851081425345
+    }
+  ],
+  "joins": [
+    {
+      "key": "LCX",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "RAMUS",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "D1",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "D2",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "OM1",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "key": "OM2",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "key": "R-PDA",
+      "parent": "RCA",
+      "gap": 0
+    },
+    {
+      "key": "R-PLB",
+      "parent": "RCA",
+      "gap": 0
+    },
+    {
+      "key": "L-PDA",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "key": "L-PLB",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "key": "AM",
+      "parent": "RCA",
+      "gap": 0
+    },
+    {
+      "key": "Conus",
+      "parent": "RCA",
+      "gap": 7.944109290391274e-15
+    },
+    {
+      "key": "RV1",
+      "parent": "RCA",
+      "gap": 5.347542221830668e-15
+    },
+    {
+      "key": "S1",
+      "parent": "LAD",
+      "gap": 8.215650382226158e-15
+    },
+    {
+      "key": "S2",
+      "parent": "LAD",
+      "gap": 6.153480596427404e-15
+    },
+    {
+      "key": "PS1",
+      "parent": "R-PDA",
+      "gap": 0
+    },
+    {
+      "key": "PS2",
+      "parent": "R-PDA",
+      "gap": 0
+    },
+    {
+      "key": "S3",
+      "parent": "LAD",
+      "gap": 1.0658141036401503e-14
+    },
+    {
+      "key": "LCX-left",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "AM-left",
+      "parent": "RCA-left",
+      "gap": 0
+    },
+    {
+      "key": "Conus-left",
+      "parent": "RCA-left",
+      "gap": 7.944109290391274e-15
+    },
+    {
+      "key": "RV1-left",
+      "parent": "RCA-left",
+      "gap": 5.347542221830668e-15
+    },
+    {
+      "key": "OM1-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "key": "OM2-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "key": "L-PLB-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "key": "L-PDA-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "key": "PS1-left",
+      "parent": "L-PDA-left",
+      "gap": 0
+    },
+    {
+      "key": "PS2-left",
+      "parent": "L-PDA-left",
+      "gap": 0
+    },
+    {
+      "key": "RVt1-left",
+      "parent": "RCA-left",
+      "gap": 0
+    },
+    {
+      "key": "RVt2-left",
+      "parent": "RCA-left",
+      "gap": 0
+    },
+    {
+      "key": "LCX-co",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "OM1-co",
+      "parent": "LCX-co",
+      "gap": 0
+    },
+    {
+      "key": "OM2-co",
+      "parent": "LCX-co",
+      "gap": 0
+    },
+    {
+      "key": "L-PLB-co",
+      "parent": "LCX-co",
+      "gap": 0
+    }
+  ],
+  "clearance": [
+    {
+      "key": "L-PDA-left",
+      "clearance": 0.8797975954267765
+    },
+    {
+      "key": "PS1-left",
+      "clearance": 1.3341409918807332
+    },
+    {
+      "key": "LCX-left",
+      "clearance": 2.6802514305470555
+    },
+    {
+      "key": "PS2-left",
+      "clearance": 5.422228879033531
+    },
+    {
+      "key": "RVt2-left",
+      "clearance": 27.898360245540037
+    },
+    {
+      "key": "AM-left",
+      "clearance": 36.98869251148568
+    },
+    {
+      "key": "RVt1-left",
+      "clearance": 37.175540798872206
+    },
+    {
+      "key": "RCA-left",
+      "clearance": 38.30955522854916
+    },
+    {
+      "key": "LAD",
+      "clearance": 41.26612114825065
+    },
+    {
+      "key": "OM2-left",
+      "clearance": 47.794627030343655
+    },
+    {
+      "key": "S3",
+      "clearance": 51.33844740274061
+    },
+    {
+      "key": "RV1-left",
+      "clearance": 51.68254603999435
+    },
+    {
+      "key": "S1",
+      "clearance": 53.93867849816124
+    },
+    {
+      "key": "OM1-left",
+      "clearance": 56.3596380238005
+    },
+    {
+      "key": "S2",
+      "clearance": 56.762456386414236
+    },
+    {
+      "key": "Conus-left",
+      "clearance": 59.460537097148816
+    },
+    {
+      "key": "D1",
+      "clearance": 62.46452689658155
+    },
+    {
+      "key": "D2",
+      "clearance": 64.82521335594703
+    }
+  ],
+  "projections": [
+    {
+      "name": "RAO caudal",
+      "a": -30,
+      "b": -30,
+      "PLBretention": 0.9171780273446942,
+      "PDAretention": 0.869100309455037,
+      "projectedChildAngle": 51.50277698760206
+    },
+    {
+      "name": "LAO caudal",
+      "a": 40,
+      "b": -20,
+      "PLBretention": 0.7988298373801761,
+      "PDAretention": 0.42153951456550914,
+      "projectedChildAngle": 98.76814442029543
+    },
+    {
+      "name": "RAO cranial",
+      "a": -10,
+      "b": 40,
+      "PLBretention": 0.9132504417884318,
+      "PDAretention": 0.971470757072797,
+      "projectedChildAngle": 31.19537584754229
+    },
+    {
+      "name": "LAO cranial",
+      "a": 40,
+      "b": 30,
+      "PLBretention": 0.9575594730101272,
+      "PDAretention": 0.7200329731972943,
+      "projectedChildAngle": 56.34135383620792
+    },
+    {
+      "name": "JACC pooled mean",
+      "a": 44,
+      "b": 34,
+      "PLBretention": 0.9528310494892135,
+      "PDAretention": 0.7471599133530724,
+      "projectedChildAngle": 56.49412439564079
+    }
+  ],
+  "limits": "Case 329 raw CT/VTK absent from provided ZIP; low PLB contrast. No clinical prevalence, independently validated epicardium or matched registration. Sampled nonlocal clearance excludes first 5 combined arc units at shared junction, not a fused watertight mesh."
+}

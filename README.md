@@ -66,3 +66,7 @@ The native and landmark pages are developer evidence tools only, not alternate l
 
 ## Alpha.11 posterolateral supply
 [Evidence and reconstruction](POSTEROLATERAL_ALPHA11.md) · [Numerical audit](posterolateral-audit-alpha11.json). Synthetic teaching geometry; not matched CCTA.
+
+
+## Alpha.12 left terminal bifurcation
+[Decision, evidence and method](TERMINAL_BIFURCATION_ALPHA12.md) · [Numerical audit](terminal-bifurcation-audit-alpha12.json).

@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.0-alpha.12 — 2026-12-14
+- Adopt user-selected common terminal LCx/PDA/PLB bifurcation for representative left dominance; only L-PLB-left geometry and anchor changed. Preserve other configurations and original source. Literature-supported candidate, not clinically validated.
+
 ## 0.3.0-alpha.11 — 2026-12-14
 - Reconstruct left and co-dominant L-PLB separately; co LCx terminal continuation with shared ring, preserve left peri-crux and right geometry. Record reference-surface and sampled clearance audit.
 
