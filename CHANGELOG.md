@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0-alpha.6 — 2026-12-14
+- Literature-guided projection presets and branch-specific notes; internal projection retention/overlap audit.
+- Remove hidden anatomy payload and reference uploader; improve contrast masks, mobile Canvas resolution, animation-frame scheduling and line hit testing. Geometry and main unchanged.
+
 ## 0.3.0-alpha.5 — 2026-12-14
 - Correct S1 representative teaching curve while retaining landmark root, length and anatomical caveats.
 - Common arc-length radius profiles and shared segment rings in WebGL, consistent Canvas radii; no claim of fused online lumen.

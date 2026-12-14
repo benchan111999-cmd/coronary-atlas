@@ -1,0 +1,10 @@
+# Alpha.6 angiographic presentation
+
+Source geometry unchanged from alpha.5 (c3f8db6b0aa36c27c57faa5f3960e384d408eeda). Reviewed published projection guidance and illustrative CAG views in Di Mario & Sutaria (Heart 2005, table 2 and figures): https://pmc.ncbi.nlm.nih.gov/articles/PMC1768997/ ; complementary projection quality study: https://pmc.ncbi.nlm.nih.gov/articles/PMC3487091/ . These references guide teaching descriptions, not matched-patient validation. Default RCA now LAO45 straight / LAO40 CRA30, LCA remains RAO30 CAU30 / LAO40 CRA30. Two extra presets: shallow RAO10 CAU30 and AP CRA40. Both independent. LAO caudal retained as supplementary.
+
+Internal audit: projection-audit-alpha6.json, 12 views × 23 segments. Nonlocal overlap is a sampled radius-based geometric proxy; excludes nearby 3D points and same raw vessel. It is not the same as clinical vessel visibility, does not cover all projection artefacts, and is not shown to learners. No automatic deformation or optimisation based on these scores. No matched CAG or actual calibration.
+
+Rendering: removed embedded hidden cardiac anatomy meshes and all associated runtime paths from learner pages; source anatomical files retained. Removed local reference image uploader from learner UI, retained clinical literature links. Angio groups same-trunk segments in one mask even when selected; selection still highlights chosen segment. Four graded schematic contrast bands and multiplicative overlap; no physical X-ray or flow simulation. Coalesced slider/drag/resize work once per animation frame; lower Canvas backing pixel ratio cap on coarse pointers. Pointer hit testing along projected line segments rather than only vertices. Existing 3D tube geometry and offline high-resolution fused GLBs unchanged; no new fused surface or decimated GLB. No actual Safari/WebGL or clinical review claimed. Size metrics are JS character counts, not transfer timing.
+
+- index.html: 810081 → 61604 characters
+- en.html: 813481 → 64445 characters

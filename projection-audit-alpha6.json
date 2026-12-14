@@ -1,0 +1,1483 @@
+{
+  "version": "0.3.0-alpha.6",
+  "sourceCommit": "c3f8db6b0aa36c27c57faa5f3960e384d408eeda",
+  "method": "orthographic projection; source model coordinates unchanged. Retention = projected polyline length / spatial polyline length. Nonlocal overlap estimate: samples every <=0.5 model unit on each segment, weighted by spatial length; test nearest projected point on each other raw vessel in same system, excluding 3D proximity <=max(4,r1+r2+1), count if projected separation < sum of illustrative radii. Not true ray integration, measured CAG or clinical visibility. Default right-dominant, no Ramus. Segment lengths refer to approximate model labels.",
+  "presets": [
+    {
+      "name": "LAO caudal",
+      "a": 40,
+      "b": -20,
+      "segments": [
+        {
+          "id": "pRCA",
+          "retained": 98.82,
+          "nonlocalOverlap": 26.23
+        },
+        {
+          "id": "mRCA",
+          "retained": 98.77,
+          "nonlocalOverlap": 16.44
+        },
+        {
+          "id": "dRCA",
+          "retained": 99.55,
+          "nonlocalOverlap": 54.47
+        },
+        {
+          "id": "R-PDA",
+          "retained": 53.87,
+          "nonlocalOverlap": 37.42
+        },
+        {
+          "id": "R-PLB",
+          "retained": 84.25,
+          "nonlocalOverlap": 27.96
+        },
+        {
+          "id": "LM",
+          "retained": 87.39,
+          "nonlocalOverlap": 81.43
+        },
+        {
+          "id": "pLAD",
+          "retained": 37.32,
+          "nonlocalOverlap": 100
+        },
+        {
+          "id": "mLAD",
+          "retained": 45.47,
+          "nonlocalOverlap": 55.1
+        },
+        {
+          "id": "dLAD",
+          "retained": 84.69,
+          "nonlocalOverlap": 4.59
+        },
+        {
+          "id": "D1",
+          "retained": 54.24,
+          "nonlocalOverlap": 6.29
+        },
+        {
+          "id": "D2",
+          "retained": 51.97,
+          "nonlocalOverlap": 78.41
+        },
+        {
+          "id": "pLCx",
+          "retained": 98.6,
+          "nonlocalOverlap": 58.08
+        },
+        {
+          "id": "dLCx",
+          "retained": 94.27,
+          "nonlocalOverlap": 11.21
+        },
+        {
+          "id": "OM1",
+          "retained": 56.83,
+          "nonlocalOverlap": 30.71
+        },
+        {
+          "id": "OM2",
+          "retained": 45.73,
+          "nonlocalOverlap": 5.45
+        },
+        {
+          "id": "AM",
+          "retained": 64.87,
+          "nonlocalOverlap": 40.34
+        },
+        {
+          "id": "Conus",
+          "retained": 42.22,
+          "nonlocalOverlap": 72.35
+        },
+        {
+          "id": "RV1",
+          "retained": 52.33,
+          "nonlocalOverlap": 30.49
+        },
+        {
+          "id": "S1",
+          "retained": 94.24,
+          "nonlocalOverlap": 52.43
+        },
+        {
+          "id": "S2",
+          "retained": 60.71,
+          "nonlocalOverlap": 83.98
+        },
+        {
+          "id": "PS1",
+          "retained": 89.07,
+          "nonlocalOverlap": 34.28
+        },
+        {
+          "id": "PS2",
+          "retained": 99.08,
+          "nonlocalOverlap": 25.55
+        },
+        {
+          "id": "S3",
+          "retained": 68.67,
+          "nonlocalOverlap": 6.55
+        }
+      ]
+    },
+    {
+      "name": "LAO cranial",
+      "a": 40,
+      "b": 30,
+      "segments": [
+        {
+          "id": "pRCA",
+          "retained": 93.75,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "mRCA",
+          "retained": 78.84,
+          "nonlocalOverlap": 45.31
+        },
+        {
+          "id": "dRCA",
+          "retained": 93.86,
+          "nonlocalOverlap": 1.32
+        },
+        {
+          "id": "R-PDA",
+          "retained": 76.24,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "R-PLB",
+          "retained": 89.89,
+          "nonlocalOverlap": 5.08
+        },
+        {
+          "id": "LM",
+          "retained": 77.35,
+          "nonlocalOverlap": 9.28
+        },
+        {
+          "id": "pLAD",
+          "retained": 61.06,
+          "nonlocalOverlap": 46.81
+        },
+        {
+          "id": "mLAD",
+          "retained": 89.97,
+          "nonlocalOverlap": 4.21
+        },
+        {
+          "id": "dLAD",
+          "retained": 81.44,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "D1",
+          "retained": 93.34,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "D2",
+          "retained": 94.3,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "pLCx",
+          "retained": 96.16,
+          "nonlocalOverlap": 40.79
+        },
+        {
+          "id": "dLCx",
+          "retained": 81.57,
+          "nonlocalOverlap": 26.31
+        },
+        {
+          "id": "OM1",
+          "retained": 95.44,
+          "nonlocalOverlap": 27.56
+        },
+        {
+          "id": "OM2",
+          "retained": 93.24,
+          "nonlocalOverlap": 6.96
+        },
+        {
+          "id": "AM",
+          "retained": 79.74,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "Conus",
+          "retained": 83.72,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "RV1",
+          "retained": 89.74,
+          "nonlocalOverlap": 73.26
+        },
+        {
+          "id": "S1",
+          "retained": 71.3,
+          "nonlocalOverlap": 4.61
+        },
+        {
+          "id": "S2",
+          "retained": 44.78,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "PS1",
+          "retained": 94.86,
+          "nonlocalOverlap": 22.94
+        },
+        {
+          "id": "PS2",
+          "retained": 61.7,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "S3",
+          "retained": 51.06,
+          "nonlocalOverlap": 0
+        }
+      ]
+    },
+    {
+      "name": "RAO caudal",
+      "a": -30,
+      "b": -30,
+      "segments": [
+        {
+          "id": "pRCA",
+          "retained": 59.03,
+          "nonlocalOverlap": 14.53
+        },
+        {
+          "id": "mRCA",
+          "retained": 82.97,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "dRCA",
+          "retained": 75.06,
+          "nonlocalOverlap": 3.79
+        },
+        {
+          "id": "R-PDA",
+          "retained": 97.44,
+          "nonlocalOverlap": 11.95
+        },
+        {
+          "id": "R-PLB",
+          "retained": 67.98,
+          "nonlocalOverlap": 24.88
+        },
+        {
+          "id": "LM",
+          "retained": 75.58,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "pLAD",
+          "retained": 98.66,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "mLAD",
+          "retained": 64.42,
+          "nonlocalOverlap": 73.04
+        },
+        {
+          "id": "dLAD",
+          "retained": 89.78,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "D1",
+          "retained": 96.46,
+          "nonlocalOverlap": 24.42
+        },
+        {
+          "id": "D2",
+          "retained": 94.85,
+          "nonlocalOverlap": 63.77
+        },
+        {
+          "id": "pLCx",
+          "retained": 88.83,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "dLCx",
+          "retained": 86.69,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "OM1",
+          "retained": 94.97,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "OM2",
+          "retained": 90.53,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "AM",
+          "retained": 95.24,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "Conus",
+          "retained": 84.46,
+          "nonlocalOverlap": 14.1
+        },
+        {
+          "id": "RV1",
+          "retained": 92.95,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "S1",
+          "retained": 86.98,
+          "nonlocalOverlap": 26.68
+        },
+        {
+          "id": "S2",
+          "retained": 97.74,
+          "nonlocalOverlap": 51.9
+        },
+        {
+          "id": "PS1",
+          "retained": 92.34,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "PS2",
+          "retained": 88.95,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "S3",
+          "retained": 94.17,
+          "nonlocalOverlap": 8.42
+        }
+      ]
+    },
+    {
+      "name": "RAO cranial",
+      "a": -10,
+      "b": 40,
+      "segments": [
+        {
+          "id": "pRCA",
+          "retained": 89.64,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "mRCA",
+          "retained": 72.82,
+          "nonlocalOverlap": 2.48
+        },
+        {
+          "id": "dRCA",
+          "retained": 55.87,
+          "nonlocalOverlap": 35.69
+        },
+        {
+          "id": "R-PDA",
+          "retained": 97.16,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "R-PLB",
+          "retained": 91.59,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "LM",
+          "retained": 99.64,
+          "nonlocalOverlap": 4.64
+        },
+        {
+          "id": "pLAD",
+          "retained": 96.25,
+          "nonlocalOverlap": 84.86
+        },
+        {
+          "id": "mLAD",
+          "retained": 96.91,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "dLAD",
+          "retained": 63.97,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "D1",
+          "retained": 95.13,
+          "nonlocalOverlap": 27.64
+        },
+        {
+          "id": "D2",
+          "retained": 93.75,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "pLCx",
+          "retained": 54.25,
+          "nonlocalOverlap": 75.27
+        },
+        {
+          "id": "dLCx",
+          "retained": 57.51,
+          "nonlocalOverlap": 62.12
+        },
+        {
+          "id": "OM1",
+          "retained": 93.88,
+          "nonlocalOverlap": 98.43
+        },
+        {
+          "id": "OM2",
+          "retained": 93.07,
+          "nonlocalOverlap": 86.63
+        },
+        {
+          "id": "AM",
+          "retained": 90.16,
+          "nonlocalOverlap": 5.15
+        },
+        {
+          "id": "Conus",
+          "retained": 96.09,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "RV1",
+          "retained": 96.05,
+          "nonlocalOverlap": 16.8
+        },
+        {
+          "id": "S1",
+          "retained": 81.84,
+          "nonlocalOverlap": 21.96
+        },
+        {
+          "id": "S2",
+          "retained": 89.97,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "PS1",
+          "retained": 66.34,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "PS2",
+          "retained": 60.21,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "S3",
+          "retained": 74,
+          "nonlocalOverlap": 0
+        }
+      ]
+    },
+    {
+      "name": "LAO spider",
+      "a": 45,
+      "b": -30,
+      "segments": [
+        {
+          "id": "pRCA",
+          "retained": 98.38,
+          "nonlocalOverlap": 22.16
+        },
+        {
+          "id": "mRCA",
+          "retained": 95.06,
+          "nonlocalOverlap": 23.64
+        },
+        {
+          "id": "dRCA",
+          "retained": 99.31,
+          "nonlocalOverlap": 29.58
+        },
+        {
+          "id": "R-PDA",
+          "retained": 55.67,
+          "nonlocalOverlap": 38.74
+        },
+        {
+          "id": "R-PLB",
+          "retained": 84.54,
+          "nonlocalOverlap": 23.88
+        },
+        {
+          "id": "LM",
+          "retained": 89.08,
+          "nonlocalOverlap": 64.41
+        },
+        {
+          "id": "pLAD",
+          "retained": 46.94,
+          "nonlocalOverlap": 50.31
+        },
+        {
+          "id": "mLAD",
+          "retained": 47.19,
+          "nonlocalOverlap": 45.1
+        },
+        {
+          "id": "dLAD",
+          "retained": 79.39,
+          "nonlocalOverlap": 11.03
+        },
+        {
+          "id": "D1",
+          "retained": 42.19,
+          "nonlocalOverlap": 5.13
+        },
+        {
+          "id": "D2",
+          "retained": 37.82,
+          "nonlocalOverlap": 86
+        },
+        {
+          "id": "pLCx",
+          "retained": 95.14,
+          "nonlocalOverlap": 5.37
+        },
+        {
+          "id": "dLCx",
+          "retained": 90.63,
+          "nonlocalOverlap": 2.07
+        },
+        {
+          "id": "OM1",
+          "retained": 43.95,
+          "nonlocalOverlap": 6.5
+        },
+        {
+          "id": "OM2",
+          "retained": 35.15,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "AM",
+          "retained": 63.82,
+          "nonlocalOverlap": 23.41
+        },
+        {
+          "id": "Conus",
+          "retained": 39.46,
+          "nonlocalOverlap": 74.37
+        },
+        {
+          "id": "RV1",
+          "retained": 43.86,
+          "nonlocalOverlap": 40.83
+        },
+        {
+          "id": "S1",
+          "retained": 92.12,
+          "nonlocalOverlap": 50.66
+        },
+        {
+          "id": "S2",
+          "retained": 69.86,
+          "nonlocalOverlap": 12.1
+        },
+        {
+          "id": "PS1",
+          "retained": 80.56,
+          "nonlocalOverlap": 29.3
+        },
+        {
+          "id": "PS2",
+          "retained": 99.56,
+          "nonlocalOverlap": 15.17
+        },
+        {
+          "id": "S3",
+          "retained": 76.94,
+          "nonlocalOverlap": 22.08
+        }
+      ]
+    },
+    {
+      "name": "LAO straight",
+      "a": 45,
+      "b": 0,
+      "segments": [
+        {
+          "id": "pRCA",
+          "retained": 96.39,
+          "nonlocalOverlap": 18.08
+        },
+        {
+          "id": "mRCA",
+          "retained": 98.25,
+          "nonlocalOverlap": 16.22
+        },
+        {
+          "id": "dRCA",
+          "retained": 98.95,
+          "nonlocalOverlap": 11.92
+        },
+        {
+          "id": "R-PDA",
+          "retained": 46.5,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "R-PLB",
+          "retained": 80.29,
+          "nonlocalOverlap": 11.93
+        },
+        {
+          "id": "LM",
+          "retained": 75.65,
+          "nonlocalOverlap": 13.73
+        },
+        {
+          "id": "pLAD",
+          "retained": 22.12,
+          "nonlocalOverlap": 85.47
+        },
+        {
+          "id": "mLAD",
+          "retained": 66.73,
+          "nonlocalOverlap": 57.35
+        },
+        {
+          "id": "dLAD",
+          "retained": 90.28,
+          "nonlocalOverlap": 5.68
+        },
+        {
+          "id": "D1",
+          "retained": 68.92,
+          "nonlocalOverlap": 50.55
+        },
+        {
+          "id": "D2",
+          "retained": 70.88,
+          "nonlocalOverlap": 11.46
+        },
+        {
+          "id": "pLCx",
+          "retained": 99.77,
+          "nonlocalOverlap": 80.04
+        },
+        {
+          "id": "dLCx",
+          "retained": 96.3,
+          "nonlocalOverlap": 26.14
+        },
+        {
+          "id": "OM1",
+          "retained": 72.5,
+          "nonlocalOverlap": 44.44
+        },
+        {
+          "id": "OM2",
+          "retained": 68.05,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "AM",
+          "retained": 60.9,
+          "nonlocalOverlap": 4.84
+        },
+        {
+          "id": "Conus",
+          "retained": 57.86,
+          "nonlocalOverlap": 27.16
+        },
+        {
+          "id": "RV1",
+          "retained": 65.1,
+          "nonlocalOverlap": 43.81
+        },
+        {
+          "id": "S1",
+          "retained": 88.55,
+          "nonlocalOverlap": 61.64
+        },
+        {
+          "id": "S2",
+          "retained": 34.27,
+          "nonlocalOverlap": 81.63
+        },
+        {
+          "id": "PS1",
+          "retained": 97.43,
+          "nonlocalOverlap": 26.14
+        },
+        {
+          "id": "PS2",
+          "retained": 90.54,
+          "nonlocalOverlap": 32.15
+        },
+        {
+          "id": "S3",
+          "retained": 49.15,
+          "nonlocalOverlap": 17.43
+        }
+      ]
+    },
+    {
+      "name": "RAO straight",
+      "a": -30,
+      "b": 0,
+      "segments": [
+        {
+          "id": "pRCA",
+          "retained": 55.79,
+          "nonlocalOverlap": 32.92
+        },
+        {
+          "id": "mRCA",
+          "retained": 95.17,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "dRCA",
+          "retained": 39.65,
+          "nonlocalOverlap": 13.41
+        },
+        {
+          "id": "R-PDA",
+          "retained": 94.25,
+          "nonlocalOverlap": 55.64
+        },
+        {
+          "id": "R-PLB",
+          "retained": 61.68,
+          "nonlocalOverlap": 33.26
+        },
+        {
+          "id": "LM",
+          "retained": 83.55,
+          "nonlocalOverlap": 13.93
+        },
+        {
+          "id": "pLAD",
+          "retained": 99.16,
+          "nonlocalOverlap": 20.34
+        },
+        {
+          "id": "mLAD",
+          "retained": 83.54,
+          "nonlocalOverlap": 73.77
+        },
+        {
+          "id": "dLAD",
+          "retained": 91.02,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "D1",
+          "retained": 97.83,
+          "nonlocalOverlap": 89.08
+        },
+        {
+          "id": "D2",
+          "retained": 98.32,
+          "nonlocalOverlap": 8.89
+        },
+        {
+          "id": "pLCx",
+          "retained": 57.55,
+          "nonlocalOverlap": 13.85
+        },
+        {
+          "id": "dLCx",
+          "retained": 83.89,
+          "nonlocalOverlap": 2.05
+        },
+        {
+          "id": "OM1",
+          "retained": 93.88,
+          "nonlocalOverlap": 12.6
+        },
+        {
+          "id": "OM2",
+          "retained": 93.32,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "AM",
+          "retained": 90.85,
+          "nonlocalOverlap": 36.72
+        },
+        {
+          "id": "Conus",
+          "retained": 92.98,
+          "nonlocalOverlap": 36.76
+        },
+        {
+          "id": "RV1",
+          "retained": 95.9,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "S1",
+          "retained": 96.94,
+          "nonlocalOverlap": 26.62
+        },
+        {
+          "id": "S2",
+          "retained": 97.82,
+          "nonlocalOverlap": 6.83
+        },
+        {
+          "id": "PS1",
+          "retained": 87.28,
+          "nonlocalOverlap": 56.63
+        },
+        {
+          "id": "PS2",
+          "retained": 93.02,
+          "nonlocalOverlap": 31.3
+        },
+        {
+          "id": "S3",
+          "retained": 85.92,
+          "nonlocalOverlap": 0
+        }
+      ]
+    },
+    {
+      "name": "AP cranial",
+      "a": 0,
+      "b": 30,
+      "segments": [
+        {
+          "id": "pRCA",
+          "retained": 91.1,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "mRCA",
+          "retained": 81.71,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "dRCA",
+          "retained": 62.71,
+          "nonlocalOverlap": 20.2
+        },
+        {
+          "id": "R-PDA",
+          "retained": 95.23,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "R-PLB",
+          "retained": 91.45,
+          "nonlocalOverlap": 5.02
+        },
+        {
+          "id": "LM",
+          "retained": 98.62,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "pLAD",
+          "retained": 89.16,
+          "nonlocalOverlap": 96.61
+        },
+        {
+          "id": "mLAD",
+          "retained": 91.08,
+          "nonlocalOverlap": 12.67
+        },
+        {
+          "id": "dLAD",
+          "retained": 69.22,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "D1",
+          "retained": 98.57,
+          "nonlocalOverlap": 61.87
+        },
+        {
+          "id": "D2",
+          "retained": 97.41,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "pLCx",
+          "retained": 66.57,
+          "nonlocalOverlap": 86.58
+        },
+        {
+          "id": "dLCx",
+          "retained": 68.17,
+          "nonlocalOverlap": 57.93
+        },
+        {
+          "id": "OM1",
+          "retained": 97.72,
+          "nonlocalOverlap": 100
+        },
+        {
+          "id": "OM2",
+          "retained": 94.47,
+          "nonlocalOverlap": 71.82
+        },
+        {
+          "id": "AM",
+          "retained": 91.44,
+          "nonlocalOverlap": 5.91
+        },
+        {
+          "id": "Conus",
+          "retained": 92.35,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "RV1",
+          "retained": 97.39,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "S1",
+          "retained": 86.79,
+          "nonlocalOverlap": 12.47
+        },
+        {
+          "id": "S2",
+          "retained": 82.56,
+          "nonlocalOverlap": 11.88
+        },
+        {
+          "id": "PS1",
+          "retained": 79.67,
+          "nonlocalOverlap": 6.86
+        },
+        {
+          "id": "PS2",
+          "retained": 67.1,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "S3",
+          "retained": 63.36,
+          "nonlocalOverlap": 0
+        }
+      ]
+    },
+    {
+      "name": "Shallow RAO caudal",
+      "a": -10,
+      "b": -30,
+      "segments": [
+        {
+          "id": "pRCA",
+          "retained": 76.58,
+          "nonlocalOverlap": 20.64
+        },
+        {
+          "id": "mRCA",
+          "retained": 87.92,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "dRCA",
+          "retained": 83.05,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "R-PDA",
+          "retained": 95.71,
+          "nonlocalOverlap": 26.91
+        },
+        {
+          "id": "R-PLB",
+          "retained": 80.09,
+          "nonlocalOverlap": 38.02
+        },
+        {
+          "id": "LM",
+          "retained": 89.74,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "pLAD",
+          "retained": 91.21,
+          "nonlocalOverlap": 9.27
+        },
+        {
+          "id": "mLAD",
+          "retained": 43.64,
+          "nonlocalOverlap": 70.17
+        },
+        {
+          "id": "dLAD",
+          "retained": 84.97,
+          "nonlocalOverlap": 10.4
+        },
+        {
+          "id": "D1",
+          "retained": 89.76,
+          "nonlocalOverlap": 42.66
+        },
+        {
+          "id": "D2",
+          "retained": 85.92,
+          "nonlocalOverlap": 19.14
+        },
+        {
+          "id": "pLCx",
+          "retained": 94.03,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "dLCx",
+          "retained": 86.71,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "OM1",
+          "retained": 89.1,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "OM2",
+          "retained": 79.12,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "AM",
+          "retained": 95.01,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "Conus",
+          "retained": 71.24,
+          "nonlocalOverlap": 24.75
+        },
+        {
+          "id": "RV1",
+          "retained": 85.55,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "S1",
+          "retained": 93.03,
+          "nonlocalOverlap": 29.17
+        },
+        {
+          "id": "S2",
+          "retained": 96.01,
+          "nonlocalOverlap": 59.62
+        },
+        {
+          "id": "PS1",
+          "retained": 90.76,
+          "nonlocalOverlap": 14.77
+        },
+        {
+          "id": "PS2",
+          "retained": 94,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "S3",
+          "retained": 91.32,
+          "nonlocalOverlap": 13.54
+        }
+      ]
+    },
+    {
+      "name": "AP steep cranial",
+      "a": 0,
+      "b": 40,
+      "segments": [
+        {
+          "id": "pRCA",
+          "retained": 92.61,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "mRCA",
+          "retained": 72.05,
+          "nonlocalOverlap": 1.24
+        },
+        {
+          "id": "dRCA",
+          "retained": 64.94,
+          "nonlocalOverlap": 28.69
+        },
+        {
+          "id": "R-PDA",
+          "retained": 96.54,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "R-PLB",
+          "retained": 94.08,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "LM",
+          "retained": 98.51,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "pLAD",
+          "retained": 92.26,
+          "nonlocalOverlap": 64.24
+        },
+        {
+          "id": "mLAD",
+          "retained": 95.74,
+          "nonlocalOverlap": 10.12
+        },
+        {
+          "id": "dLAD",
+          "retained": 63.41,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "D1",
+          "retained": 97.15,
+          "nonlocalOverlap": 8.93
+        },
+        {
+          "id": "D2",
+          "retained": 95.75,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "pLCx",
+          "retained": 64.82,
+          "nonlocalOverlap": 66.71
+        },
+        {
+          "id": "dLCx",
+          "retained": 60.33,
+          "nonlocalOverlap": 60.39
+        },
+        {
+          "id": "OM1",
+          "retained": 96.73,
+          "nonlocalOverlap": 53.49
+        },
+        {
+          "id": "OM2",
+          "retained": 94.83,
+          "nonlocalOverlap": 29.6
+        },
+        {
+          "id": "AM",
+          "retained": 91.08,
+          "nonlocalOverlap": 3.76
+        },
+        {
+          "id": "Conus",
+          "retained": 94.9,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "RV1",
+          "retained": 97.16,
+          "nonlocalOverlap": 16.55
+        },
+        {
+          "id": "S1",
+          "retained": 79.6,
+          "nonlocalOverlap": 14.75
+        },
+        {
+          "id": "S2",
+          "retained": 84.11,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "PS1",
+          "retained": 72.48,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "PS2",
+          "retained": 55.94,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "S3",
+          "retained": 69.34,
+          "nonlocalOverlap": 0
+        }
+      ]
+    },
+    {
+      "name": "AP",
+      "a": 0,
+      "b": 0,
+      "segments": [
+        {
+          "id": "pRCA",
+          "retained": 86.09,
+          "nonlocalOverlap": 34.97
+        },
+        {
+          "id": "mRCA",
+          "retained": 97.49,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "dRCA",
+          "retained": 70.48,
+          "nonlocalOverlap": 81.34
+        },
+        {
+          "id": "R-PDA",
+          "retained": 91.75,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "R-PLB",
+          "retained": 84.36,
+          "nonlocalOverlap": 11.2
+        },
+        {
+          "id": "LM",
+          "retained": 96.98,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "pLAD",
+          "retained": 82.21,
+          "nonlocalOverlap": 23.25
+        },
+        {
+          "id": "mLAD",
+          "retained": 64.81,
+          "nonlocalOverlap": 48.37
+        },
+        {
+          "id": "dLAD",
+          "retained": 84.56,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "D1",
+          "retained": 95.31,
+          "nonlocalOverlap": 25.31
+        },
+        {
+          "id": "D2",
+          "retained": 93.22,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "pLCx",
+          "retained": 81.95,
+          "nonlocalOverlap": 33.63
+        },
+        {
+          "id": "dLCx",
+          "retained": 86.61,
+          "nonlocalOverlap": 22.56
+        },
+        {
+          "id": "OM1",
+          "retained": 94.2,
+          "nonlocalOverlap": 39.68
+        },
+        {
+          "id": "OM2",
+          "retained": 85.26,
+          "nonlocalOverlap": 17.53
+        },
+        {
+          "id": "AM",
+          "retained": 92.1,
+          "nonlocalOverlap": 27.04
+        },
+        {
+          "id": "Conus",
+          "retained": 78.71,
+          "nonlocalOverlap": 42.47
+        },
+        {
+          "id": "RV1",
+          "retained": 91.35,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "S1",
+          "retained": 99.38,
+          "nonlocalOverlap": 25.93
+        },
+        {
+          "id": "S2",
+          "retained": 84.34,
+          "nonlocalOverlap": 45.58
+        },
+        {
+          "id": "PS1",
+          "retained": 93.81,
+          "nonlocalOverlap": 23.02
+        },
+        {
+          "id": "PS2",
+          "retained": 91.45,
+          "nonlocalOverlap": 16.06
+        },
+        {
+          "id": "S3",
+          "retained": 70.75,
+          "nonlocalOverlap": 36.66
+        }
+      ]
+    },
+    {
+      "name": "Left lateral",
+      "a": 90,
+      "b": 0,
+      "segments": [
+        {
+          "id": "pRCA",
+          "retained": 61.62,
+          "nonlocalOverlap": 40.46
+        },
+        {
+          "id": "mRCA",
+          "retained": 95.08,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "dRCA",
+          "retained": 78.64,
+          "nonlocalOverlap": 8.31
+        },
+        {
+          "id": "R-PDA",
+          "retained": 40.81,
+          "nonlocalOverlap": 34.25
+        },
+        {
+          "id": "R-PLB",
+          "retained": 48.11,
+          "nonlocalOverlap": 9.01
+        },
+        {
+          "id": "LM",
+          "retained": 38.27,
+          "nonlocalOverlap": 86.07
+        },
+        {
+          "id": "pLAD",
+          "retained": 56.85,
+          "nonlocalOverlap": 38.6
+        },
+        {
+          "id": "mLAD",
+          "retained": 94.9,
+          "nonlocalOverlap": 25.8
+        },
+        {
+          "id": "dLAD",
+          "retained": 98.18,
+          "nonlocalOverlap": 0.95
+        },
+        {
+          "id": "D1",
+          "retained": 65.44,
+          "nonlocalOverlap": 30.98
+        },
+        {
+          "id": "D2",
+          "retained": 73.88,
+          "nonlocalOverlap": 27.66
+        },
+        {
+          "id": "pLCx",
+          "retained": 76.73,
+          "nonlocalOverlap": 44.03
+        },
+        {
+          "id": "dLCx",
+          "retained": 96.84,
+          "nonlocalOverlap": 13.1
+        },
+        {
+          "id": "OM1",
+          "retained": 62.91,
+          "nonlocalOverlap": 13.03
+        },
+        {
+          "id": "OM2",
+          "retained": 77.06,
+          "nonlocalOverlap": 8.32
+        },
+        {
+          "id": "AM",
+          "retained": 46.39,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "Conus",
+          "retained": 75.75,
+          "nonlocalOverlap": 54.88
+        },
+        {
+          "id": "RV1",
+          "retained": 64.1,
+          "nonlocalOverlap": 0
+        },
+        {
+          "id": "S1",
+          "retained": 79.96,
+          "nonlocalOverlap": 23.55
+        },
+        {
+          "id": "S2",
+          "retained": 56.27,
+          "nonlocalOverlap": 23.77
+        },
+        {
+          "id": "PS1",
+          "retained": 89.5,
+          "nonlocalOverlap": 44.34
+        },
+        {
+          "id": "PS2",
+          "retained": 92.19,
+          "nonlocalOverlap": 57.61
+        },
+        {
+          "id": "S3",
+          "retained": 65.11,
+          "nonlocalOverlap": 9.69
+        }
+      ]
+    }
+  ],
+  "htmlSize": [
+    {
+      "path": "index.html",
+      "before": 810081,
+      "after": 61604
+    },
+    {
+      "path": "en.html",
+      "before": 813481,
+      "after": 64445
+    }
+  ]
+}

@@ -42,3 +42,7 @@ The native and landmark pages are developer evidence tools only, not alternate l
 
 ## Alpha.5 lumen
 [Method and limitations](LUMEN_ALPHA5.md). Offline export: `python -m pip install numpy scipy scikit-image trimesh` then `python export_alpha5.py`. The web teaching model does not require exported files. Clinical and browser review remain open.
+
+
+## Alpha.6 angiographic presentation
+[Internal audit and limitations](ANGIO_ALPHA6.md) · [Projection audit JSON](projection-audit-alpha6.json). Single learner-facing model; clinical validation remains open.
