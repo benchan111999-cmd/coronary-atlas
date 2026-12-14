@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.0-alpha.9 — 2026-12-14
+- Replace left LCx/PDA hairpin with tangent-guided peri-crux transition and shared distal landmarks; reparent PS local frames and share tube seam. Preserve right/co and source geometry.
+
 ## 0.3.0-alpha.8 — 2026-12-14
 - Add mutually exclusive right, left and co-dominant representative models; Ramus independent.
 - Left RCA shortened; LCx synthetic extension, common PDA groove proxy and posterior septal reparenting. Preserve original source geometry and historical GLBs.

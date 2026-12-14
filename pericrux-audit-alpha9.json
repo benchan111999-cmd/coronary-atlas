@@ -1,0 +1,676 @@
+{
+  "version": "0.3.0-alpha.9",
+  "sourceCommit": "dfd9d9dcbf262f5788c2cd8806aed983995f988e",
+  "sourceBlob": "0efc7e20960f5a9354d986c6eee6066944f85f3e",
+  "method": "preserve full source LCX and distal right-PDA samples 7 onward; cubic tangent-aligned transition with 60 intervals, control handles 13/12 model units; segment boundary at first sampled point after index 20 within 6 model units of prior PDA polyline; split is a heuristic not true crux. PS roots remap by normalized PDA arc; rotate rigid local frame using LAD target proxy; radius match at LCx/L-PDA.",
+  "controls": [
+    [
+      17.22,
+      -9.540000000000006,
+      -33.30000000000001
+    ],
+    [
+      20.90792007501832,
+      -19.912275210989325,
+      -26.385149859340903
+    ],
+    [
+      -13.169768407604579,
+      -33.32667663790199,
+      -5.623058960156385
+    ],
+    [
+      -2.6200000000000045,
+      -35.2,
+      -0.21999999999999886
+    ]
+  ],
+  "split": 46,
+  "root": [
+    -3.76238368,
+    -32.1888916,
+    -6.13975532
+  ],
+  "metrics": {
+    "oldJoinDeg": 131.76587760170477,
+    "newJoinDeg": 2.5368092024525986,
+    "newLcxLength": 105.91041197218526,
+    "newPdaLength": 27.95052590031885,
+    "oldLcxLength": 118.3557557089169,
+    "oldPdaLength": 42.11061643831213,
+    "lcxSourceEndJoinDeg": 2.9273067328384923,
+    "distalMergeDeg": 2.5553733129301794,
+    "maxTurn": 8.506532928915547,
+    "anteriorProgress": 33.08000000000001,
+    "anteriorMonotone": true,
+    "rootDisplacement": 19.953723170354678,
+    "rootDistanceToReferencePDA": 5.42579559435861,
+    "sharedDistalLength": 20.361958243227832,
+    "sharedDistalFraction": 0.7285000044666619
+  },
+  "ps": [
+    {
+      "id": "PS1-left",
+      "fraction": 0.22850025528523618,
+      "root": [
+        -3.5936825260738248,
+        -34.948796075191616,
+        -0.8716552877952293
+      ],
+      "previousRoot": [
+        -14,
+        -33.120000000000005,
+        -3.239999999999995
+      ],
+      "lengthBefore": 9.761624263658302,
+      "lengthAfter": 9.761624264732747,
+      "inwardProxy": 5.386580948641438,
+      "lengthDelta": 1.074445421522796e-9,
+      "newRootToOldRoot": 10.827972807899261
+    },
+    {
+      "id": "PS2-left",
+      "fraction": 0.37346412832527376,
+      "root": [
+        -0.1323877834038436,
+        -35.6285773856308,
+        1.102999755642904
+      ],
+      "previousRoot": [
+        -8.049999999999997,
+        -34.18000000000001,
+        -2.5999999999999943
+      ],
+      "lengthBefore": 9.06814115090924,
+      "lengthAfter": 9.068141147548431,
+      "inwardProxy": 6.816605045249712,
+      "lengthDelta": -3.3608085203695737e-9,
+      "newRootToOldRoot": 8.859975555544437
+    }
+  ],
+  "junctions": [
+    {
+      "key": "LCX",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "RAMUS",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "D1",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "D2",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "OM1",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "key": "OM2",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "key": "R-PDA",
+      "parent": "RCA",
+      "gap": 0
+    },
+    {
+      "key": "R-PLB",
+      "parent": "RCA",
+      "gap": 0
+    },
+    {
+      "key": "L-PDA",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "key": "L-PLB",
+      "parent": "LCX",
+      "gap": 0
+    },
+    {
+      "key": "AM",
+      "parent": "RCA",
+      "gap": 0
+    },
+    {
+      "key": "Conus",
+      "parent": "RCA",
+      "gap": 7.944109290391274e-15
+    },
+    {
+      "key": "RV1",
+      "parent": "RCA",
+      "gap": 5.347542221830668e-15
+    },
+    {
+      "key": "S1",
+      "parent": "LAD",
+      "gap": 8.215650382226158e-15
+    },
+    {
+      "key": "S2",
+      "parent": "LAD",
+      "gap": 6.153480596427404e-15
+    },
+    {
+      "key": "PS1",
+      "parent": "R-PDA",
+      "gap": 0
+    },
+    {
+      "key": "PS2",
+      "parent": "R-PDA",
+      "gap": 0
+    },
+    {
+      "key": "S3",
+      "parent": "LAD",
+      "gap": 1.0658141036401503e-14
+    },
+    {
+      "key": "LCX-left",
+      "parent": "LAD",
+      "gap": 0
+    },
+    {
+      "key": "AM-left",
+      "parent": "RCA-left",
+      "gap": 0
+    },
+    {
+      "key": "Conus-left",
+      "parent": "RCA-left",
+      "gap": 7.944109290391274e-15
+    },
+    {
+      "key": "RV1-left",
+      "parent": "RCA-left",
+      "gap": 5.347542221830668e-15
+    },
+    {
+      "key": "OM1-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "key": "OM2-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "key": "L-PLB-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "key": "L-PDA-left",
+      "parent": "LCX-left",
+      "gap": 0
+    },
+    {
+      "key": "PS1-left",
+      "parent": "L-PDA-left",
+      "gap": 0
+    },
+    {
+      "key": "PS2-left",
+      "parent": "L-PDA-left",
+      "gap": 0
+    }
+  ],
+  "clearances": [
+    {
+      "k": "LCX-left",
+      "o": "L-PLB-left",
+      "clearance": -0.94724213496456,
+      "a": 61.148275591488094,
+      "b": 2.776467668320646
+    },
+    {
+      "k": "LCX-left",
+      "o": "OM1-left",
+      "clearance": -0.33640199460910913,
+      "a": 19.98309659852552,
+      "b": 2.7923451717141226
+    },
+    {
+      "k": "LAD",
+      "o": "LCX-left",
+      "clearance": -0.31601348071477386,
+      "a": 12.76667020793428,
+      "b": 2.797633523793573
+    },
+    {
+      "k": "LCX-left",
+      "o": "OM2-left",
+      "clearance": 0.1997898446031794,
+      "a": 33.971264217493385,
+      "b": 2.7753528501873492
+    },
+    {
+      "k": "PS1-left",
+      "o": "L-PDA-left",
+      "clearance": 0.6823584584967245,
+      "a": 4.685579647071719,
+      "b": 1.5971729085896487
+    },
+    {
+      "k": "LCX-left",
+      "o": "PS1-left",
+      "clearance": 1.0534009248406755,
+      "a": 105.91041197218526,
+      "b": 5.4665095882503385
+    },
+    {
+      "k": "PS2-left",
+      "o": "L-PDA-left",
+      "clearance": 1.9133840346483801,
+      "a": 2.7598690449060443,
+      "b": 12.77738326871719
+    },
+    {
+      "k": "LCX-left",
+      "o": "L-PDA-left",
+      "clearance": 3.0834061426629824,
+      "a": 105.91041197218526,
+      "b": 5.190811952916358
+    },
+    {
+      "k": "PS1-left",
+      "o": "PS2-left",
+      "clearance": 3.244750591229658,
+      "a": 0.7809299411786198,
+      "b": 0.39426700641514917
+    },
+    {
+      "k": "LCX-left",
+      "o": "PS2-left",
+      "clearance": 7.258398834078851,
+      "a": 105.91041197218526,
+      "b": 0.7885340128302983
+    },
+    {
+      "k": "D1",
+      "o": "LCX-left",
+      "clearance": 13.170197682391143,
+      "a": 0,
+      "b": 4.396281251675615
+    },
+    {
+      "k": "S1",
+      "o": "LCX-left",
+      "clearance": 15.627628024317518,
+      "a": 9.15480536224904,
+      "b": 4.795943183646124
+    },
+    {
+      "k": "AM-left",
+      "o": "L-PDA-left",
+      "clearance": 24.548626905901553,
+      "a": 75.29209277822216,
+      "b": 27.95052590031885
+    },
+    {
+      "k": "LAD",
+      "o": "L-PDA-left",
+      "clearance": 27.96285151603589,
+      "a": 135.2469125153038,
+      "b": 27.95052590031885
+    },
+    {
+      "k": "S2",
+      "o": "LCX-left",
+      "clearance": 28.594021722931313,
+      "a": 18.59826927547294,
+      "b": 0
+    },
+    {
+      "k": "AM-left",
+      "o": "PS2-left",
+      "clearance": 30.725556090754583,
+      "a": 52.98332454763781,
+      "b": 0
+    },
+    {
+      "k": "AM-left",
+      "o": "PS1-left",
+      "clearance": 32.41416914343504,
+      "a": 36.25174837469955,
+      "b": 0
+    },
+    {
+      "k": "D2",
+      "o": "LCX-left",
+      "clearance": 33.395915083084304,
+      "a": 0,
+      "b": 5.595267047587146
+    },
+    {
+      "k": "RCA-left",
+      "o": "LCX-left",
+      "clearance": 33.719217409449364,
+      "a": 0,
+      "b": 0
+    },
+    {
+      "k": "L-PLB-left",
+      "o": "L-PDA-left",
+      "clearance": 34.50093055113936,
+      "a": 36.0940796881684,
+      "b": 27.95052590031885
+    },
+    {
+      "k": "L-PLB-left",
+      "o": "PS1-left",
+      "clearance": 36.74113470781285,
+      "a": 17.055444248255398,
+      "b": 9.761624264732747
+    },
+    {
+      "k": "LCX-left",
+      "o": "AM-left",
+      "clearance": 36.76750973312381,
+      "a": 105.91041197218526,
+      "b": 36.25174837469955
+    },
+    {
+      "k": "L-PLB-left",
+      "o": "PS2-left",
+      "clearance": 36.794907501840086,
+      "a": 35.69744144983688,
+      "b": 9.068141147548431
+    },
+    {
+      "k": "S3",
+      "o": "PS2-left",
+      "clearance": 40.93694705870466,
+      "a": 19.04982129603188,
+      "b": 9.068141147548431
+    },
+    {
+      "k": "RCA-left",
+      "o": "L-PDA-left",
+      "clearance": 41.40549374590868,
+      "a": 69.00044307205415,
+      "b": 4.791518725768946
+    },
+    {
+      "k": "RCA-left",
+      "o": "PS1-left",
+      "clearance": 42.246725615475434,
+      "a": 69.00044307205415,
+      "b": 0
+    },
+    {
+      "k": "S3",
+      "o": "L-PDA-left",
+      "clearance": 42.58352331191257,
+      "a": 19.04982129603188,
+      "b": 27.95052590031885
+    },
+    {
+      "k": "LCX-left",
+      "o": "Conus-left",
+      "clearance": 42.801552825170305,
+      "a": 0,
+      "b": 0
+    },
+    {
+      "k": "LAD",
+      "o": "PS2-left",
+      "clearance": 43.3030697462318,
+      "a": 135.2469125153038,
+      "b": 9.068141147548431
+    },
+    {
+      "k": "RCA-left",
+      "o": "PS2-left",
+      "clearance": 44.71321915100333,
+      "a": 69.00044307205415,
+      "b": 0
+    },
+    {
+      "k": "RV1-left",
+      "o": "PS2-left",
+      "clearance": 47.699050989903355,
+      "a": 20.9562464101207,
+      "b": 9.068141147548431
+    },
+    {
+      "k": "S1",
+      "o": "PS2-left",
+      "clearance": 48.474088431089456,
+      "a": 18.707645740248037,
+      "b": 9.068141147548431
+    },
+    {
+      "k": "S3",
+      "o": "PS1-left",
+      "clearance": 48.7199238944033,
+      "a": 19.04982129603188,
+      "b": 9.761624264732747
+    },
+    {
+      "k": "LAD",
+      "o": "PS1-left",
+      "clearance": 48.91922008766509,
+      "a": 135.2469125153038,
+      "b": 0.7809299411786198
+    },
+    {
+      "k": "RV1-left",
+      "o": "L-PDA-left",
+      "clearance": 48.950701975842534,
+      "a": 20.9562464101207,
+      "b": 5.9893984072111826
+    },
+    {
+      "k": "RV1-left",
+      "o": "PS1-left",
+      "clearance": 49.45385881954971,
+      "a": 20.9562464101207,
+      "b": 0
+    },
+    {
+      "k": "S2",
+      "o": "PS2-left",
+      "clearance": 49.590095920133,
+      "a": 18.59826927547294,
+      "b": 9.068141147548431
+    },
+    {
+      "k": "S1",
+      "o": "PS1-left",
+      "clearance": 49.92131584460947,
+      "a": 18.707645740248037,
+      "b": 9.761624264732747
+    },
+    {
+      "k": "OM2-left",
+      "o": "PS2-left",
+      "clearance": 50.75182299207917,
+      "a": 34.097192159444575,
+      "b": 9.068141147548431
+    },
+    {
+      "k": "S3",
+      "o": "LCX-left",
+      "clearance": 51.05844740274061,
+      "a": 19.04982129603188,
+      "b": 105.91041197218526
+    },
+    {
+      "k": "LCX-left",
+      "o": "RV1-left",
+      "clearance": 51.40254603999435,
+      "a": 105.91041197218526,
+      "b": 20.9562464101207
+    },
+    {
+      "k": "OM2-left",
+      "o": "PS1-left",
+      "clearance": 52.320296314027416,
+      "a": 34.097192159444575,
+      "b": 9.761624264732747
+    },
+    {
+      "k": "S2",
+      "o": "PS1-left",
+      "clearance": 52.86954989717083,
+      "a": 18.59826927547294,
+      "b": 9.761624264732747
+    },
+    {
+      "k": "OM2-left",
+      "o": "L-PDA-left",
+      "clearance": 53.27849728737567,
+      "a": 34.097192159444575,
+      "b": 27.95052590031885
+    },
+    {
+      "k": "Conus-left",
+      "o": "PS2-left",
+      "clearance": 53.504735961545634,
+      "a": 16.701508679989026,
+      "b": 9.068141147548431
+    },
+    {
+      "k": "S1",
+      "o": "L-PDA-left",
+      "clearance": 53.65867849816124,
+      "a": 18.707645740248037,
+      "b": 0
+    },
+    {
+      "k": "OM1-left",
+      "o": "PS2-left",
+      "clearance": 53.955159508022355,
+      "a": 29.12017107644728,
+      "b": 9.068141147548431
+    },
+    {
+      "k": "OM1-left",
+      "o": "PS1-left",
+      "clearance": 55.38462278256559,
+      "a": 29.12017107644728,
+      "b": 9.761624264732747
+    },
+    {
+      "k": "Conus-left",
+      "o": "PS1-left",
+      "clearance": 56.258737626986544,
+      "a": 16.701508679989026,
+      "b": 9.761624264732747
+    },
+    {
+      "k": "D2",
+      "o": "L-PDA-left",
+      "clearance": 56.36991660808503,
+      "a": 32.993769557086445,
+      "b": 27.95052590031885
+    },
+    {
+      "k": "S2",
+      "o": "L-PDA-left",
+      "clearance": 56.482456386414235,
+      "a": 18.59826927547294,
+      "b": 0
+    },
+    {
+      "k": "D1",
+      "o": "PS2-left",
+      "clearance": 58.00487770043574,
+      "a": 38.38548001287505,
+      "b": 9.068141147548431
+    },
+    {
+      "k": "OM1-left",
+      "o": "L-PDA-left",
+      "clearance": 58.03754098594875,
+      "a": 29.12017107644728,
+      "b": 0
+    },
+    {
+      "k": "D1",
+      "o": "L-PDA-left",
+      "clearance": 58.41987301036126,
+      "a": 38.38548001287505,
+      "b": 27.95052590031885
+    },
+    {
+      "k": "Conus-left",
+      "o": "L-PDA-left",
+      "clearance": 58.53288457940764,
+      "a": 16.701508679989026,
+      "b": 5.190811952916358
+    },
+    {
+      "k": "D2",
+      "o": "PS2-left",
+      "clearance": 59.88162309464099,
+      "a": 32.993769557086445,
+      "b": 9.068141147548431
+    },
+    {
+      "k": "D1",
+      "o": "PS1-left",
+      "clearance": 63.39778099757887,
+      "a": 38.38548001287505,
+      "b": 9.761624264732747
+    },
+    {
+      "k": "D2",
+      "o": "PS1-left",
+      "clearance": 65.2395859458443,
+      "a": 0,
+      "b": 9.761624264732747
+    }
+  ],
+  "projections": [
+    {
+      "name": "RAO caudal",
+      "a": -30,
+      "b": -30,
+      "oldJoinDeg": 165.5720675833559,
+      "newJoinDeg": 38.73433267135675,
+      "pdaRetention": 86.9100309455037
+    },
+    {
+      "name": "LAO caudal",
+      "a": 40,
+      "b": -20,
+      "oldJoinDeg": 162.49779654436364,
+      "newJoinDeg": 0.185861573105066,
+      "pdaRetention": 42.153951456550914
+    },
+    {
+      "name": "RAO cranial",
+      "a": -10,
+      "b": 40,
+      "oldJoinDeg": 125.73786253522516,
+      "newJoinDeg": 2.6743225917261864,
+      "pdaRetention": 97.1470757072797
+    },
+    {
+      "name": "LAO cranial",
+      "a": 40,
+      "b": 30,
+      "oldJoinDeg": 133.67671429163227,
+      "newJoinDeg": 1.6993878601913666,
+      "pdaRetention": 72.00329731972943
+    }
+  ],
+  "limitations": "No matched CCTA, myocardial groove segmentation or measured clinical angle. Clearance is sampled centerline distance minus illustrative radii, excludes intended junction within 5 units of combined parent-child arc distance; not a full collision test. Projections use orthographic assumed LPS."
+}

@@ -54,3 +54,7 @@ The native and landmark pages are developer evidence tools only, not alternate l
 
 ## Alpha.8 coronary dominance
 [Dominance reconstruction and limitations](DOMINANCE_ALPHA8.md). Right default, left and co options, independent Ramus. Left-sided synthetic anatomy is educational only; source data retained.
+
+
+## Alpha.9 peri-crux
+[Reconstruction and evidence](PERICRUX_ALPHA9.md) · [Numerical QA](pericrux-audit-alpha9.json). Representative left-sided teaching reconstruction, not clinically validated.
