@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0-alpha.1 — 2026-12-14
+- Add separate native/CCTA landmark audit, ten branch origin comparisons and eight unapproved root candidates.
+- Add bilingual comparison viewer. No coronary geometry modified; main unchanged.
+
 ## v0.2.5.0-dev — 2026-12-14
 - Add separate same-atlas BodyParts3D native coronary and cardiac anatomy module with 16 coronary meshes and 6 cardiac structures.
 - Add bilingual two-way navigation; preserve cohort roadmap geometry and interaction.

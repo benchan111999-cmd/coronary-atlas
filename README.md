@@ -30,3 +30,7 @@ See [NOTICE](NOTICE.txt) and [third-party Apache 2.0 licence](THIRD_PARTY_LICENS
 ## Files
 
 `index.html`, `en.html`: standalone bilingual views; `centerlines.json`: modified source coordinates; `build_glb.py`: model generator (numpy, scipy, trimesh); `*.glb`: independent segment meshes; `.nojekyll`: static Pages deployment.
+
+
+## Landmark mapping (development only)
+[Interactive audit](landmark.html) · [Method and QA](LANDMARK_MAPPING.md) · [Data](landmark-mapping.json). Candidate roots are not applied to the master CCTA model.
