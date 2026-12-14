@@ -1,0 +1,69 @@
+{
+  "version": "0.3.0-alpha.5",
+  "sourceCommit": "749899a6894e3cd89589256b81f201cbf382d963",
+  "input": "Coordinates quantized to 0.00001 model units, compact encoding FNV-1a 1947415128 verified; profiles/anchors copied from repo snapshot. Executed offline equivalent Python exporter and reloaded GLB.",
+  "browserMockTests": {
+    "zh": 115,
+    "en": 115,
+    "vertices": 24848,
+    "triangles": 48864,
+    "realWebGL": false
+  },
+  "union": {
+    "spacing": 0.12,
+    "localBlend": {
+      "parent": "LCX",
+      "child": "OM1",
+      "width": 0.24,
+      "extent": 5
+    },
+    "initialEuler": {
+      "RCA": 2,
+      "LCA": 0,
+      "LCA_with_Ramus": 0
+    },
+    "pairLocalization": "Only LCX-OM1 among tested single vessels and contacting pairs exhibited Euler 0 at .12. Local .24 smooth-min yielded Euler 2 at .12/.10/.08.",
+    "finalMeshes": [
+      {
+        "id": "RCA",
+        "vertices": 168346,
+        "faces": 336688,
+        "watertight": true,
+        "components": 1,
+        "windingConsistent": true,
+        "euler": 2
+      },
+      {
+        "id": "LCA",
+        "vertices": 198673,
+        "faces": 397342,
+        "watertight": true,
+        "components": 1,
+        "windingConsistent": true,
+        "euler": 2
+      },
+      {
+        "id": "LCA_with_Ramus",
+        "vertices": 210878,
+        "faces": 421752,
+        "watertight": true,
+        "components": 1,
+        "windingConsistent": true,
+        "euler": 2
+      }
+    ],
+    "files": [
+      {
+        "name": "coronary_refined_right_supply.glb",
+        "bytes": 14682448,
+        "sha256": "b68d57de773dc66209a7fc34264d3c8abdb0e5993ffcd24c3ec863e1b1711af3"
+      },
+      {
+        "name": "coronary_refined_ramus.glb",
+        "bytes": 15170668,
+        "sha256": "14e568479cf1c3ec624a8c17beb745e36d807616fe5c60dc701a7c5ec0797f0f"
+      }
+    ]
+  },
+  "limitations": "Binary files generated and verified locally, not uploaded to GitHub. One connected closed genus-zero surface per arterial tree does not prove anatomical correctness or absence of spurious contacts. Offline union only; live view uses shared rings and intersecting branches."
+}

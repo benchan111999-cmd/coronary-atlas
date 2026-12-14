@@ -10,3 +10,9 @@ All original CCTA points and other 7 branch geometries remain unchanged. Radii a
 
 ## Offline union export
 lumen-model.json is the coordinate/radius/anchor snapshot used by the current browser. export_alpha5.py builds a tapered-capsule implicit union, samples at 0.12 model units, marches cubes, checks watertightness, winding and one component per arterial system; writes right-dominant and optional Ramus GLB, plus mesh QA. Capsule ends are rounded, not inlet/outlet planes. Union may create spurious connections if vessels approach within radii; no haemodynamic or clinical use. Requires external execution and review of actual artifacts. Older GLBs remain historical. No new public model switch or comparison tools.
+
+
+## Executed offline export and topology correction
+The initial capsule union produced watertight connected LCA surfaces with Euler characteristic 0 (genus 1), while RCA was 2. Testing isolated vessels and contacting pairs localized the extra handle to LCx–OM1. Applied a local polynomial smooth-min, width 0.24, radial extent 5 (full weight within 3 units), to only the LCx/OM1 field near the known ostium. Local tests at grid spacing 0.12, 0.10 and 0.08 produced Euler 2. This is a geometric surface repair, not a measured ostial shape; all centerlines and radius profiles unchanged.
+
+Final full export at spacing 0.12, and GLB reload: RCA 168346 vertices/336688 triangles, LCA 198673/397342, LCA with Ramus 210878/421752. All closed, connected, consistently wound, Euler 2. Added strict Euler gate to exporter. Actual GLBs produced offline from coordinate snapshot quantized to 0.00001 units, checksum verified; not uploaded as binary files to repo. See alpha5-mesh-qa.json. The website itself still uses interactive separate tubes (six identical same-trunk seams), not this offline union. 115/115 mocked operation and geometry checks per language; no real browser or clinical validation. No proof against all unintended contacts.

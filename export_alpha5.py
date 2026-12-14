@@ -25,7 +25,34 @@ def resample(points, profile, extra=(), step=.3):
     k=k[np.r_[True,np.diff(k)>1e-8]]
     return np.column_stack([np.interp(k,a,p[:,i]) for i in range(3)]),smooth_radius(profile,k)
 
-def union_tubes(paths, spacing=.12):
+def blend_junction(field, lo, spacing, parent, child, width=.24, extent=5.):
+    """Local polynomial smooth-min only at a known parent-child ostium."""
+    root=child[0][0]
+    shape=np.array(field.shape)
+    lower=np.maximum(0,np.floor((root-extent-lo)/spacing).astype(int))
+    upper=np.minimum(shape,np.ceil((root+extent-lo)/spacing).astype(int)+1)
+    box=tuple(slice(int(l),int(h)) for l,h in zip(lower,upper))
+    local_lo=lo+lower*spacing; local_shape=upper-lower
+    def vessel_field(path):
+        p,r=path; f=np.full(tuple(local_shape),1.,np.float32)
+        for i in range(len(p)-1):
+            a,b=p[i],p[i+1];v=b-a;vv=np.dot(v,v)
+            if vv<1e-14:continue
+            pad=max(r[i],r[i+1])+1.
+            l=np.maximum(0,np.floor((np.minimum(a,b)-pad-local_lo)/spacing).astype(int));h=np.minimum(local_shape,np.ceil((np.maximum(a,b)+pad-local_lo)/spacing).astype(int)+1)
+            if np.any(h<=l):continue
+            ix=tuple(slice(int(x),int(y)) for x,y in zip(l,h));gr=np.ogrid[tuple(slice(int(x),int(y)) for x,y in zip(l,h))]
+            d=[local_lo[j]+gr[j]*spacing-a[j] for j in range(3)];t=np.clip(sum(d[j]*v[j] for j in range(3))/vv,0,1)
+            z=np.sqrt(sum((d[j]-t*v[j])**2 for j in range(3)))-(r[i]+t*(r[i+1]-r[i]));np.minimum(f[ix],z.astype(np.float32),out=f[ix])
+        return f
+    A,B=vessel_field(parent),vessel_field(child)
+    gr=np.ogrid[tuple(slice(0,int(x)) for x in local_shape)]
+    dist=np.sqrt(sum((local_lo[j]+gr[j]*spacing-root[j])**2 for j in range(3)))
+    W=width*np.clip((extent-dist)/2,0,1)
+    f=np.minimum(A,B)-np.maximum(W-np.abs(A-B),0)**2/(4*np.maximum(W,1e-9))
+    np.minimum(field[box],f.astype(np.float32),out=field[box])
+
+def union_tubes(paths, spacing=.12, blend=None):
     xyz=np.concatenate([p for p,r in paths])
     radius=max(float(r.max()) for p,r in paths)
     lo=np.floor((xyz.min(axis=0)-radius-3*spacing)/spacing)*spacing
@@ -47,13 +74,14 @@ def union_tubes(paths, spacing=.12):
             t=np.clip(sum(d[j]*v[j] for j in range(3))/vv,0,1)
             f=np.sqrt(sum((d[j]-t*v[j])**2 for j in range(3)))-(r[i]+t*(r[i+1]-r[i]))
             np.minimum(field[ix],f.astype(np.float32),out=field[ix])
+    if blend is not None: blend_junction(field,lo,spacing,*blend)
     vertices,faces,_,_=marching_cubes(field,level=0,spacing=(spacing,)*3,allow_degenerate=False)
     mesh=trimesh.Trimesh(vertices=vertices+lo,faces=faces,process=True)
     mesh.fix_normals()
     components=mesh.split(only_watertight=False)
-    if not mesh.is_watertight or len(components)!=1 or not mesh.is_winding_consistent:
-        raise RuntimeError(f"Union QA failed: watertight={mesh.is_watertight}, components={len(components)}, winding={mesh.is_winding_consistent}")
-    return mesh,dict(vertices=len(mesh.vertices),faces=len(mesh.faces),watertight=bool(mesh.is_watertight),components=len(components),winding_consistent=bool(mesh.is_winding_consistent),grid_shape=shape.tolist(),spacing=spacing)
+    if not mesh.is_watertight or len(components)!=1 or not mesh.is_winding_consistent or mesh.euler_number!=2:
+        raise RuntimeError(f"Union QA failed: watertight={mesh.is_watertight}, components={len(components)}, winding={mesh.is_winding_consistent}, euler={mesh.euler_number}")
+    return mesh,dict(vertices=len(mesh.vertices),faces=len(mesh.faces),watertight=bool(mesh.is_watertight),components=len(components),winding_consistent=bool(mesh.is_winding_consistent),grid_shape=shape.tolist(),spacing=spacing,euler_number=int(mesh.euler_number))
 
 def main():
     p=argparse.ArgumentParser()
@@ -66,16 +94,16 @@ def main():
     curves=d["curves"]; anchors=d["anchors"]; profiles=d["profiles"]
     paths={k:resample(v,profiles[k],[a["arc"] for a in anchors.values() if a["parent"]==k],step=.3) for k,v in curves.items() if k not in ("L-PDA","L-PLB")}
     sets={"RCA":["RCA","R-PDA","R-PLB","AM","Conus","RV1","PS1","PS2"],"LCA":["LAD","LCX","D1","D2","OM1","OM2","S1","S2","S3"]}
-    report={"version":d["version"],"note":"voxelized approximate capsule union; no anatomical validation, no proof against unintended contacts", "meshes":{}}
+    report={"version":d["version"],"note":"voxelized capsule union with local LCx-OM1 smooth-min width .24, radial extent 5; no anatomical validation or proof against unintended contacts", "meshes":{}}
     scene=trimesh.Scene()
     for name,keys in sets.items():
-        mesh,qa=union_tubes([paths[k] for k in keys],args.spacing)
+        mesh,qa=union_tubes([paths[k] for k in keys],args.spacing,blend=(paths['LCX'],paths['OM1']) if name=='LCA' else None)
         mesh.visual.face_colors=[224,173,121,255] if name=="RCA" else [121,214,198,255]
         scene.add_geometry(mesh,node_name=name,geom_name=name)
         report["meshes"][name]=qa
     (args.output/"coronary_refined_right_supply.glb").write_bytes(scene.export(file_type="glb"))
     # Optional Ramus is a separate LCA union rather than overlapping variants.
-    mesh,qa=union_tubes([paths[k] for k in sets["LCA"]+["RAMUS"]],args.spacing)
+    mesh,qa=union_tubes([paths[k] for k in sets["LCA"]+["RAMUS"]],args.spacing,blend=(paths["LCX"],paths["OM1"]))
     mesh.visual.face_colors=[121,214,198,255]
     variant=trimesh.Scene()
     variant.add_geometry(scene.geometry["RCA"].copy(),node_name="RCA",geom_name="RCA")
