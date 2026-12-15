@@ -1,5 +1,8 @@
 # Changelog
 
+### Alpha.12 fusion stability regression — 2026-12-15
+- Record local field-padding and near-zero regularization study, LCx/Ramus and LAD/D1 fusion corrections, 54/54 regression tests and 6/9 extra-grid tests. No change to source anatomy or Review 2. Independent anatomy and CAG validation remain open.
+
 ### Alpha.12 Fusion Review 2 checkpoint — 2026-12-15
 - Record author-reported Review 1 Safari/WebGL completion. Recompute segment candidates and continuous per-vertex surface arrival in offline Review 2, retaining identical mesh geometry; 18 Canvas combinations tested. New WebGL regression, online integration and independent clinical evidence remain open.
 

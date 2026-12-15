@@ -94,3 +94,7 @@ The native and landmark pages are developer evidence tools only, not alternate l
 
 ## Alpha.12 Fusion Review 2
 [Segment candidate and continuous surface arrival review](FUSION_REVIEW2_ALPHA12.md) · [Numerical and browser audit](fusion-review2-audit-alpha12.json). Review 1 Safari/WebGL test reported completed by author. Review 2 is an offline artifact; live teaching pages unchanged. Not merge-ready.
+
+
+## Alpha.12 fusion stability regression
+[Grid robustness and remaining gates](FUSION_STABILITY_ALPHA12.md) · [Numerical summary](fusion-stability-audit-alpha12.json). Review 2 and teaching pages unchanged; 54/54 tuned-grid regression, 6/9 additional-grid test. Not merge-ready.

@@ -1,0 +1,172 @@
+{
+  "baselineCommit": "30e50a654b04760abbad9e4f20651713a169e351",
+  "sourceModelBlob": "5e4d76c3bbdb9839d13709dee735a8b77d22083c",
+  "geometryChanged": false,
+  "review2Changed": false,
+  "mergeReady": false,
+  "review2SHA256": "09d445a7ccc02a75142ddf1636aa67e4097b636858711573d52e5f992d0ba442",
+  "method": {
+    "nearZeroFloor": 0.0002,
+    "padding": "maxRadius + 2*h + BLEND; field cap 2*h + BLEND",
+    "blendWidth": 0.24,
+    "blendRadiusFade": [
+      4,
+      6
+    ],
+    "localPairs": [
+      [
+        "LCX",
+        "OM1"
+      ],
+      [
+        "LCX-co",
+        "OM1-co"
+      ],
+      [
+        "LCX-left",
+        "RAMUS"
+      ],
+      [
+        "LAD",
+        "D1"
+      ]
+    ]
+  },
+  "runs": [
+    {
+      "spacing": 0.12,
+      "shift": [
+        0,
+        0,
+        0
+      ],
+      "pass": 9,
+      "total": 9,
+      "insideUnregularizedField": 20984,
+      "samples": 20984,
+      "maxAbsVolumeDeltaVsPrior012Percent": 0.00907380681600678,
+      "failed": []
+    },
+    {
+      "spacing": 0.1,
+      "shift": [
+        0,
+        0,
+        0
+      ],
+      "pass": 9,
+      "total": 9,
+      "insideUnregularizedField": 20984,
+      "samples": 20984,
+      "maxAbsVolumeDeltaVsPrior012Percent": 0.11737595891907482,
+      "failed": []
+    },
+    {
+      "spacing": 0.12,
+      "shift": [
+        0.37,
+        0.23,
+        0.41
+      ],
+      "pass": 9,
+      "total": 9,
+      "insideUnregularizedField": 20984,
+      "samples": 20984,
+      "maxAbsVolumeDeltaVsPrior012Percent": 0.00951260298933665,
+      "failed": []
+    },
+    {
+      "spacing": 0.1,
+      "shift": [
+        0.37,
+        0.23,
+        0.41
+      ],
+      "pass": 9,
+      "total": 9,
+      "insideUnregularizedField": 20984,
+      "samples": 20984,
+      "maxAbsVolumeDeltaVsPrior012Percent": 0.11781558387558011,
+      "failed": []
+    },
+    {
+      "spacing": 0.12,
+      "shift": [
+        0.71,
+        0.53,
+        0.19
+      ],
+      "pass": 9,
+      "total": 9,
+      "insideUnregularizedField": 20984,
+      "samples": 20984,
+      "maxAbsVolumeDeltaVsPrior012Percent": 0.008883647325985677,
+      "failed": []
+    },
+    {
+      "spacing": 0.1,
+      "shift": [
+        0.71,
+        0.53,
+        0.19
+      ],
+      "pass": 9,
+      "total": 9,
+      "insideUnregularizedField": 20984,
+      "samples": 20984,
+      "maxAbsVolumeDeltaVsPrior012Percent": 0.11789682278251501,
+      "failed": []
+    },
+    {
+      "spacing": 0.11,
+      "shift": [
+        0.13,
+        0.67,
+        0.89
+      ],
+      "pass": 6,
+      "total": 9,
+      "insideUnregularizedField": 20984,
+      "samples": 20984,
+      "maxAbsVolumeDeltaVsPrior012Percent": 0.06191993913085003,
+      "failed": [
+        {
+          "name": "LCA_right_RI",
+          "euler": 0,
+          "badEdges": 0,
+          "degenerateFaces": 0
+        },
+        {
+          "name": "LCA_left_RI",
+          "euler": 0,
+          "badEdges": 0,
+          "degenerateFaces": 0
+        },
+        {
+          "name": "LCA_co_RI",
+          "euler": 0,
+          "badEdges": 0,
+          "degenerateFaces": 0
+        }
+      ]
+    }
+  ],
+  "pass": 60,
+  "total": 63,
+  "regressionPass": 54,
+  "regressionTotal": 54,
+  "additionalConditionPass": 6,
+  "additionalConditionTotal": 9,
+  "limits": [
+    "Tuning grids are not independent validation; .11 extra grid not used during tuning.",
+    "Centerline probes measure original implicit field before regularization, not direct final mesh containment.",
+    "Volume difference also includes grid resolution effects.",
+    "No new GLB export, simplification or online integration. Existing Review 2 unchanged.",
+    "Independent CCTA and matched CAG not obtained."
+  ],
+  "dataSourceResearch": {
+    "fdaUniversityColorado": "https://medschool.cuanschutz.edu/cardiology/research/3d-coronary-imaging/fda-collaboration",
+    "status": "Page describes anonymized human coronary IGES/3DM plus source angiograms; download links for Human_LCA_Group1 and Human_RCA_Group1 inaccessible in browsing environment; contents not inspected."
+  },
+  "artifact": "Alpha12_Fusion_Stability_Regression.zip (conversation download; exact scripts, snapshot, full numerical results and logs)."
+}
