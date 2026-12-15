@@ -86,3 +86,7 @@ The native and landmark pages are developer evidence tools only, not alternate l
 
 ## Alpha.12 full-tree fusion research
 [Complete RCA/LCA fusion research and review gates](FULL_TREE_FUSION_ALPHA12.md) · [Numerical summary](full-tree-fusion-audit-alpha12.json). Research GLBs provided separately; existing web mesh and geometry unchanged. Not merge-ready.
+
+
+## Alpha.12 simplified fusion review
+[Mesh reduction and offline preview results](SIMPLIFIED_FUSION_ALPHA12.md) · [Numerical summary](simplified-fusion-audit-alpha12.json). Standalone review artifact and reproducibility package distributed separately; live teaching pages unchanged, not merge-ready.

@@ -1,5 +1,8 @@
 # Changelog
 
+### Alpha.12 simplified fusion review — 2026-12-15
+- Record 95% quadric mesh reduction, nine candidate geometry and GLB reload checks, independent offline triangle preview and 18 Canvas fallback combinations. Existing teaching pages and source anatomy unchanged. WebGL/Safari and independent CCTA still open.
+
 ### Alpha.12 full-tree fusion checkpoint — 2026-12-15
 - Record separate complete RCA/LCA implicit fusion, LCx/OM1 handle isolation, targeted local blend 9/9 mesh tests at .12, sensitivity failures and 9 GLB reloads. No source or teaching-page geometry change. No merge.
 
