@@ -70,3 +70,7 @@ The native and landmark pages are developer evidence tools only, not alternate l
 
 ## Alpha.12 left terminal bifurcation
 [Decision, evidence and method](TERMINAL_BIFURCATION_ALPHA12.md) · [Numerical audit](terminal-bifurcation-audit-alpha12.json).
+
+
+## Alpha.12 population review checkpoint (2026-12-15)
+[Population evidence and merge gates](POPULATION_VALIDATION_ALPHA12.md) · [Full mechanical audit](population-validation-alpha12.json) · `node population-audit-alpha12.cjs`. Geometry unchanged. Not merge-ready; CAG split-supply terminology clarified.

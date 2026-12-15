@@ -1,5 +1,8 @@
 # Changelog
 
+### Alpha.12 population review checkpoint — 2026-12-15
+- Document population evidence and whole-model numerical audit; clarify split posterior supply vs SCCT co-dominance in both teaching pages. Geometry unchanged; independent anatomical and browser validation remain open. No merge.
+
 ## 0.3.0-alpha.12 — 2026-12-14
 - Adopt user-selected common terminal LCx/PDA/PLB bifurcation for representative left dominance; only L-PLB-left geometry and anchor changed. Preserve other configurations and original source. Literature-supported candidate, not clinically validated.
 

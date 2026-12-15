@@ -1,0 +1,5926 @@
+{
+  "date": "2026-12-15",
+  "baselineCommit": "bb9e2d65cf75c9e469ab36be78078dbf031452ad",
+  "baselineModelBlob": "5e4d76c3bbdb9839d13709dee735a8b77d22083c",
+  "geometryChanged": false,
+  "populationValidation": "not established",
+  "mergeReady": false,
+  "pooledDominance": {
+    "studies": 39,
+    "patients": 78591,
+    "right": {
+      "estimate": 82.01,
+      "CI": [
+        79.68,
+        84.22
+      ]
+    },
+    "left": {
+      "estimate": 10.39,
+      "CI": [
+        9.31,
+        11.52
+      ]
+    },
+    "balanced": {
+      "estimate": 6.4,
+      "CI": [
+        4.67,
+        8.37
+      ]
+    },
+    "source": "https://doi.org/10.1016/j.hjc.2026.09.001",
+    "caveat": "Separate pooled estimates; heterogeneous definitions and populations. Not model coverage."
+  },
+  "cohortMean": {
+    "n": 16300,
+    "LADmm": 145.14,
+    "LCXmm": 76.35,
+    "RCAmm": 109.27,
+    "LMmm": 11.78,
+    "RCAoverLAD": 0.7528593082540995,
+    "LCXoverLAD": 0.5260438197602315,
+    "source": "https://doi.org/10.1038/s41467-025-64940-8",
+    "caveat": "Ratio of reported mean lengths, not mean individual ratio. Same source cohort as original model; not independent validation."
+  },
+  "pilot": {
+    "source": "Phase_2A_CCTA_Reproducibility.zip metrics.txt, half-edge labelled lengths; rounded source numbers; three development cases per source class. Recomputed ratios from saved values, not rerun eight raw cases.",
+    "rows": [
+      {
+        "id": 7,
+        "group": "right",
+        "RCAoverLAD": 0.868398,
+        "LCXoverLAD": 0.265757,
+        "PDAoverLCX": null,
+        "LPLBoverLCX": null
+      },
+      {
+        "id": 11,
+        "group": "right",
+        "RCAoverLAD": 0.774456,
+        "LCXoverLAD": 0.412203,
+        "PDAoverLCX": null,
+        "LPLBoverLCX": null
+      },
+      {
+        "id": 13,
+        "group": "right",
+        "RCAoverLAD": 1.0112,
+        "LCXoverLAD": 0.543953,
+        "PDAoverLCX": null,
+        "LPLBoverLCX": null
+      },
+      {
+        "id": 329,
+        "group": "left",
+        "RCAoverLAD": 0.476279,
+        "LCXoverLAD": 0.614974,
+        "PDAoverLCX": 0.490096,
+        "LPLBoverLCX": 0.233638
+      },
+      {
+        "id": 407,
+        "group": "left",
+        "RCAoverLAD": 0.301471,
+        "LCXoverLAD": 0.933835,
+        "PDAoverLCX": 0.583236,
+        "LPLBoverLCX": null
+      },
+      {
+        "id": 622,
+        "group": "left",
+        "RCAoverLAD": 0.587683,
+        "LCXoverLAD": 0.65751,
+        "PDAoverLCX": 0.46416,
+        "LPLBoverLCX": 0.216799
+      },
+      {
+        "id": 648,
+        "group": "co",
+        "RCAoverLAD": 1.913344,
+        "LCXoverLAD": 1.140108,
+        "PDAoverLCX": 0.572863,
+        "LPLBoverLCX": 0.219195
+      },
+      {
+        "id": 716,
+        "group": "co",
+        "RCAoverLAD": 1.751768,
+        "LCXoverLAD": 1.458294,
+        "PDAoverLCX": null,
+        "LPLBoverLCX": 0.361764
+      },
+      {
+        "id": 752,
+        "group": "co",
+        "RCAoverLAD": 1.327465,
+        "LCXoverLAD": 0.756871,
+        "PDAoverLCX": null,
+        "LPLBoverLCX": 0.100684
+      }
+    ],
+    "limitations": "None of three source Co cases has an explicit R-PDA label; 648 has L-PDA label. Do not compare to split posterior supply as matched topology. Absent label does not prove absent vessel."
+  },
+  "case329": {
+    "sha256FilesPassed": 5,
+    "sourceMaskPoints": {
+      "left": 1158,
+      "right": 139,
+      "inside": 1297
+    },
+    "sourceBranchNode": 643,
+    "RASmm": [
+      -45.81640625,
+      138.14453125,
+      36.94999694824219
+    ],
+    "labelsAtNodeAndNeighbors": [
+      3,
+      12,
+      13
+    ],
+    "caveat": "Recomputed from raw Case 329 VTK and ImageCAS-X mask. Source agreement only, not independent artery identity. Low L-PLB contrast and Crux/groove entry not confirmed."
+  },
+  "numerical": {
+    "version": "0.3.0-alpha.12",
+    "checksTotal": 416,
+    "checksPassed": 416,
+    "failed": [],
+    "stepMaximum": 0.25,
+    "combinedArcExclusions": [
+      5,
+      6,
+      8,
+      10
+    ],
+    "selfArcExclusion": 8,
+    "report": {
+      "right": {
+        "activeSpecs": 23,
+        "activeCurves": 17,
+        "pairsIncludingOptionalRamus": 153,
+        "ratios": {
+          "RCAoverLAD": 0.7745886312919932,
+          "LCXoverLAD": 0.5095879683647565
+        },
+        "negativePairCount": [
+          5,
+          2,
+          1,
+          1
+        ],
+        "negativeWithoutRamus": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "pairs": [
+          {
+            "a": "RCA",
+            "b": "R-PDA",
+            "minimum": [
+              3.023343595003049,
+              3.9808448742362628,
+              5.88462617532093,
+              7.801769643826131
+            ],
+            "overlapCombinedArcExtent": 1.9961770639000491
+          },
+          {
+            "a": "RCA",
+            "b": "R-PLB",
+            "minimum": [
+              3.1189200621842583,
+              4.084322982529853,
+              6.020384332079709,
+              7.970010725855704
+            ],
+            "overlapCombinedArcExtent": 1.99441973057771
+          },
+          {
+            "a": "RCA",
+            "b": "LAD",
+            "minimum": [
+              26.8115864350329,
+              26.8115864350329,
+              26.8115864350329,
+              26.8115864350329
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "D1",
+            "minimum": [
+              38.24784018701473,
+              38.24784018701473,
+              38.24784018701473,
+              38.24784018701473
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "D2",
+            "minimum": [
+              41.95604784987107,
+              41.95604784987107,
+              41.95604784987107,
+              41.95604784987107
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "LCX",
+            "minimum": [
+              33.636217409449365,
+              33.636217409449365,
+              33.636217409449365,
+              33.636217409449365
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "OM1",
+            "minimum": [
+              45.82961854672521,
+              45.82961854672521,
+              45.82961854672521,
+              45.82961854672521
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "OM2",
+            "minimum": [
+              56.540670995524685,
+              56.540670995524685,
+              56.540670995524685,
+              56.540670995524685
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "AM",
+            "minimum": [
+              0.9601658473020097,
+              1.7410883519124685,
+              2.4792359770341483,
+              2.597872524348409
+            ],
+            "overlapCombinedArcExtent": 3.904411043868496
+          },
+          {
+            "a": "RCA",
+            "b": "Conus",
+            "minimum": [
+              0.8286653075100241,
+              1.458163510178376,
+              3.136417220074736,
+              4.213297592242041
+            ],
+            "overlapCombinedArcExtent": 3.5079821863977494
+          },
+          {
+            "a": "RCA",
+            "b": "RV1",
+            "minimum": [
+              0.37899828945872793,
+              0.756060851082122,
+              1.658461214231885,
+              2.7813874093517064
+            ],
+            "overlapCombinedArcExtent": 4.301357420319922
+          },
+          {
+            "a": "RCA",
+            "b": "S1",
+            "minimum": [
+              31.174088673258215,
+              31.174088673258215,
+              31.174088673258215,
+              31.174088673258215
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "S2",
+            "minimum": [
+              27.890448387585288,
+              27.890448387585288,
+              27.890448387585288,
+              27.890448387585288
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "PS1",
+            "minimum": [
+              6.037290073512183,
+              6.037290073512183,
+              6.037290073512183,
+              6.037290073512183
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "PS2",
+            "minimum": [
+              14.125593467645237,
+              14.125593467645237,
+              14.125593467645237,
+              14.125593467645237
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "S3",
+            "minimum": [
+              41.249954339200954,
+              41.249954339200954,
+              41.249954339200954,
+              41.249954339200954
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "RAMUS",
+            "minimum": [
+              34.18621740944936,
+              34.18621740944936,
+              34.18621740944936,
+              34.18621740944936
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "R-PLB",
+            "minimum": [
+              0.8282132938602194,
+              1.3324798104114923,
+              2.216423709765132,
+              3.040475946206075
+            ],
+            "overlapCombinedArcExtent": 3.4852627595348933
+          },
+          {
+            "a": "R-PDA",
+            "b": "LAD",
+            "minimum": [
+              27.96285151603589,
+              27.96285151603589,
+              27.96285151603589,
+              27.96285151603589
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "D1",
+            "minimum": [
+              58.41987301036126,
+              58.41987301036126,
+              58.41987301036126,
+              58.41987301036126
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "D2",
+            "minimum": [
+              56.36991660808503,
+              56.36991660808503,
+              56.36991660808503,
+              56.36991660808503
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "LCX",
+            "minimum": [
+              45.154781106170816,
+              45.154781106170816,
+              45.154781106170816,
+              45.154781106170816
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "OM1",
+            "minimum": [
+              58.84382949117544,
+              58.84382949117544,
+              58.84382949117544,
+              58.84382949117544
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "OM2",
+            "minimum": [
+              53.27849728737567,
+              53.27849728737567,
+              53.27849728737567,
+              53.27849728737567
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "AM",
+            "minimum": [
+              25.555524551498845,
+              25.555524551498845,
+              25.555524551498845,
+              25.555524551498845
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "Conus",
+            "minimum": [
+              54.57772391872335,
+              54.57772391872335,
+              54.57772391872335,
+              54.57772391872335
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "RV1",
+            "minimum": [
+              41.0080169043343,
+              41.0080169043343,
+              41.0080169043343,
+              41.0080169043343
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "S1",
+            "minimum": [
+              56.15912138591631,
+              56.15912138591631,
+              56.15912138591631,
+              56.15912138591631
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "S2",
+            "minimum": [
+              57.225861188038145,
+              57.225861188038145,
+              57.225861188038145,
+              57.225861188038145
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "PS1",
+            "minimum": [
+              1.6476598528496227,
+              2.008644849303395,
+              2.5976391916576578,
+              3.1913700491560473
+            ],
+            "overlapCombinedArcExtent": 1.8773154508398537
+          },
+          {
+            "a": "R-PDA",
+            "b": "PS2",
+            "minimum": [
+              1.9525734884600103,
+              2.565540342865153,
+              3.880110854414513,
+              5.201133617000268
+            ],
+            "overlapCombinedArcExtent": 1.7031914547439602
+          },
+          {
+            "a": "R-PDA",
+            "b": "S3",
+            "minimum": [
+              42.58352331191257,
+              42.58352331191257,
+              42.58352331191257,
+              42.58352331191257
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "RAMUS",
+            "minimum": [
+              62.38696407094348,
+              62.38696407094348,
+              62.38696407094348,
+              62.38696407094348
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PLB",
+            "b": "LAD",
+            "minimum": [
+              50.34397023178329,
+              50.34397023178329,
+              50.34397023178329,
+              50.34397023178329
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PLB",
+            "b": "D1",
+            "minimum": [
+              56.013826049826385,
+              56.013826049826385,
+              56.013826049826385,
+              56.013826049826385
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PLB",
+            "b": "D2",
+            "minimum": [
+              62.348324302003476,
+              62.348324302003476,
+              62.348324302003476,
+              62.348324302003476
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PLB",
+            "b": "LCX",
+            "minimum": [
+              25.247157130937115,
+              25.247157130937115,
+              25.247157130937115,
+              25.247157130937115
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PLB",
+            "b": "OM1",
+            "minimum": [
+              45.266338419368076,
+              45.266338419368076,
+              45.266338419368076,
+              45.266338419368076
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PLB",
+            "b": "OM2",
+            "minimum": [
+              38.06596690489571,
+              38.06596690489571,
+              38.06596690489571,
+              38.06596690489571
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PLB",
+            "b": "AM",
+            "minimum": [
+              25.605524551498846,
+              25.605524551498846,
+              25.605524551498846,
+              25.605524551498846
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PLB",
+            "b": "Conus",
+            "minimum": [
+              54.627723918723355,
+              54.627723918723355,
+              54.627723918723355,
+              54.627723918723355
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PLB",
+            "b": "RV1",
+            "minimum": [
+              41.0580169043343,
+              41.0580169043343,
+              41.0580169043343,
+              41.0580169043343
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PLB",
+            "b": "S1",
+            "minimum": [
+              50.89206902242792,
+              50.89206902242792,
+              50.89206902242792,
+              50.89206902242792
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PLB",
+            "b": "S2",
+            "minimum": [
+              56.4218032245409,
+              56.4218032245409,
+              56.4218032245409,
+              56.4218032245409
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PLB",
+            "b": "PS1",
+            "minimum": [
+              3.9693879690788263,
+              3.9693879690788263,
+              3.9693879690788263,
+              3.9693879690788263
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PLB",
+            "b": "PS2",
+            "minimum": [
+              11.660051153091318,
+              11.660051153091318,
+              11.660051153091318,
+              11.660051153091318
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PLB",
+            "b": "S3",
+            "minimum": [
+              52.64399625588222,
+              52.64399625588222,
+              52.64399625588222,
+              52.64399625588222
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PLB",
+            "b": "RAMUS",
+            "minimum": [
+              52.43150101590564,
+              52.43150101590564,
+              52.43150101590564,
+              52.43150101590564
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "D1",
+            "minimum": [
+              -0.05603556913587715,
+              0.26915336799219525,
+              0.9217707870570689,
+              1.3959593681621782
+            ],
+            "overlapCombinedArcExtent": 5.188148967622046
+          },
+          {
+            "a": "LAD",
+            "b": "D2",
+            "minimum": [
+              0.7737804092223914,
+              1.2532149793136922,
+              2.0582919823409656,
+              2.7820106103668962
+            ],
+            "overlapCombinedArcExtent": 3.379984550248725
+          },
+          {
+            "a": "LAD",
+            "b": "LCX",
+            "minimum": [
+              -0.10697223152500679,
+              0.48002413822077017,
+              1.661772419572678,
+              2.8571747200045032
+            ],
+            "overlapCombinedArcExtent": 5.239150599934572
+          },
+          {
+            "a": "LAD",
+            "b": "OM1",
+            "minimum": [
+              13.995582490412723,
+              13.995582490412723,
+              13.995582490412723,
+              13.995582490412723
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "OM2",
+            "minimum": [
+              27.934006917157163,
+              27.934006917157163,
+              27.934006917157163,
+              27.934006917157163
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "AM",
+            "minimum": [
+              44.84150581972328,
+              44.84150581972328,
+              44.84150581972328,
+              44.84150581972328
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "Conus",
+            "minimum": [
+              35.79182013481359,
+              35.79182013481359,
+              35.79182013481359,
+              35.79182013481359
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "RV1",
+            "minimum": [
+              58.261751555986805,
+              58.261751555986805,
+              58.261751555986805,
+              58.261751555986805
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "S1",
+            "minimum": [
+              0.8289318549040658,
+              1.3445331278907542,
+              2.386213063348225,
+              3.4355236324787453
+            ],
+            "overlapCombinedArcExtent": 3.458511372319043
+          },
+          {
+            "a": "LAD",
+            "b": "S2",
+            "minimum": [
+              1.2751594472525265,
+              1.7805717552100302,
+              2.716194804723485,
+              3.599027128752932
+            ],
+            "overlapCombinedArcExtent": 2.3477203438763263
+          },
+          {
+            "a": "LAD",
+            "b": "PS1",
+            "minimum": [
+              58.39511402051133,
+              58.39511402051133,
+              58.39511402051133,
+              58.39511402051133
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "PS2",
+            "minimum": [
+              51.21743703260978,
+              51.21743703260978,
+              51.21743703260978,
+              51.21743703260978
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "S3",
+            "minimum": [
+              1.8539956551879486,
+              2.479929194009469,
+              3.687718363137092,
+              4.821604848977313
+            ],
+            "overlapCombinedArcExtent": 2.171928559416319
+          },
+          {
+            "a": "LAD",
+            "b": "RAMUS",
+            "minimum": [
+              -1.2273796430173733,
+              -1.0254469769944632,
+              -0.6103428832580329,
+              -0.1846562037318723
+            ],
+            "overlapCombinedArcExtent": 10.971218193177796
+          },
+          {
+            "a": "D1",
+            "b": "D2",
+            "minimum": [
+              11.145475547876883,
+              11.145475547876883,
+              11.145475547876883,
+              11.145475547876883
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "LCX",
+            "minimum": [
+              13.420666271841856,
+              13.420666271841856,
+              13.420666271841856,
+              13.420666271841856
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "OM1",
+            "minimum": [
+              18.719270721667932,
+              18.719270721667932,
+              18.719270721667932,
+              18.719270721667932
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "OM2",
+            "minimum": [
+              29.639710167538876,
+              29.639710167538876,
+              29.639710167538876,
+              29.639710167538876
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "AM",
+            "minimum": [
+              77.89792805173599,
+              77.89792805173599,
+              77.89792805173599,
+              77.89792805173599
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "Conus",
+            "minimum": [
+              47.60926650201975,
+              47.60926650201975,
+              47.60926650201975,
+              47.60926650201975
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "RV1",
+            "minimum": [
+              72.38200503512061,
+              72.38200503512061,
+              72.38200503512061,
+              72.38200503512061
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "S1",
+            "minimum": [
+              2.651658978910385,
+              2.651658978910385,
+              2.651658978910385,
+              2.651658978910385
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "S2",
+            "minimum": [
+              17.784486827292767,
+              17.784486827292767,
+              17.784486827292767,
+              17.784486827292767
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "PS1",
+            "minimum": [
+              68.3181152591763,
+              68.3181152591763,
+              68.3181152591763,
+              68.3181152591763
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "PS2",
+            "minimum": [
+              63.19895493483055,
+              63.19895493483055,
+              63.19895493483055,
+              63.19895493483055
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "S3",
+            "minimum": [
+              34.871583944200005,
+              34.871583944200005,
+              34.871583944200005,
+              34.871583944200005
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "RAMUS",
+            "minimum": [
+              6.627483600518934,
+              6.627483600518934,
+              6.627483600518934,
+              6.627483600518934
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "LCX",
+            "minimum": [
+              33.645578081478725,
+              33.645578081478725,
+              33.645578081478725,
+              33.645578081478725
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "OM1",
+            "minimum": [
+              34.31891138226073,
+              34.31891138226073,
+              34.31891138226073,
+              34.31891138226073
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "OM2",
+            "minimum": [
+              44.420317422167095,
+              44.420317422167095,
+              44.420317422167095,
+              44.420317422167095
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "AM",
+            "minimum": [
+              72.02786059245435,
+              72.02786059245435,
+              72.02786059245435,
+              72.02786059245435
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "Conus",
+            "minimum": [
+              45.655750922834486,
+              45.655750922834486,
+              45.655750922834486,
+              45.655750922834486
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "RV1",
+            "minimum": [
+              68.03394218374014,
+              68.03394218374014,
+              68.03394218374014,
+              68.03394218374014
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "S1",
+            "minimum": [
+              14.420417081278792,
+              14.420417081278792,
+              14.420417081278792,
+              14.420417081278792
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "S2",
+            "minimum": [
+              5.4577958319242885,
+              5.4577958319242885,
+              5.4577958319242885,
+              5.4577958319242885
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "PS1",
+            "minimum": [
+              69.63992987801393,
+              69.63992987801393,
+              69.63992987801393,
+              69.63992987801393
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "PS2",
+            "minimum": [
+              63.757725219134876,
+              63.757725219134876,
+              63.757725219134876,
+              63.757725219134876
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "S3",
+            "minimum": [
+              21.20851472977808,
+              21.20851472977808,
+              21.20851472977808,
+              21.20851472977808
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "RAMUS",
+            "minimum": [
+              22.93393730521544,
+              22.93393730521544,
+              22.93393730521544,
+              22.93393730521544
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX",
+            "b": "OM1",
+            "minimum": [
+              -0.18797621576679724,
+              0.18617179346818535,
+              0.9487712613260995,
+              1.7159941140696446
+            ],
+            "overlapCombinedArcExtent": 5.5258464189808105
+          },
+          {
+            "a": "LCX",
+            "b": "OM2",
+            "minimum": [
+              0.5158883358126595,
+              0.9494428672058036,
+              1.8207533619257366,
+              2.6799608307010754
+            ],
+            "overlapCombinedArcExtent": 3.9134065298249197
+          },
+          {
+            "a": "LCX",
+            "b": "AM",
+            "minimum": [
+              75.94875929897472,
+              75.94875929897472,
+              75.94875929897472,
+              75.94875929897472
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX",
+            "b": "Conus",
+            "minimum": [
+              43.051552825170305,
+              43.051552825170305,
+              43.051552825170305,
+              43.051552825170305
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX",
+            "b": "RV1",
+            "minimum": [
+              68.19071132904648,
+              68.19071132904648,
+              68.19071132904648,
+              68.19071132904648
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX",
+            "b": "S1",
+            "minimum": [
+              15.872680157480335,
+              15.872680157480335,
+              15.872680157480335,
+              15.872680157480335
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX",
+            "b": "S2",
+            "minimum": [
+              28.844021722931313,
+              28.844021722931313,
+              28.844021722931313,
+              28.844021722931313
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX",
+            "b": "PS1",
+            "minimum": [
+              47.19848432777107,
+              47.19848432777107,
+              47.19848432777107,
+              47.19848432777107
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX",
+            "b": "PS2",
+            "minimum": [
+              43.11862580145838,
+              43.11862580145838,
+              43.11862580145838,
+              43.11862580145838
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX",
+            "b": "S3",
+            "minimum": [
+              53.3402647166634,
+              53.3402647166634,
+              53.3402647166634,
+              53.3402647166634
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX",
+            "b": "RAMUS",
+            "minimum": [
+              -0.49471999323656446,
+              -0.0807412773403261,
+              0.7549342461818509,
+              1.6053278060682157
+            ],
+            "overlapCombinedArcExtent": 6.2366861723321865
+          },
+          {
+            "a": "OM1",
+            "b": "OM2",
+            "minimum": [
+              8.807165005721094,
+              8.807165005721094,
+              8.807165005721094,
+              8.807165005721094
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1",
+            "b": "AM",
+            "minimum": [
+              82.40719298890109,
+              82.40719298890109,
+              82.40719298890109,
+              82.40719298890109
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1",
+            "b": "Conus",
+            "minimum": [
+              56.08871083448301,
+              56.08871083448301,
+              56.08871083448301,
+              56.08871083448301
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1",
+            "b": "RV1",
+            "minimum": [
+              78.34973642610488,
+              78.34973642610488,
+              78.34973642610488,
+              78.34973642610488
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1",
+            "b": "S1",
+            "minimum": [
+              20.946690862555432,
+              20.946690862555432,
+              20.946690862555432,
+              20.946690862555432
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1",
+            "b": "S2",
+            "minimum": [
+              33.70816098576454,
+              33.70816098576454,
+              33.70816098576454,
+              33.70816098576454
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1",
+            "b": "PS1",
+            "minimum": [
+              63.48250142303967,
+              63.48250142303967,
+              63.48250142303967,
+              63.48250142303967
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1",
+            "b": "PS2",
+            "minimum": [
+              57.322616385127546,
+              57.322616385127546,
+              57.322616385127546,
+              57.322616385127546
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1",
+            "b": "S3",
+            "minimum": [
+              47.63428221839372,
+              47.63428221839372,
+              47.63428221839372,
+              47.63428221839372
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1",
+            "b": "RAMUS",
+            "minimum": [
+              10.666412573771597,
+              10.666412573771597,
+              10.666412573771597,
+              10.666412573771597
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2",
+            "b": "AM",
+            "minimum": [
+              81.10562821057205,
+              81.10562821057205,
+              81.10562821057205,
+              81.10562821057205
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2",
+            "b": "Conus",
+            "minimum": [
+              66.90065831257823,
+              66.90065831257823,
+              66.90065831257823,
+              66.90065831257823
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2",
+            "b": "RV1",
+            "minimum": [
+              85.50448479426562,
+              85.50448479426562,
+              85.50448479426562,
+              85.50448479426562
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2",
+            "b": "S1",
+            "minimum": [
+              31.128988799963818,
+              31.128988799963818,
+              31.128988799963818,
+              31.128988799963818
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2",
+            "b": "S2",
+            "minimum": [
+              43.582935405947644,
+              43.582935405947644,
+              43.582935405947644,
+              43.582935405947644
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2",
+            "b": "PS1",
+            "minimum": [
+              63.157720267785415,
+              63.157720267785415,
+              63.157720267785415,
+              63.157720267785415
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2",
+            "b": "PS2",
+            "minimum": [
+              55.0503647317482,
+              55.0503647317482,
+              55.0503647317482,
+              55.0503647317482
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2",
+            "b": "S3",
+            "minimum": [
+              51.542201952241975,
+              51.542201952241975,
+              51.542201952241975,
+              51.542201952241975
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2",
+            "b": "RAMUS",
+            "minimum": [
+              22.57238777964467,
+              22.57238777964467,
+              22.57238777964467,
+              22.57238777964467
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "Conus",
+            "minimum": [
+              42.28189006886971,
+              42.28189006886971,
+              42.28189006886971,
+              42.28189006886971
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "RV1",
+            "minimum": [
+              15.477491625202603,
+              15.477491625202603,
+              15.477491625202603,
+              15.477491625202603
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "S1",
+            "minimum": [
+              69.6849727777626,
+              69.6849727777626,
+              69.6849727777626,
+              69.6849727777626
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "S2",
+            "minimum": [
+              64.56334682734263,
+              64.56334682734263,
+              64.56334682734263,
+              64.56334682734263
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "PS1",
+            "minimum": [
+              29.33365314847109,
+              29.33365314847109,
+              29.33365314847109,
+              29.33365314847109
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "PS2",
+            "minimum": [
+              32.37828081496285,
+              32.37828081496285,
+              32.37828081496285,
+              32.37828081496285
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "S3",
+            "minimum": [
+              47.24841493958535,
+              47.24841493958535,
+              47.24841493958535,
+              47.24841493958535
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "RAMUS",
+            "minimum": [
+              78.44149352132243,
+              78.44149352132243,
+              78.44149352132243,
+              78.44149352132243
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "RV1",
+            "minimum": [
+              26.336143064826086,
+              26.336143064826086,
+              26.336143064826086,
+              26.336143064826086
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "S1",
+            "minimum": [
+              40.63242792725387,
+              40.63242792725387,
+              40.63242792725387,
+              40.63242792725387
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "S2",
+            "minimum": [
+              33.03209126795058,
+              33.03209126795058,
+              33.03209126795058,
+              33.03209126795058
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "PS1",
+            "minimum": [
+              50.27364376137103,
+              50.27364376137103,
+              50.27364376137103,
+              50.27364376137103
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "PS2",
+            "minimum": [
+              51.756196334456135,
+              51.756196334456135,
+              51.756196334456135,
+              51.756196334456135
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "S3",
+            "minimum": [
+              35.600739426020354,
+              35.600739426020354,
+              35.600739426020354,
+              35.600739426020354
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "RAMUS",
+            "minimum": [
+              43.6015528251703,
+              43.6015528251703,
+              43.6015528251703,
+              43.6015528251703
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1",
+            "b": "S1",
+            "minimum": [
+              61.06108344466196,
+              61.06108344466196,
+              61.06108344466196,
+              61.06108344466196
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1",
+            "b": "S2",
+            "minimum": [
+              54.31494350879635,
+              54.31494350879635,
+              54.31494350879635,
+              54.31494350879635
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1",
+            "b": "PS1",
+            "minimum": [
+              40.30496263187342,
+              40.30496263187342,
+              40.30496263187342,
+              40.30496263187342
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1",
+            "b": "PS2",
+            "minimum": [
+              44.539226269996014,
+              44.539226269996014,
+              44.539226269996014,
+              44.539226269996014
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1",
+            "b": "S3",
+            "minimum": [
+              47.55790333175967,
+              47.55790333175967,
+              47.55790333175967,
+              47.55790333175967
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1",
+            "b": "RAMUS",
+            "minimum": [
+              68.74071132904648,
+              68.74071132904648,
+              68.74071132904648,
+              68.74071132904648
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "S2",
+            "minimum": [
+              12.085907241149684,
+              12.085907241149684,
+              12.085907241149684,
+              12.085907241149684
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "PS1",
+            "minimum": [
+              53.819886447341574,
+              53.819886447341574,
+              53.819886447341574,
+              53.819886447341574
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "PS2",
+            "minimum": [
+              49.44493348375843,
+              49.44493348375843,
+              49.44493348375843,
+              49.44493348375843
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "S3",
+            "minimum": [
+              33.672779107414044,
+              33.672779107414044,
+              33.672779107414044,
+              33.672779107414044
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "RAMUS",
+            "minimum": [
+              11.08634910931921,
+              11.08634910931921,
+              11.08634910931921,
+              11.08634910931921
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "PS1",
+            "minimum": [
+              55.269563361298346,
+              55.269563361298346,
+              55.269563361298346,
+              55.269563361298346
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "PS2",
+            "minimum": [
+              50.96631011256471,
+              50.96631011256471,
+              50.96631011256471,
+              50.96631011256471
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "S3",
+            "minimum": [
+              23.531278621182288,
+              23.531278621182288,
+              23.531278621182288,
+              23.531278621182288
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "RAMUS",
+            "minimum": [
+              25.465878105730933,
+              25.465878105730933,
+              25.465878105730933,
+              25.465878105730933
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS1",
+            "b": "PS2",
+            "minimum": [
+              5.257474804554935,
+              5.257474804554935,
+              5.720349912183184,
+              6.5654576544381085
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS1",
+            "b": "S3",
+            "minimum": [
+              52.66073977023941,
+              52.66073977023941,
+              52.66073977023941,
+              52.66073977023941
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS1",
+            "b": "RAMUS",
+            "minimum": [
+              64.74108523472192,
+              64.74108523472192,
+              64.74108523472192,
+              64.74108523472192
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS2",
+            "b": "S3",
+            "minimum": [
+              45.202609797561685,
+              45.202609797561685,
+              45.202609797561685,
+              45.202609797561685
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS2",
+            "b": "RAMUS",
+            "minimum": [
+              59.93066650004787,
+              59.93066650004787,
+              59.93066650004787,
+              59.93066650004787
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "RAMUS",
+            "minimum": [
+              42.25945429224177,
+              42.25945429224177,
+              42.25945429224177,
+              42.25945429224177
+            ],
+            "overlapCombinedArcExtent": null
+          }
+        ],
+        "self": [
+          {
+            "key": "RCA",
+            "minimum": 4.4817659675138035
+          },
+          {
+            "key": "R-PDA",
+            "minimum": 6.357825696922045
+          },
+          {
+            "key": "R-PLB",
+            "minimum": 6.440444795081091
+          },
+          {
+            "key": "LAD",
+            "minimum": 4.145230149731306
+          },
+          {
+            "key": "D1",
+            "minimum": 6.216658125784624
+          },
+          {
+            "key": "D2",
+            "minimum": 6.529835183704622
+          },
+          {
+            "key": "LCX",
+            "minimum": 5.259161001032315
+          },
+          {
+            "key": "OM1",
+            "minimum": 6.276808222547705
+          },
+          {
+            "key": "OM2",
+            "minimum": 6.463380071588189
+          },
+          {
+            "key": "AM",
+            "minimum": 4.246411315964775
+          },
+          {
+            "key": "Conus",
+            "minimum": 6.096041978932962
+          },
+          {
+            "key": "RV1",
+            "minimum": 6.507663849305428
+          },
+          {
+            "key": "S1",
+            "minimum": 7.206185568534146
+          },
+          {
+            "key": "S2",
+            "minimum": 7.086647149620976
+          },
+          {
+            "key": "PS1",
+            "minimum": 6.818541644663919
+          },
+          {
+            "key": "PS2",
+            "minimum": 6.955161038784115
+          },
+          {
+            "key": "S3",
+            "minimum": 6.939556364006875
+          },
+          {
+            "key": "RAMUS",
+            "minimum": 6.2471512117982755
+          }
+        ]
+      },
+      "left": {
+        "activeSpecs": 25,
+        "activeCurves": 19,
+        "pairsIncludingOptionalRamus": 190,
+        "ratios": {
+          "RCAoverLAD": 0.6021929999433439,
+          "LCXoverLAD": 0.8473619842163533,
+          "PDAoverLCX": 0.2639072531193568,
+          "PLBoverLCX": 0.25126836964026644
+        },
+        "negativePairCount": [
+          5,
+          3,
+          1,
+          1
+        ],
+        "negativeWithoutRamus": [
+          3,
+          1,
+          0,
+          0
+        ],
+        "pairs": [
+          {
+            "a": "LAD",
+            "b": "D1",
+            "minimum": [
+              -0.05603556913587715,
+              0.26915336799219525,
+              0.9217707870570689,
+              1.3959593681621782
+            ],
+            "overlapCombinedArcExtent": 5.188148967622046
+          },
+          {
+            "a": "LAD",
+            "b": "D2",
+            "minimum": [
+              0.7737804092223914,
+              1.2532149793136922,
+              2.0582919823409656,
+              2.7820106103668962
+            ],
+            "overlapCombinedArcExtent": 3.379984550248725
+          },
+          {
+            "a": "LAD",
+            "b": "S1",
+            "minimum": [
+              0.8289318549040658,
+              1.3445331278907542,
+              2.386213063348225,
+              3.4355236324787453
+            ],
+            "overlapCombinedArcExtent": 3.458511372319043
+          },
+          {
+            "a": "LAD",
+            "b": "S2",
+            "minimum": [
+              1.2751594472525265,
+              1.7805717552100302,
+              2.716194804723485,
+              3.599027128752932
+            ],
+            "overlapCombinedArcExtent": 2.3477203438763263
+          },
+          {
+            "a": "LAD",
+            "b": "S3",
+            "minimum": [
+              1.8539956551879486,
+              2.479929194009469,
+              3.687718363137092,
+              4.821604848977313
+            ],
+            "overlapCombinedArcExtent": 2.171928559416319
+          },
+          {
+            "a": "LAD",
+            "b": "RCA-left",
+            "minimum": [
+              27.144586435032902,
+              27.144586435032902,
+              27.144586435032902,
+              27.144586435032902
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "LCX-left",
+            "minimum": [
+              -0.3568755784929867,
+              0.23013759916449872,
+              1.4119196450086806,
+              2.6073355201851944
+            ],
+            "overlapCombinedArcExtent": 5.739058526961809
+          },
+          {
+            "a": "LAD",
+            "b": "OM1-left",
+            "minimum": [
+              13.995582490412723,
+              13.995582490412723,
+              13.995582490412723,
+              13.995582490412723
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "OM2-left",
+            "minimum": [
+              27.934006917157163,
+              27.934006917157163,
+              27.934006917157163,
+              27.934006917157163
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "L-PLB-left",
+            "minimum": [
+              41.26612114825065,
+              41.26612114825065,
+              41.26612114825065,
+              41.26612114825065
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "AM-left",
+            "minimum": [
+              44.84150581972328,
+              44.84150581972328,
+              44.84150581972328,
+              44.84150581972328
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "Conus-left",
+            "minimum": [
+              35.79182013481359,
+              35.79182013481359,
+              35.79182013481359,
+              35.79182013481359
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "RV1-left",
+            "minimum": [
+              58.261751555986805,
+              58.261751555986805,
+              58.261751555986805,
+              58.261751555986805
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "PS1-left",
+            "minimum": [
+              48.918801193806964,
+              48.918801193806964,
+              48.918801193806964,
+              48.918801193806964
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "PS2-left",
+            "minimum": [
+              43.3030697462318,
+              43.3030697462318,
+              43.3030697462318,
+              43.3030697462318
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "L-PDA-left",
+            "minimum": [
+              27.96285151603589,
+              27.96285151603589,
+              27.96285151603589,
+              27.96285151603589
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "RVt1-left",
+            "minimum": [
+              67.02857755205692,
+              67.02857755205692,
+              67.02857755205692,
+              67.02857755205692
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "RVt2-left",
+            "minimum": [
+              65.7274315863669,
+              65.7274315863669,
+              65.7274315863669,
+              65.7274315863669
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "RAMUS",
+            "minimum": [
+              -1.2273796430173733,
+              -1.0254469769944632,
+              -0.6103428832580329,
+              -0.1846562037318723
+            ],
+            "overlapCombinedArcExtent": 10.971218193177796
+          },
+          {
+            "a": "D1",
+            "b": "D2",
+            "minimum": [
+              11.145475547876883,
+              11.145475547876883,
+              11.145475547876883,
+              11.145475547876883
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "S1",
+            "minimum": [
+              2.651658978910385,
+              2.651658978910385,
+              2.651658978910385,
+              2.651658978910385
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "S2",
+            "minimum": [
+              17.784486827292767,
+              17.784486827292767,
+              17.784486827292767,
+              17.784486827292767
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "S3",
+            "minimum": [
+              34.871583944200005,
+              34.871583944200005,
+              34.871583944200005,
+              34.871583944200005
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "RCA-left",
+            "minimum": [
+              38.58084018701473,
+              38.58084018701473,
+              38.58084018701473,
+              38.58084018701473
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "LCX-left",
+            "minimum": [
+              13.170668271386592,
+              13.170668271386592,
+              13.170668271386592,
+              13.170668271386592
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "OM1-left",
+            "minimum": [
+              18.719270721667932,
+              18.719270721667932,
+              18.719270721667932,
+              18.719270721667932
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "OM2-left",
+            "minimum": [
+              29.639710167538876,
+              29.639710167538876,
+              29.639710167538876,
+              29.639710167538876
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "L-PLB-left",
+            "minimum": [
+              62.46452689658155,
+              62.46452689658155,
+              62.46452689658155,
+              62.46452689658155
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "AM-left",
+            "minimum": [
+              77.89792805173599,
+              77.89792805173599,
+              77.89792805173599,
+              77.89792805173599
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "Conus-left",
+            "minimum": [
+              47.60926650201975,
+              47.60926650201975,
+              47.60926650201975,
+              47.60926650201975
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "RV1-left",
+            "minimum": [
+              72.38200503512061,
+              72.38200503512061,
+              72.38200503512061,
+              72.38200503512061
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "PS1-left",
+            "minimum": [
+              63.39778099757887,
+              63.39778099757887,
+              63.39778099757887,
+              63.39778099757887
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "PS2-left",
+            "minimum": [
+              58.00487770043574,
+              58.00487770043574,
+              58.00487770043574,
+              58.00487770043574
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "L-PDA-left",
+            "minimum": [
+              58.41987301036126,
+              58.41987301036126,
+              58.41987301036126,
+              58.41987301036126
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "RVt1-left",
+            "minimum": [
+              83.30812549631388,
+              83.30812549631388,
+              83.30812549631388,
+              83.30812549631388
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "RVt2-left",
+            "minimum": [
+              81.87642048007622,
+              81.87642048007622,
+              81.87642048007622,
+              81.87642048007622
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "RAMUS",
+            "minimum": [
+              6.627483600518934,
+              6.627483600518934,
+              6.627483600518934,
+              6.627483600518934
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "S1",
+            "minimum": [
+              14.420417081278792,
+              14.420417081278792,
+              14.420417081278792,
+              14.420417081278792
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "S2",
+            "minimum": [
+              5.4577958319242885,
+              5.4577958319242885,
+              5.4577958319242885,
+              5.4577958319242885
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "S3",
+            "minimum": [
+              21.20851472977808,
+              21.20851472977808,
+              21.20851472977808,
+              21.20851472977808
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "RCA-left",
+            "minimum": [
+              42.28904784987107,
+              42.28904784987107,
+              42.28904784987107,
+              42.28904784987107
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "LCX-left",
+            "minimum": [
+              33.39557865019353,
+              33.39557865019353,
+              33.39557865019353,
+              33.39557865019353
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "OM1-left",
+            "minimum": [
+              34.31891138226073,
+              34.31891138226073,
+              34.31891138226073,
+              34.31891138226073
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "OM2-left",
+            "minimum": [
+              44.420317422167095,
+              44.420317422167095,
+              44.420317422167095,
+              44.420317422167095
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "L-PLB-left",
+            "minimum": [
+              64.82521335594703,
+              64.82521335594703,
+              64.82521335594703,
+              64.82521335594703
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "AM-left",
+            "minimum": [
+              72.02786059245435,
+              72.02786059245435,
+              72.02786059245435,
+              72.02786059245435
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "Conus-left",
+            "minimum": [
+              45.655750922834486,
+              45.655750922834486,
+              45.655750922834486,
+              45.655750922834486
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "RV1-left",
+            "minimum": [
+              68.03394218374014,
+              68.03394218374014,
+              68.03394218374014,
+              68.03394218374014
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "PS1-left",
+            "minimum": [
+              65.2395859458443,
+              65.2395859458443,
+              65.2395859458443,
+              65.2395859458443
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "PS2-left",
+            "minimum": [
+              59.88162309464099,
+              59.88162309464099,
+              59.88162309464099,
+              59.88162309464099
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "L-PDA-left",
+            "minimum": [
+              56.36991660808503,
+              56.36991660808503,
+              56.36991660808503,
+              56.36991660808503
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "RVt1-left",
+            "minimum": [
+              83.23905497752655,
+              83.23905497752655,
+              83.23905497752655,
+              83.23905497752655
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "RVt2-left",
+            "minimum": [
+              81.01846725482837,
+              81.01846725482837,
+              81.01846725482837,
+              81.01846725482837
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "RAMUS",
+            "minimum": [
+              22.93393730521544,
+              22.93393730521544,
+              22.93393730521544,
+              22.93393730521544
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "S2",
+            "minimum": [
+              12.085907241149684,
+              12.085907241149684,
+              12.085907241149684,
+              12.085907241149684
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "S3",
+            "minimum": [
+              33.672779107414044,
+              33.672779107414044,
+              33.672779107414044,
+              33.672779107414044
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "RCA-left",
+            "minimum": [
+              31.50708867325822,
+              31.50708867325822,
+              31.50708867325822,
+              31.50708867325822
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "LCX-left",
+            "minimum": [
+              15.62267971042148,
+              15.62267971042148,
+              15.62267971042148,
+              15.62267971042148
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "OM1-left",
+            "minimum": [
+              20.946690862555432,
+              20.946690862555432,
+              20.946690862555432,
+              20.946690862555432
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "OM2-left",
+            "minimum": [
+              31.128988799963818,
+              31.128988799963818,
+              31.128988799963818,
+              31.128988799963818
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "L-PLB-left",
+            "minimum": [
+              53.93867849816124,
+              53.93867849816124,
+              53.93867849816124,
+              53.93867849816124
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "AM-left",
+            "minimum": [
+              69.6849727777626,
+              69.6849727777626,
+              69.6849727777626,
+              69.6849727777626
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "Conus-left",
+            "minimum": [
+              40.63242792725387,
+              40.63242792725387,
+              40.63242792725387,
+              40.63242792725387
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "RV1-left",
+            "minimum": [
+              61.06108344466196,
+              61.06108344466196,
+              61.06108344466196,
+              61.06108344466196
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "PS1-left",
+            "minimum": [
+              49.92131584460947,
+              49.92131584460947,
+              49.92131584460947,
+              49.92131584460947
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "PS2-left",
+            "minimum": [
+              48.474088431089456,
+              48.474088431089456,
+              48.474088431089456,
+              48.474088431089456
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "L-PDA-left",
+            "minimum": [
+              53.65867849816124,
+              53.65867849816124,
+              53.65867849816124,
+              53.65867849816124
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "RVt1-left",
+            "minimum": [
+              70.43131597092844,
+              70.43131597092844,
+              70.43131597092844,
+              70.43131597092844
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "RVt2-left",
+            "minimum": [
+              67.50151662818385,
+              67.50151662818385,
+              67.50151662818385,
+              67.50151662818385
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "RAMUS",
+            "minimum": [
+              11.08634910931921,
+              11.08634910931921,
+              11.08634910931921,
+              11.08634910931921
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "S3",
+            "minimum": [
+              23.531278621182288,
+              23.531278621182288,
+              23.531278621182288,
+              23.531278621182288
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "RCA-left",
+            "minimum": [
+              28.22344838758529,
+              28.22344838758529,
+              28.22344838758529,
+              28.22344838758529
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "LCX-left",
+            "minimum": [
+              28.594021722931313,
+              28.594021722931313,
+              28.594021722931313,
+              28.594021722931313
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "OM1-left",
+            "minimum": [
+              33.70816098576454,
+              33.70816098576454,
+              33.70816098576454,
+              33.70816098576454
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "OM2-left",
+            "minimum": [
+              43.582935405947644,
+              43.582935405947644,
+              43.582935405947644,
+              43.582935405947644
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "L-PLB-left",
+            "minimum": [
+              56.762456386414236,
+              56.762456386414236,
+              56.762456386414236,
+              56.762456386414236
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "AM-left",
+            "minimum": [
+              64.56334682734263,
+              64.56334682734263,
+              64.56334682734263,
+              64.56334682734263
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "Conus-left",
+            "minimum": [
+              33.03209126795058,
+              33.03209126795058,
+              33.03209126795058,
+              33.03209126795058
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "RV1-left",
+            "minimum": [
+              54.31494350879635,
+              54.31494350879635,
+              54.31494350879635,
+              54.31494350879635
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "PS1-left",
+            "minimum": [
+              52.86954989717083,
+              52.86954989717083,
+              52.86954989717083,
+              52.86954989717083
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "PS2-left",
+            "minimum": [
+              49.590095920133,
+              49.590095920133,
+              49.590095920133,
+              49.590095920133
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "L-PDA-left",
+            "minimum": [
+              56.482456386414235,
+              56.482456386414235,
+              56.482456386414235,
+              56.482456386414235
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "RVt1-left",
+            "minimum": [
+              67.99816358598456,
+              67.99816358598456,
+              67.99816358598456,
+              67.99816358598456
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "RVt2-left",
+            "minimum": [
+              66.457459059911,
+              66.457459059911,
+              66.457459059911,
+              66.457459059911
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "RAMUS",
+            "minimum": [
+              25.465878105730933,
+              25.465878105730933,
+              25.465878105730933,
+              25.465878105730933
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "RCA-left",
+            "minimum": [
+              41.58295433920095,
+              41.58295433920095,
+              41.58295433920095,
+              41.58295433920095
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "LCX-left",
+            "minimum": [
+              51.05844740274061,
+              51.05844740274061,
+              51.05844740274061,
+              51.05844740274061
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "OM1-left",
+            "minimum": [
+              47.63428221839372,
+              47.63428221839372,
+              47.63428221839372,
+              47.63428221839372
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "OM2-left",
+            "minimum": [
+              51.542201952241975,
+              51.542201952241975,
+              51.542201952241975,
+              51.542201952241975
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "L-PLB-left",
+            "minimum": [
+              51.33844740274061,
+              51.33844740274061,
+              51.33844740274061,
+              51.33844740274061
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "AM-left",
+            "minimum": [
+              47.24841493958535,
+              47.24841493958535,
+              47.24841493958535,
+              47.24841493958535
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "Conus-left",
+            "minimum": [
+              35.600739426020354,
+              35.600739426020354,
+              35.600739426020354,
+              35.600739426020354
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "RV1-left",
+            "minimum": [
+              47.55790333175967,
+              47.55790333175967,
+              47.55790333175967,
+              47.55790333175967
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "PS1-left",
+            "minimum": [
+              48.7199238944033,
+              48.7199238944033,
+              48.7199238944033,
+              48.7199238944033
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "PS2-left",
+            "minimum": [
+              40.93694705870466,
+              40.93694705870466,
+              40.93694705870466,
+              40.93694705870466
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "L-PDA-left",
+            "minimum": [
+              42.58352331191257,
+              42.58352331191257,
+              42.58352331191257,
+              42.58352331191257
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "RVt1-left",
+            "minimum": [
+              61.39538722332651,
+              61.39538722332651,
+              61.39538722332651,
+              61.39538722332651
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "RVt2-left",
+            "minimum": [
+              59.73563415395788,
+              59.73563415395788,
+              59.73563415395788,
+              59.73563415395788
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "RAMUS",
+            "minimum": [
+              42.25945429224177,
+              42.25945429224177,
+              42.25945429224177,
+              42.25945429224177
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA-left",
+            "b": "LCX-left",
+            "minimum": [
+              33.719217409449364,
+              33.719217409449364,
+              33.719217409449364,
+              33.719217409449364
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA-left",
+            "b": "OM1-left",
+            "minimum": [
+              46.162618546725206,
+              46.162618546725206,
+              46.162618546725206,
+              46.162618546725206
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA-left",
+            "b": "OM2-left",
+            "minimum": [
+              56.873670995524684,
+              56.873670995524684,
+              56.873670995524684,
+              56.873670995524684
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA-left",
+            "b": "L-PLB-left",
+            "minimum": [
+              38.30955522854916,
+              38.30955522854916,
+              38.30955522854916,
+              38.30955522854916
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA-left",
+            "b": "AM-left",
+            "minimum": [
+              1.2506479593358186,
+              2.0319981045661857,
+              2.7771918026881206,
+              2.916986635420863
+            ],
+            "overlapCombinedArcExtent": 3.476578738377954
+          },
+          {
+            "a": "RCA-left",
+            "b": "Conus-left",
+            "minimum": [
+              1.2719695156214859,
+              1.925106176450995,
+              3.427267749783956,
+              4.5419424923840985
+            ],
+            "overlapCombinedArcExtent": 2.99632990206945
+          },
+          {
+            "a": "RCA-left",
+            "b": "RV1-left",
+            "minimum": [
+              0.7212233182891339,
+              1.0978511938359439,
+              2.0248182307489087,
+              3.1391649464811837
+            ],
+            "overlapCombinedArcExtent": 3.7527607101192104
+          },
+          {
+            "a": "RCA-left",
+            "b": "PS1-left",
+            "minimum": [
+              36.9436129495009,
+              36.9436129495009,
+              36.9436129495009,
+              36.9436129495009
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA-left",
+            "b": "PS2-left",
+            "minimum": [
+              39.6569588911164,
+              39.6569588911164,
+              39.6569588911164,
+              39.6569588911164
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA-left",
+            "b": "L-PDA-left",
+            "minimum": [
+              36.00377780521249,
+              36.00377780521249,
+              36.00377780521249,
+              36.00377780521249
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA-left",
+            "b": "RVt1-left",
+            "minimum": [
+              2.4953594239967565,
+              3.1280546418739066,
+              4.448621164739776,
+              6.041980692084044
+            ],
+            "overlapCombinedArcExtent": 1.1776549192471217
+          },
+          {
+            "a": "RCA-left",
+            "b": "RVt2-left",
+            "minimum": [
+              4.1626717427206295,
+              5.085656095708549,
+              6.908794081344173,
+              8.748026130723291
+            ],
+            "overlapCombinedArcExtent": 0.7476867697750862
+          },
+          {
+            "a": "RCA-left",
+            "b": "RAMUS",
+            "minimum": [
+              34.51921740944936,
+              34.51921740944936,
+              34.51921740944936,
+              34.51921740944936
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX-left",
+            "b": "OM1-left",
+            "minimum": [
+              -0.4398198908041866,
+              -0.06667244100363379,
+              0.693426529168186,
+              1.4582804493618893
+            ],
+            "overlapCombinedArcExtent": 6.02564981641582
+          },
+          {
+            "a": "LCX-left",
+            "b": "OM2-left",
+            "minimum": [
+              0.18261165910769994,
+              0.611642094926471,
+              1.4736592140741516,
+              2.323331698925805
+            ],
+            "overlapCombinedArcExtent": 4.662838364032675
+          },
+          {
+            "a": "LCX-left",
+            "b": "L-PLB-left",
+            "minimum": [
+              2.680251430547055,
+              3.4440372050314725,
+              4.896068736168827,
+              6.2453276404587035
+            ],
+            "overlapCombinedArcExtent": 1.747441932218195
+          },
+          {
+            "a": "LCX-left",
+            "b": "AM-left",
+            "minimum": [
+              37.077645650374585,
+              37.077645650374585,
+              37.077645650374585,
+              37.077645650374585
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX-left",
+            "b": "Conus-left",
+            "minimum": [
+              42.801552825170305,
+              42.801552825170305,
+              42.801552825170305,
+              42.801552825170305
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX-left",
+            "b": "RV1-left",
+            "minimum": [
+              51.40254603999435,
+              51.40254603999435,
+              51.40254603999435,
+              51.40254603999435
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX-left",
+            "b": "PS1-left",
+            "minimum": [
+              1.054140991880733,
+              1.054140991880733,
+              1.054140991880733,
+              1.054140991880733
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX-left",
+            "b": "PS2-left",
+            "minimum": [
+              7.251467329304431,
+              7.251467329304431,
+              7.251467329304431,
+              7.251467329304431
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX-left",
+            "b": "L-PDA-left",
+            "minimum": [
+              3.126059325673575,
+              3.9258434789948025,
+              5.298068796380284,
+              6.766685603965825
+            ],
+            "overlapCombinedArcExtent": 1.998309659852552
+          },
+          {
+            "a": "LCX-left",
+            "b": "RVt1-left",
+            "minimum": [
+              36.954036797869314,
+              36.954036797869314,
+              36.954036797869314,
+              36.954036797869314
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX-left",
+            "b": "RVt2-left",
+            "minimum": [
+              27.624805697160184,
+              27.624805697160184,
+              27.624805697160184,
+              27.624805697160184
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX-left",
+            "b": "RAMUS",
+            "minimum": [
+              -0.744676261215939,
+              -0.33068537429936196,
+              0.5050146587856426,
+              1.3554398715814844
+            ],
+            "overlapCombinedArcExtent": 6.984924233349208
+          },
+          {
+            "a": "OM1-left",
+            "b": "OM2-left",
+            "minimum": [
+              8.807165005721094,
+              8.807165005721094,
+              8.807165005721094,
+              8.807165005721094
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1-left",
+            "b": "L-PLB-left",
+            "minimum": [
+              56.3596380238005,
+              56.3596380238005,
+              56.3596380238005,
+              56.3596380238005
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1-left",
+            "b": "AM-left",
+            "minimum": [
+              82.40719298890109,
+              82.40719298890109,
+              82.40719298890109,
+              82.40719298890109
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1-left",
+            "b": "Conus-left",
+            "minimum": [
+              56.08871083448301,
+              56.08871083448301,
+              56.08871083448301,
+              56.08871083448301
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1-left",
+            "b": "RV1-left",
+            "minimum": [
+              78.34973642610488,
+              78.34973642610488,
+              78.34973642610488,
+              78.34973642610488
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1-left",
+            "b": "PS1-left",
+            "minimum": [
+              55.38462278256559,
+              55.38462278256559,
+              55.38462278256559,
+              55.38462278256559
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1-left",
+            "b": "PS2-left",
+            "minimum": [
+              53.955159508022355,
+              53.955159508022355,
+              53.955159508022355,
+              53.955159508022355
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1-left",
+            "b": "L-PDA-left",
+            "minimum": [
+              58.03754098594875,
+              58.03754098594875,
+              58.03754098594875,
+              58.03754098594875
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1-left",
+            "b": "RVt1-left",
+            "minimum": [
+              82.75993639279487,
+              82.75993639279487,
+              82.75993639279487,
+              82.75993639279487
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1-left",
+            "b": "RVt2-left",
+            "minimum": [
+              79.4294589371801,
+              79.4294589371801,
+              79.4294589371801,
+              79.4294589371801
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1-left",
+            "b": "RAMUS",
+            "minimum": [
+              10.666412573771597,
+              10.666412573771597,
+              10.666412573771597,
+              10.666412573771597
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2-left",
+            "b": "L-PLB-left",
+            "minimum": [
+              47.794627030343655,
+              47.794627030343655,
+              47.794627030343655,
+              47.794627030343655
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2-left",
+            "b": "AM-left",
+            "minimum": [
+              81.10562821057205,
+              81.10562821057205,
+              81.10562821057205,
+              81.10562821057205
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2-left",
+            "b": "Conus-left",
+            "minimum": [
+              66.90065831257823,
+              66.90065831257823,
+              66.90065831257823,
+              66.90065831257823
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2-left",
+            "b": "RV1-left",
+            "minimum": [
+              85.50448479426562,
+              85.50448479426562,
+              85.50448479426562,
+              85.50448479426562
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2-left",
+            "b": "PS1-left",
+            "minimum": [
+              52.320296314027416,
+              52.320296314027416,
+              52.320296314027416,
+              52.320296314027416
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2-left",
+            "b": "PS2-left",
+            "minimum": [
+              50.75182299207917,
+              50.75182299207917,
+              50.75182299207917,
+              50.75182299207917
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2-left",
+            "b": "L-PDA-left",
+            "minimum": [
+              53.27849728737567,
+              53.27849728737567,
+              53.27849728737567,
+              53.27849728737567
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2-left",
+            "b": "RVt1-left",
+            "minimum": [
+              86.69185408552629,
+              86.69185408552629,
+              86.69185408552629,
+              86.69185408552629
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2-left",
+            "b": "RVt2-left",
+            "minimum": [
+              80.09015226834565,
+              80.09015226834565,
+              80.09015226834565,
+              80.09015226834565
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2-left",
+            "b": "RAMUS",
+            "minimum": [
+              22.57238777964467,
+              22.57238777964467,
+              22.57238777964467,
+              22.57238777964467
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "L-PLB-left",
+            "b": "AM-left",
+            "minimum": [
+              36.98869251148568,
+              36.98869251148568,
+              36.98869251148568,
+              36.98869251148568
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "L-PLB-left",
+            "b": "Conus-left",
+            "minimum": [
+              59.460537097148816,
+              59.460537097148816,
+              59.460537097148816,
+              59.460537097148816
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "L-PLB-left",
+            "b": "RV1-left",
+            "minimum": [
+              51.68254603999435,
+              51.68254603999435,
+              51.68254603999435,
+              51.68254603999435
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "L-PLB-left",
+            "b": "PS1-left",
+            "minimum": [
+              1.3341409918807332,
+              1.3341409918807332,
+              1.3341409918807332,
+              1.3341409918807332
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "L-PLB-left",
+            "b": "PS2-left",
+            "minimum": [
+              5.422228879033531,
+              5.422228879033531,
+              5.422228879033531,
+              5.422228879033531
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "L-PLB-left",
+            "b": "L-PDA-left",
+            "minimum": [
+              0.8797975954267765,
+              1.396522397151884,
+              2.357058244644584,
+              3.1292641652040194
+            ],
+            "overlapCombinedArcExtent": 3.4878756800714203
+          },
+          {
+            "a": "L-PLB-left",
+            "b": "RVt1-left",
+            "minimum": [
+              37.175540798872206,
+              37.175540798872206,
+              37.175540798872206,
+              37.175540798872206
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "L-PLB-left",
+            "b": "RVt2-left",
+            "minimum": [
+              27.898360245540037,
+              27.898360245540037,
+              27.898360245540037,
+              27.898360245540037
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "L-PLB-left",
+            "b": "RAMUS",
+            "minimum": [
+              62.461338275042294,
+              62.461338275042294,
+              62.461338275042294,
+              62.461338275042294
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM-left",
+            "b": "Conus-left",
+            "minimum": [
+              42.28189006886971,
+              42.28189006886971,
+              42.28189006886971,
+              42.28189006886971
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM-left",
+            "b": "RV1-left",
+            "minimum": [
+              15.477491625202603,
+              15.477491625202603,
+              15.477491625202603,
+              15.477491625202603
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM-left",
+            "b": "PS1-left",
+            "minimum": [
+              32.71662359229627,
+              32.71662359229627,
+              32.71662359229627,
+              32.71662359229627
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM-left",
+            "b": "PS2-left",
+            "minimum": [
+              32.74749903673442,
+              32.74749903673442,
+              32.74749903673442,
+              32.74749903673442
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM-left",
+            "b": "L-PDA-left",
+            "minimum": [
+              32.127783131315525,
+              32.127783131315525,
+              32.127783131315525,
+              32.127783131315525
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM-left",
+            "b": "RVt1-left",
+            "minimum": [
+              3.0931483884946815,
+              3.0931483884946815,
+              3.0931483884946815,
+              3.0931483884946815
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM-left",
+            "b": "RVt2-left",
+            "minimum": [
+              7.553557205574013,
+              7.553557205574013,
+              7.553557205574013,
+              7.553557205574013
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM-left",
+            "b": "RAMUS",
+            "minimum": [
+              78.44149352132243,
+              78.44149352132243,
+              78.44149352132243,
+              78.44149352132243
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus-left",
+            "b": "RV1-left",
+            "minimum": [
+              26.336143064826086,
+              26.336143064826086,
+              26.336143064826086,
+              26.336143064826086
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus-left",
+            "b": "PS1-left",
+            "minimum": [
+              56.258737626986544,
+              56.258737626986544,
+              56.258737626986544,
+              56.258737626986544
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus-left",
+            "b": "PS2-left",
+            "minimum": [
+              53.504735961545634,
+              53.504735961545634,
+              53.504735961545634,
+              53.504735961545634
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus-left",
+            "b": "L-PDA-left",
+            "minimum": [
+              58.533031662127414,
+              58.533031662127414,
+              58.533031662127414,
+              58.533031662127414
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus-left",
+            "b": "RVt1-left",
+            "minimum": [
+              47.73545332183101,
+              47.73545332183101,
+              47.73545332183101,
+              47.73545332183101
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus-left",
+            "b": "RVt2-left",
+            "minimum": [
+              48.82682500201574,
+              48.82682500201574,
+              48.82682500201574,
+              48.82682500201574
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus-left",
+            "b": "RAMUS",
+            "minimum": [
+              43.6015528251703,
+              43.6015528251703,
+              43.6015528251703,
+              43.6015528251703
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1-left",
+            "b": "PS1-left",
+            "minimum": [
+              49.45385881954971,
+              49.45385881954971,
+              49.45385881954971,
+              49.45385881954971
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1-left",
+            "b": "PS2-left",
+            "minimum": [
+              47.699050989903355,
+              47.699050989903355,
+              47.699050989903355,
+              47.699050989903355
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1-left",
+            "b": "L-PDA-left",
+            "minimum": [
+              48.950701975842534,
+              48.950701975842534,
+              48.950701975842534,
+              48.950701975842534
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1-left",
+            "b": "RVt1-left",
+            "minimum": [
+              24.417605406277488,
+              24.417605406277488,
+              24.417605406277488,
+              24.417605406277488
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1-left",
+            "b": "RVt2-left",
+            "minimum": [
+              26.88877372985658,
+              26.88877372985658,
+              26.88877372985658,
+              26.88877372985658
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1-left",
+            "b": "RAMUS",
+            "minimum": [
+              68.74071132904648,
+              68.74071132904648,
+              68.74071132904648,
+              68.74071132904648
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS1-left",
+            "b": "PS2-left",
+            "minimum": [
+              3.217005643531311,
+              3.3728851961756963,
+              4.184668877707575,
+              5.067844825619299
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS1-left",
+            "b": "L-PDA-left",
+            "minimum": [
+              0.6791317083250311,
+              0.6791317083250311,
+              0.6791317083250311,
+              0.7081322179411983
+            ],
+            "overlapCombinedArcExtent": 2.1221411237429537
+          },
+          {
+            "a": "PS1-left",
+            "b": "RVt1-left",
+            "minimum": [
+              34.17704548023358,
+              34.17704548023358,
+              34.17704548023358,
+              34.17704548023358
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS1-left",
+            "b": "RVt2-left",
+            "minimum": [
+              25.811797909244326,
+              25.811797909244326,
+              25.811797909244326,
+              25.811797909244326
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS1-left",
+            "b": "RAMUS",
+            "minimum": [
+              59.07768166377256,
+              59.07768166377256,
+              59.07768166377256,
+              59.07768166377256
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS2-left",
+            "b": "L-PDA-left",
+            "minimum": [
+              1.981454062292389,
+              2.6151670496241803,
+              3.9756047274869712,
+              5.3643415649993695
+            ],
+            "overlapCombinedArcExtent": 1.7764161765315927
+          },
+          {
+            "a": "PS2-left",
+            "b": "RVt1-left",
+            "minimum": [
+              36.03738210644492,
+              36.03738210644492,
+              36.03738210644492,
+              36.03738210644492
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS2-left",
+            "b": "RVt2-left",
+            "minimum": [
+              28.45960364322451,
+              28.45960364322451,
+              28.45960364322451,
+              28.45960364322451
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS2-left",
+            "b": "RAMUS",
+            "minimum": [
+              56.85990500544562,
+              56.85990500544562,
+              56.85990500544562,
+              56.85990500544562
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "L-PDA-left",
+            "b": "RVt1-left",
+            "minimum": [
+              33.59889789487841,
+              33.59889789487841,
+              33.59889789487841,
+              33.59889789487841
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "L-PDA-left",
+            "b": "RVt2-left",
+            "minimum": [
+              24.993014581889174,
+              24.993014581889174,
+              24.993014581889174,
+              24.993014581889174
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "L-PDA-left",
+            "b": "RAMUS",
+            "minimum": [
+              62.18133827504229,
+              62.18133827504229,
+              62.18133827504229,
+              62.18133827504229
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RVt1-left",
+            "b": "RVt2-left",
+            "minimum": [
+              2.7612945403180027,
+              3.1718235395182863,
+              4.325941084514789,
+              5.383321550154649
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RVt1-left",
+            "b": "RAMUS",
+            "minimum": [
+              78.77930281562692,
+              78.77930281562692,
+              78.77930281562692,
+              78.77930281562692
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RVt2-left",
+            "b": "RAMUS",
+            "minimum": [
+              77.66190845862027,
+              77.66190845862027,
+              77.66190845862027,
+              77.66190845862027
+            ],
+            "overlapCombinedArcExtent": null
+          }
+        ],
+        "self": [
+          {
+            "key": "LAD",
+            "minimum": 4.145230149731306
+          },
+          {
+            "key": "D1",
+            "minimum": 6.216658125784624
+          },
+          {
+            "key": "D2",
+            "minimum": 6.529835183704622
+          },
+          {
+            "key": "S1",
+            "minimum": 7.206185568534146
+          },
+          {
+            "key": "S2",
+            "minimum": 7.086647149620976
+          },
+          {
+            "key": "S3",
+            "minimum": 6.939556364006875
+          },
+          {
+            "key": "RCA-left",
+            "minimum": 5.125690837913771
+          },
+          {
+            "key": "LCX-left",
+            "minimum": 4.759630574114916
+          },
+          {
+            "key": "OM1-left",
+            "minimum": 6.276808222547705
+          },
+          {
+            "key": "OM2-left",
+            "minimum": 6.463380071588189
+          },
+          {
+            "key": "L-PLB-left",
+            "minimum": 6.547628221053065
+          },
+          {
+            "key": "AM-left",
+            "minimum": 4.246411315964775
+          },
+          {
+            "key": "Conus-left",
+            "minimum": 6.096041978932962
+          },
+          {
+            "key": "RV1-left",
+            "minimum": 6.507663849305428
+          },
+          {
+            "key": "PS1-left",
+            "minimum": 6.818541645723553
+          },
+          {
+            "key": "PS2-left",
+            "minimum": 6.95516103966808
+          },
+          {
+            "key": "L-PDA-left",
+            "minimum": 5.283297598561529
+          },
+          {
+            "key": "RVt1-left",
+            "minimum": 7.515247331548863
+          },
+          {
+            "key": "RVt2-left",
+            "minimum": 7.328471501754142
+          },
+          {
+            "key": "RAMUS",
+            "minimum": 6.2471512117982755
+          }
+        ]
+      },
+      "co": {
+        "activeSpecs": 23,
+        "activeCurves": 17,
+        "pairsIncludingOptionalRamus": 153,
+        "ratios": {
+          "RCAoverLAD": 0.7745886312919932,
+          "LCXoverLAD": 0.5095879683647565,
+          "PLBoverLCX": 0.5028776436463046
+        },
+        "negativePairCount": [
+          5,
+          2,
+          1,
+          1
+        ],
+        "negativeWithoutRamus": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "pairs": [
+          {
+            "a": "RCA",
+            "b": "R-PDA",
+            "minimum": [
+              3.023343595003049,
+              3.9808448742362628,
+              5.88462617532093,
+              7.801769643826131
+            ],
+            "overlapCombinedArcExtent": 1.9961770639000491
+          },
+          {
+            "a": "RCA",
+            "b": "LAD",
+            "minimum": [
+              26.8115864350329,
+              26.8115864350329,
+              26.8115864350329,
+              26.8115864350329
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "D1",
+            "minimum": [
+              38.24784018701473,
+              38.24784018701473,
+              38.24784018701473,
+              38.24784018701473
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "D2",
+            "minimum": [
+              41.95604784987107,
+              41.95604784987107,
+              41.95604784987107,
+              41.95604784987107
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "AM",
+            "minimum": [
+              0.9601658473020097,
+              1.7410883519124685,
+              2.4792359770341483,
+              2.597872524348409
+            ],
+            "overlapCombinedArcExtent": 3.904411043868496
+          },
+          {
+            "a": "RCA",
+            "b": "Conus",
+            "minimum": [
+              0.8286653075100241,
+              1.458163510178376,
+              3.136417220074736,
+              4.213297592242041
+            ],
+            "overlapCombinedArcExtent": 3.5079821863977494
+          },
+          {
+            "a": "RCA",
+            "b": "RV1",
+            "minimum": [
+              0.37899828945872793,
+              0.756060851082122,
+              1.658461214231885,
+              2.7813874093517064
+            ],
+            "overlapCombinedArcExtent": 4.301357420319922
+          },
+          {
+            "a": "RCA",
+            "b": "S1",
+            "minimum": [
+              31.174088673258215,
+              31.174088673258215,
+              31.174088673258215,
+              31.174088673258215
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "S2",
+            "minimum": [
+              27.890448387585288,
+              27.890448387585288,
+              27.890448387585288,
+              27.890448387585288
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "PS1",
+            "minimum": [
+              6.037290073512183,
+              6.037290073512183,
+              6.037290073512183,
+              6.037290073512183
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "PS2",
+            "minimum": [
+              14.125593467645237,
+              14.125593467645237,
+              14.125593467645237,
+              14.125593467645237
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "S3",
+            "minimum": [
+              41.249954339200954,
+              41.249954339200954,
+              41.249954339200954,
+              41.249954339200954
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "LCX-co",
+            "minimum": [
+              33.636217409449365,
+              33.636217409449365,
+              33.636217409449365,
+              33.636217409449365
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "OM1-co",
+            "minimum": [
+              45.82961854672521,
+              45.82961854672521,
+              45.82961854672521,
+              45.82961854672521
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "OM2-co",
+            "minimum": [
+              56.540670995524685,
+              56.540670995524685,
+              56.540670995524685,
+              56.540670995524685
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "L-PLB-co",
+            "minimum": [
+              50.13950816250094,
+              50.13950816250094,
+              50.13950816250094,
+              50.13950816250094
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RCA",
+            "b": "RAMUS",
+            "minimum": [
+              34.18621740944936,
+              34.18621740944936,
+              34.18621740944936,
+              34.18621740944936
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "LAD",
+            "minimum": [
+              27.96285151603589,
+              27.96285151603589,
+              27.96285151603589,
+              27.96285151603589
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "D1",
+            "minimum": [
+              58.41987301036126,
+              58.41987301036126,
+              58.41987301036126,
+              58.41987301036126
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "D2",
+            "minimum": [
+              56.36991660808503,
+              56.36991660808503,
+              56.36991660808503,
+              56.36991660808503
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "AM",
+            "minimum": [
+              25.555524551498845,
+              25.555524551498845,
+              25.555524551498845,
+              25.555524551498845
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "Conus",
+            "minimum": [
+              54.57772391872335,
+              54.57772391872335,
+              54.57772391872335,
+              54.57772391872335
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "RV1",
+            "minimum": [
+              41.0080169043343,
+              41.0080169043343,
+              41.0080169043343,
+              41.0080169043343
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "S1",
+            "minimum": [
+              56.15912138591631,
+              56.15912138591631,
+              56.15912138591631,
+              56.15912138591631
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "S2",
+            "minimum": [
+              57.225861188038145,
+              57.225861188038145,
+              57.225861188038145,
+              57.225861188038145
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "PS1",
+            "minimum": [
+              1.6476598528496227,
+              2.008644849303395,
+              2.5976391916576578,
+              3.1913700491560473
+            ],
+            "overlapCombinedArcExtent": 1.8773154508398537
+          },
+          {
+            "a": "R-PDA",
+            "b": "PS2",
+            "minimum": [
+              1.9525734884600103,
+              2.565540342865153,
+              3.880110854414513,
+              5.201133617000268
+            ],
+            "overlapCombinedArcExtent": 1.7031914547439602
+          },
+          {
+            "a": "R-PDA",
+            "b": "S3",
+            "minimum": [
+              42.58352331191257,
+              42.58352331191257,
+              42.58352331191257,
+              42.58352331191257
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "LCX-co",
+            "minimum": [
+              44.95478110617081,
+              44.95478110617081,
+              44.95478110617081,
+              44.95478110617081
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "OM1-co",
+            "minimum": [
+              58.84382949117544,
+              58.84382949117544,
+              58.84382949117544,
+              58.84382949117544
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "OM2-co",
+            "minimum": [
+              53.27849728737567,
+              53.27849728737567,
+              53.27849728737567,
+              53.27849728737567
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "L-PLB-co",
+            "minimum": [
+              26.104572713161687,
+              26.104572713161687,
+              26.104572713161687,
+              26.104572713161687
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "R-PDA",
+            "b": "RAMUS",
+            "minimum": [
+              62.38696407094348,
+              62.38696407094348,
+              62.38696407094348,
+              62.38696407094348
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "D1",
+            "minimum": [
+              -0.05603556913587715,
+              0.26915336799219525,
+              0.9217707870570689,
+              1.3959593681621782
+            ],
+            "overlapCombinedArcExtent": 5.188148967622046
+          },
+          {
+            "a": "LAD",
+            "b": "D2",
+            "minimum": [
+              0.7737804092223914,
+              1.2532149793136922,
+              2.0582919823409656,
+              2.7820106103668962
+            ],
+            "overlapCombinedArcExtent": 3.379984550248725
+          },
+          {
+            "a": "LAD",
+            "b": "AM",
+            "minimum": [
+              44.84150581972328,
+              44.84150581972328,
+              44.84150581972328,
+              44.84150581972328
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "Conus",
+            "minimum": [
+              35.79182013481359,
+              35.79182013481359,
+              35.79182013481359,
+              35.79182013481359
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "RV1",
+            "minimum": [
+              58.261751555986805,
+              58.261751555986805,
+              58.261751555986805,
+              58.261751555986805
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "S1",
+            "minimum": [
+              0.8289318549040658,
+              1.3445331278907542,
+              2.386213063348225,
+              3.4355236324787453
+            ],
+            "overlapCombinedArcExtent": 3.458511372319043
+          },
+          {
+            "a": "LAD",
+            "b": "S2",
+            "minimum": [
+              1.2751594472525265,
+              1.7805717552100302,
+              2.716194804723485,
+              3.599027128752932
+            ],
+            "overlapCombinedArcExtent": 2.3477203438763263
+          },
+          {
+            "a": "LAD",
+            "b": "PS1",
+            "minimum": [
+              58.39511402051133,
+              58.39511402051133,
+              58.39511402051133,
+              58.39511402051133
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "PS2",
+            "minimum": [
+              51.21743703260978,
+              51.21743703260978,
+              51.21743703260978,
+              51.21743703260978
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "S3",
+            "minimum": [
+              1.8539956551879486,
+              2.479929194009469,
+              3.687718363137092,
+              4.821604848977313
+            ],
+            "overlapCombinedArcExtent": 2.171928559416319
+          },
+          {
+            "a": "LAD",
+            "b": "LCX-co",
+            "minimum": [
+              -0.10697223152500679,
+              0.48002413822077017,
+              1.661772419572678,
+              2.8571747200045032
+            ],
+            "overlapCombinedArcExtent": 5.239150599934572
+          },
+          {
+            "a": "LAD",
+            "b": "OM1-co",
+            "minimum": [
+              13.995582490412723,
+              13.995582490412723,
+              13.995582490412723,
+              13.995582490412723
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "OM2-co",
+            "minimum": [
+              27.934006917157163,
+              27.934006917157163,
+              27.934006917157163,
+              27.934006917157163
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "L-PLB-co",
+            "minimum": [
+              44.01425893142236,
+              44.01425893142236,
+              44.01425893142236,
+              44.01425893142236
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LAD",
+            "b": "RAMUS",
+            "minimum": [
+              -1.2273796430173733,
+              -1.0254469769944632,
+              -0.6103428832580329,
+              -0.1846562037318723
+            ],
+            "overlapCombinedArcExtent": 10.971218193177796
+          },
+          {
+            "a": "D1",
+            "b": "D2",
+            "minimum": [
+              11.145475547876883,
+              11.145475547876883,
+              11.145475547876883,
+              11.145475547876883
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "AM",
+            "minimum": [
+              77.89792805173599,
+              77.89792805173599,
+              77.89792805173599,
+              77.89792805173599
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "Conus",
+            "minimum": [
+              47.60926650201975,
+              47.60926650201975,
+              47.60926650201975,
+              47.60926650201975
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "RV1",
+            "minimum": [
+              72.38200503512061,
+              72.38200503512061,
+              72.38200503512061,
+              72.38200503512061
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "S1",
+            "minimum": [
+              2.651658978910385,
+              2.651658978910385,
+              2.651658978910385,
+              2.651658978910385
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "S2",
+            "minimum": [
+              17.784486827292767,
+              17.784486827292767,
+              17.784486827292767,
+              17.784486827292767
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "PS1",
+            "minimum": [
+              68.3181152591763,
+              68.3181152591763,
+              68.3181152591763,
+              68.3181152591763
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "PS2",
+            "minimum": [
+              63.19895493483055,
+              63.19895493483055,
+              63.19895493483055,
+              63.19895493483055
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "S3",
+            "minimum": [
+              34.871583944200005,
+              34.871583944200005,
+              34.871583944200005,
+              34.871583944200005
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "LCX-co",
+            "minimum": [
+              13.420666271841856,
+              13.420666271841856,
+              13.420666271841856,
+              13.420666271841856
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "OM1-co",
+            "minimum": [
+              18.719270721667932,
+              18.719270721667932,
+              18.719270721667932,
+              18.719270721667932
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "OM2-co",
+            "minimum": [
+              29.639710167538876,
+              29.639710167538876,
+              29.639710167538876,
+              29.639710167538876
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "L-PLB-co",
+            "minimum": [
+              49.9364482967055,
+              49.9364482967055,
+              49.9364482967055,
+              49.9364482967055
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D1",
+            "b": "RAMUS",
+            "minimum": [
+              6.627483600518934,
+              6.627483600518934,
+              6.627483600518934,
+              6.627483600518934
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "AM",
+            "minimum": [
+              72.02786059245435,
+              72.02786059245435,
+              72.02786059245435,
+              72.02786059245435
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "Conus",
+            "minimum": [
+              45.655750922834486,
+              45.655750922834486,
+              45.655750922834486,
+              45.655750922834486
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "RV1",
+            "minimum": [
+              68.03394218374014,
+              68.03394218374014,
+              68.03394218374014,
+              68.03394218374014
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "S1",
+            "minimum": [
+              14.420417081278792,
+              14.420417081278792,
+              14.420417081278792,
+              14.420417081278792
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "S2",
+            "minimum": [
+              5.4577958319242885,
+              5.4577958319242885,
+              5.4577958319242885,
+              5.4577958319242885
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "PS1",
+            "minimum": [
+              69.63992987801393,
+              69.63992987801393,
+              69.63992987801393,
+              69.63992987801393
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "PS2",
+            "minimum": [
+              63.757725219134876,
+              63.757725219134876,
+              63.757725219134876,
+              63.757725219134876
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "S3",
+            "minimum": [
+              21.20851472977808,
+              21.20851472977808,
+              21.20851472977808,
+              21.20851472977808
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "LCX-co",
+            "minimum": [
+              33.645578081478725,
+              33.645578081478725,
+              33.645578081478725,
+              33.645578081478725
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "OM1-co",
+            "minimum": [
+              34.31891138226073,
+              34.31891138226073,
+              34.31891138226073,
+              34.31891138226073
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "OM2-co",
+            "minimum": [
+              44.420317422167095,
+              44.420317422167095,
+              44.420317422167095,
+              44.420317422167095
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "L-PLB-co",
+            "minimum": [
+              57.40139543310815,
+              57.40139543310815,
+              57.40139543310815,
+              57.40139543310815
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "D2",
+            "b": "RAMUS",
+            "minimum": [
+              22.93393730521544,
+              22.93393730521544,
+              22.93393730521544,
+              22.93393730521544
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "Conus",
+            "minimum": [
+              42.28189006886971,
+              42.28189006886971,
+              42.28189006886971,
+              42.28189006886971
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "RV1",
+            "minimum": [
+              15.477491625202603,
+              15.477491625202603,
+              15.477491625202603,
+              15.477491625202603
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "S1",
+            "minimum": [
+              69.6849727777626,
+              69.6849727777626,
+              69.6849727777626,
+              69.6849727777626
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "S2",
+            "minimum": [
+              64.56334682734263,
+              64.56334682734263,
+              64.56334682734263,
+              64.56334682734263
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "PS1",
+            "minimum": [
+              29.33365314847109,
+              29.33365314847109,
+              29.33365314847109,
+              29.33365314847109
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "PS2",
+            "minimum": [
+              32.37828081496285,
+              32.37828081496285,
+              32.37828081496285,
+              32.37828081496285
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "S3",
+            "minimum": [
+              47.24841493958535,
+              47.24841493958535,
+              47.24841493958535,
+              47.24841493958535
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "LCX-co",
+            "minimum": [
+              75.74875929897472,
+              75.74875929897472,
+              75.74875929897472,
+              75.74875929897472
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "OM1-co",
+            "minimum": [
+              82.40719298890109,
+              82.40719298890109,
+              82.40719298890109,
+              82.40719298890109
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "OM2-co",
+            "minimum": [
+              81.10562821057205,
+              81.10562821057205,
+              81.10562821057205,
+              81.10562821057205
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "L-PLB-co",
+            "minimum": [
+              59.72943081387018,
+              59.72943081387018,
+              59.72943081387018,
+              59.72943081387018
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "AM",
+            "b": "RAMUS",
+            "minimum": [
+              78.44149352132243,
+              78.44149352132243,
+              78.44149352132243,
+              78.44149352132243
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "RV1",
+            "minimum": [
+              26.336143064826086,
+              26.336143064826086,
+              26.336143064826086,
+              26.336143064826086
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "S1",
+            "minimum": [
+              40.63242792725387,
+              40.63242792725387,
+              40.63242792725387,
+              40.63242792725387
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "S2",
+            "minimum": [
+              33.03209126795058,
+              33.03209126795058,
+              33.03209126795058,
+              33.03209126795058
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "PS1",
+            "minimum": [
+              50.27364376137103,
+              50.27364376137103,
+              50.27364376137103,
+              50.27364376137103
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "PS2",
+            "minimum": [
+              51.756196334456135,
+              51.756196334456135,
+              51.756196334456135,
+              51.756196334456135
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "S3",
+            "minimum": [
+              35.600739426020354,
+              35.600739426020354,
+              35.600739426020354,
+              35.600739426020354
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "LCX-co",
+            "minimum": [
+              43.051552825170305,
+              43.051552825170305,
+              43.051552825170305,
+              43.051552825170305
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "OM1-co",
+            "minimum": [
+              56.08871083448301,
+              56.08871083448301,
+              56.08871083448301,
+              56.08871083448301
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "OM2-co",
+            "minimum": [
+              66.90065831257823,
+              66.90065831257823,
+              66.90065831257823,
+              66.90065831257823
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "L-PLB-co",
+            "minimum": [
+              74.38816734348123,
+              74.38816734348123,
+              74.38816734348123,
+              74.38816734348123
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "Conus",
+            "b": "RAMUS",
+            "minimum": [
+              43.6015528251703,
+              43.6015528251703,
+              43.6015528251703,
+              43.6015528251703
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1",
+            "b": "S1",
+            "minimum": [
+              61.06108344466196,
+              61.06108344466196,
+              61.06108344466196,
+              61.06108344466196
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1",
+            "b": "S2",
+            "minimum": [
+              54.31494350879635,
+              54.31494350879635,
+              54.31494350879635,
+              54.31494350879635
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1",
+            "b": "PS1",
+            "minimum": [
+              40.30496263187342,
+              40.30496263187342,
+              40.30496263187342,
+              40.30496263187342
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1",
+            "b": "PS2",
+            "minimum": [
+              44.539226269996014,
+              44.539226269996014,
+              44.539226269996014,
+              44.539226269996014
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1",
+            "b": "S3",
+            "minimum": [
+              47.55790333175967,
+              47.55790333175967,
+              47.55790333175967,
+              47.55790333175967
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1",
+            "b": "LCX-co",
+            "minimum": [
+              68.19071132904648,
+              68.19071132904648,
+              68.19071132904648,
+              68.19071132904648
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1",
+            "b": "OM1-co",
+            "minimum": [
+              78.34973642610488,
+              78.34973642610488,
+              78.34973642610488,
+              78.34973642610488
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1",
+            "b": "OM2-co",
+            "minimum": [
+              85.50448479426562,
+              85.50448479426562,
+              85.50448479426562,
+              85.50448479426562
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1",
+            "b": "L-PLB-co",
+            "minimum": [
+              76.16437962559152,
+              76.16437962559152,
+              76.16437962559152,
+              76.16437962559152
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "RV1",
+            "b": "RAMUS",
+            "minimum": [
+              68.74071132904648,
+              68.74071132904648,
+              68.74071132904648,
+              68.74071132904648
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "S2",
+            "minimum": [
+              12.085907241149684,
+              12.085907241149684,
+              12.085907241149684,
+              12.085907241149684
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "PS1",
+            "minimum": [
+              53.819886447341574,
+              53.819886447341574,
+              53.819886447341574,
+              53.819886447341574
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "PS2",
+            "minimum": [
+              49.44493348375843,
+              49.44493348375843,
+              49.44493348375843,
+              49.44493348375843
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "S3",
+            "minimum": [
+              33.672779107414044,
+              33.672779107414044,
+              33.672779107414044,
+              33.672779107414044
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "LCX-co",
+            "minimum": [
+              15.872680157480334,
+              15.872680157480334,
+              15.872680157480334,
+              15.872680157480334
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "OM1-co",
+            "minimum": [
+              20.946690862555432,
+              20.946690862555432,
+              20.946690862555432,
+              20.946690862555432
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "OM2-co",
+            "minimum": [
+              31.128988799963818,
+              31.128988799963818,
+              31.128988799963818,
+              31.128988799963818
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "L-PLB-co",
+            "minimum": [
+              43.86834199122745,
+              43.86834199122745,
+              43.86834199122745,
+              43.86834199122745
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S1",
+            "b": "RAMUS",
+            "minimum": [
+              11.08634910931921,
+              11.08634910931921,
+              11.08634910931921,
+              11.08634910931921
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "PS1",
+            "minimum": [
+              55.269563361298346,
+              55.269563361298346,
+              55.269563361298346,
+              55.269563361298346
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "PS2",
+            "minimum": [
+              50.96631011256471,
+              50.96631011256471,
+              50.96631011256471,
+              50.96631011256471
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "S3",
+            "minimum": [
+              23.531278621182288,
+              23.531278621182288,
+              23.531278621182288,
+              23.531278621182288
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "LCX-co",
+            "minimum": [
+              28.844021722931313,
+              28.844021722931313,
+              28.844021722931313,
+              28.844021722931313
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "OM1-co",
+            "minimum": [
+              33.70816098576454,
+              33.70816098576454,
+              33.70816098576454,
+              33.70816098576454
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "OM2-co",
+            "minimum": [
+              43.582935405947644,
+              43.582935405947644,
+              43.582935405947644,
+              43.582935405947644
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "L-PLB-co",
+            "minimum": [
+              54.176759964683555,
+              54.176759964683555,
+              54.176759964683555,
+              54.176759964683555
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S2",
+            "b": "RAMUS",
+            "minimum": [
+              25.465878105730933,
+              25.465878105730933,
+              25.465878105730933,
+              25.465878105730933
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS1",
+            "b": "PS2",
+            "minimum": [
+              5.257474804554935,
+              5.257474804554935,
+              5.720349912183184,
+              6.5654576544381085
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS1",
+            "b": "S3",
+            "minimum": [
+              52.66073977023941,
+              52.66073977023941,
+              52.66073977023941,
+              52.66073977023941
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS1",
+            "b": "LCX-co",
+            "minimum": [
+              46.99848432777107,
+              46.99848432777107,
+              46.99848432777107,
+              46.99848432777107
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS1",
+            "b": "OM1-co",
+            "minimum": [
+              63.48250142303968,
+              63.48250142303968,
+              63.48250142303968,
+              63.48250142303968
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS1",
+            "b": "OM2-co",
+            "minimum": [
+              63.157720267785415,
+              63.157720267785415,
+              63.157720267785415,
+              63.157720267785415
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS1",
+            "b": "L-PLB-co",
+            "minimum": [
+              41.34081022869941,
+              41.34081022869941,
+              41.34081022869941,
+              41.34081022869941
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS1",
+            "b": "RAMUS",
+            "minimum": [
+              64.74108523472192,
+              64.74108523472192,
+              64.74108523472192,
+              64.74108523472192
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS2",
+            "b": "S3",
+            "minimum": [
+              45.202609797561685,
+              45.202609797561685,
+              45.202609797561685,
+              45.202609797561685
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS2",
+            "b": "LCX-co",
+            "minimum": [
+              42.918625801458376,
+              42.918625801458376,
+              42.918625801458376,
+              42.918625801458376
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS2",
+            "b": "OM1-co",
+            "minimum": [
+              57.322616385127546,
+              57.322616385127546,
+              57.322616385127546,
+              57.322616385127546
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS2",
+            "b": "OM2-co",
+            "minimum": [
+              55.0503647317482,
+              55.0503647317482,
+              55.0503647317482,
+              55.0503647317482
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS2",
+            "b": "L-PLB-co",
+            "minimum": [
+              34.64499072300629,
+              34.64499072300629,
+              34.64499072300629,
+              34.64499072300629
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "PS2",
+            "b": "RAMUS",
+            "minimum": [
+              59.93066650004787,
+              59.93066650004787,
+              59.93066650004787,
+              59.93066650004787
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "LCX-co",
+            "minimum": [
+              53.3402647166634,
+              53.3402647166634,
+              53.3402647166634,
+              53.3402647166634
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "OM1-co",
+            "minimum": [
+              47.63428221839372,
+              47.63428221839372,
+              47.63428221839372,
+              47.63428221839372
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "OM2-co",
+            "minimum": [
+              51.542201952241975,
+              51.542201952241975,
+              51.542201952241975,
+              51.542201952241975
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "L-PLB-co",
+            "minimum": [
+              53.469182446620295,
+              53.469182446620295,
+              53.469182446620295,
+              53.469182446620295
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "S3",
+            "b": "RAMUS",
+            "minimum": [
+              42.25945429224177,
+              42.25945429224177,
+              42.25945429224177,
+              42.25945429224177
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "LCX-co",
+            "b": "OM1-co",
+            "minimum": [
+              -0.1897173769525211,
+              0.18369648906413116,
+              0.944465862856291,
+              1.7100114720748918
+            ],
+            "overlapCombinedArcExtent": 5.5258464189808105
+          },
+          {
+            "a": "LCX-co",
+            "b": "OM2-co",
+            "minimum": [
+              0.4575303631109976,
+              0.8880888872352898,
+              1.7532996120514428,
+              2.6062837999795843
+            ],
+            "overlapCombinedArcExtent": 3.9134065298249197
+          },
+          {
+            "a": "LCX-co",
+            "b": "L-PLB-co",
+            "minimum": [
+              3.7948029680988196,
+              4.767658056696248,
+              6.690458151549117,
+              8.591397553637096
+            ],
+            "overlapCombinedArcExtent": 1.2488741337737324
+          },
+          {
+            "a": "LCX-co",
+            "b": "RAMUS",
+            "minimum": [
+              -0.49471999323656446,
+              -0.0807412773403261,
+              0.7549342461818509,
+              1.6053278060682157
+            ],
+            "overlapCombinedArcExtent": 6.2366861723321865
+          },
+          {
+            "a": "OM1-co",
+            "b": "OM2-co",
+            "minimum": [
+              8.807165005721094,
+              8.807165005721094,
+              8.807165005721094,
+              8.807165005721094
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1-co",
+            "b": "L-PLB-co",
+            "minimum": [
+              31.366015059259656,
+              31.366015059259656,
+              31.366015059259656,
+              31.366015059259656
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM1-co",
+            "b": "RAMUS",
+            "minimum": [
+              10.666412573771597,
+              10.666412573771597,
+              10.666412573771597,
+              10.666412573771597
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2-co",
+            "b": "L-PLB-co",
+            "minimum": [
+              21.86261174862873,
+              21.86261174862873,
+              21.86261174862873,
+              21.86261174862873
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "OM2-co",
+            "b": "RAMUS",
+            "minimum": [
+              22.57238777964467,
+              22.57238777964467,
+              22.57238777964467,
+              22.57238777964467
+            ],
+            "overlapCombinedArcExtent": null
+          },
+          {
+            "a": "L-PLB-co",
+            "b": "RAMUS",
+            "minimum": [
+              41.321542977542784,
+              41.321542977542784,
+              41.321542977542784,
+              41.321542977542784
+            ],
+            "overlapCombinedArcExtent": null
+          }
+        ],
+        "self": [
+          {
+            "key": "RCA",
+            "minimum": 4.4817659675138035
+          },
+          {
+            "key": "R-PDA",
+            "minimum": 6.357825696922045
+          },
+          {
+            "key": "LAD",
+            "minimum": 4.145230149731306
+          },
+          {
+            "key": "D1",
+            "minimum": 6.216658125784624
+          },
+          {
+            "key": "D2",
+            "minimum": 6.529835183704622
+          },
+          {
+            "key": "AM",
+            "minimum": 4.246411315964775
+          },
+          {
+            "key": "Conus",
+            "minimum": 6.096041978932962
+          },
+          {
+            "key": "RV1",
+            "minimum": 6.507663849305428
+          },
+          {
+            "key": "S1",
+            "minimum": 7.206185568534146
+          },
+          {
+            "key": "S2",
+            "minimum": 7.086647149620976
+          },
+          {
+            "key": "PS1",
+            "minimum": 6.818541644663919
+          },
+          {
+            "key": "PS2",
+            "minimum": 6.955161038784115
+          },
+          {
+            "key": "S3",
+            "minimum": 6.939556364006875
+          },
+          {
+            "key": "LCX-co",
+            "minimum": 5.259161001032315
+          },
+          {
+            "key": "OM1-co",
+            "minimum": 6.276808222547705
+          },
+          {
+            "key": "OM2-co",
+            "minimum": 6.463380071588189
+          },
+          {
+            "key": "L-PLB-co",
+            "minimum": 6.8563577045673725
+          },
+          {
+            "key": "RAMUS",
+            "minimum": 6.2471512117982755
+          }
+        ]
+      }
+    },
+    "method": "Sampling sphere clearance = centre distance minus both teaching radii. Exclude direct parent-child or siblings within specified combined arc distance from anchors. A negative value is a proximity flag, not an exact tube intersection. Distances in model units, not calibrated mm. Self proximity excludes points <8 arc units. Includes optional Ramus."
+  },
+  "blocked": [
+    "Independent left/Co-dominant raw CCTA matching exact topology and landmark definitions",
+    "Independent ventricular surface and peri-crux landmark validation",
+    "Ramus/LAD extended proximity and branch mesh junction review",
+    "Real Safari/WebGL and matched CAG review of latest release"
+  ],
+  "nextDecision": "Do not alter anatomy based on unmatched cases. Preserve three teaching supply examples, identify Co mode as split posterior supply (CAG convention), not dual-PDA SCCT example."
+}
