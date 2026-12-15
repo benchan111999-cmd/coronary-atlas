@@ -21,3 +21,7 @@ Text-only correction in index.html and en.html: Crux / peri-crux markers are app
 References: https://doi.org/10.1016/j.jcct.2026.08.014 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC6462694/ .
 
 Pending: revised private HTTPS preview deployment, integrated iPhone Safari/WebGL and touch regression, mobile Canvas performance, specialist CCL content signoff, author approval before develop commit. No GitHub write or production deployment by this session. Independent CCTA, patient-specific diagnosis, C-arm calibration and PCI planning remain outside the education-release gate.
+
+
+## Final release disposition (2026-12-15)
+The historical pending items above are superseded by the author's approved education-release scope and the [release acceptance record](BETA1_RELEASE_ACCEPTANCE.md). Seven of eight reported device checks passed; mobile multi-candidate precision accepted as a known limitation. No claim of clinical validation.
