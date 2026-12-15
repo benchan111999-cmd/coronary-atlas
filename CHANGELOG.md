@@ -1,5 +1,8 @@
 # Changelog
 
+### Alpha.12 Fusion Review 2 checkpoint — 2026-12-15
+- Record author-reported Review 1 Safari/WebGL completion. Recompute segment candidates and continuous per-vertex surface arrival in offline Review 2, retaining identical mesh geometry; 18 Canvas combinations tested. New WebGL regression, online integration and independent clinical evidence remain open.
+
 ### Alpha.12 simplified fusion review — 2026-12-15
 - Record 95% quadric mesh reduction, nine candidate geometry and GLB reload checks, independent offline triangle preview and 18 Canvas fallback combinations. Existing teaching pages and source anatomy unchanged. WebGL/Safari and independent CCTA still open.
 

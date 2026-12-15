@@ -90,3 +90,7 @@ The native and landmark pages are developer evidence tools only, not alternate l
 
 ## Alpha.12 simplified fusion review
 [Mesh reduction and offline preview results](SIMPLIFIED_FUSION_ALPHA12.md) · [Numerical summary](simplified-fusion-audit-alpha12.json). Standalone review artifact and reproducibility package distributed separately; live teaching pages unchanged, not merge-ready.
+
+
+## Alpha.12 Fusion Review 2
+[Segment candidate and continuous surface arrival review](FUSION_REVIEW2_ALPHA12.md) · [Numerical and browser audit](fusion-review2-audit-alpha12.json). Review 1 Safari/WebGL test reported completed by author. Review 2 is an offline artifact; live teaching pages unchanged. Not merge-ready.
