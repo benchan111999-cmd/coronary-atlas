@@ -1,0 +1,187 @@
+{
+  "baselineCommit": "e77db49aa4ab7fd5c6695c35ca5d35e42315e068",
+  "modelBlob": "5e4d76c3bbdb9839d13709dee735a8b77d22083c",
+  "htmlBlob": "7ed4cd7fd4f2b14fc330f773d29327b94a4931fc",
+  "geometryChanged": false,
+  "mergeReady": false,
+  "rawIndependentCaseAccess": "blocked by network/DNS. Case 329 was used in model development; not held out. ASOCA 40 cases source https://doi.org/10.1038/s41597-023-02016-2; no original case imported in this run.",
+  "case329": {
+    "hashesVerified": 5,
+    "method": "41 equally spaced arc positions; nearest STACOM LV/RV blood-pool boundary voxel centres in native RAS",
+    "PDA": {
+      "distalHalfLVCloser": 0,
+      "n": 21,
+      "meanLV": 11.56424200754883,
+      "meanRV": 13.8428268906653,
+      "meanLVUnion": 6.084564057654479
+    },
+    "PLB": {
+      "distalHalfLVCloser": 21,
+      "n": 21,
+      "meanLV": 9.993823054855811,
+      "meanRV": 23.821659897198536,
+      "meanLVUnion": 5.233878292226055
+    }
+  },
+  "atlasSurface": {
+    "method": "41 equal arc positions; point-to-triangle unsigned distance to pre-existing unmatched BodyParts3D cavity and wall proxies; cavity comparison like-for-like by label, not absolute cross-subject distance. Wall proxy nonmanifold. Model units.",
+    "fitRMS": 11.475683481354347,
+    "holdoutRMS": 11.799933733276886,
+    "wallBoundaryEdges": 229,
+    "wallNonManifoldEdges": 391,
+    "branches": {
+      "R_PDA": {
+        "meanLV": 14.18693381207725,
+        "meanRV": 3.078276413227831,
+        "meanWall": 1.1523641625797474,
+        "distalHalfLVCloser": 0
+      },
+      "R_PLB": {
+        "meanLV": 6.919483135769924,
+        "meanRV": 13.090077136039854,
+        "meanWall": 2.443210873762042,
+        "distalHalfLVCloser": 21
+      },
+      "L_PDA": {
+        "meanLV": 11.790358936027038,
+        "meanRV": 4.302771047862577,
+        "meanWall": 1.4704110936041581,
+        "distalHalfLVCloser": 0
+      },
+      "L_PLB": {
+        "meanLV": 10.832678312531746,
+        "meanRV": 13.892897786964305,
+        "meanWall": 1.790889838101248,
+        "distalHalfLVCloser": 21,
+        "quarters": [
+          [
+            0,
+            8.001980706886439,
+            6.873292214010334
+          ],
+          [
+            0.25,
+            11.319603907583101,
+            9.747696906204725
+          ],
+          [
+            0.5,
+            11.524922798200533,
+            13.695806290909884
+          ],
+          [
+            0.75,
+            10.701330548767325,
+            17.95045745849086
+          ],
+          [
+            1,
+            11.14701539399854,
+            22.010515495171894
+          ]
+        ]
+      },
+      "co_PLB": {
+        "meanLV": 3.76850973047293,
+        "meanRV": 36.42258092684027,
+        "meanWall": 3.3163466767726812,
+        "distalHalfLVCloser": 21
+      }
+    },
+    "distalHalfN": 21
+  },
+  "ramusMesh": {
+    "sides": 16,
+    "method": "Actual uncapped web tube triangles; AABB broadphase + noncoplanar edge/triangle intersection with interpolated ring arc coordinates; counts not unique crossings; coplanar overlap/containment not covered; not fused mesh.",
+    "results": {
+      "LAD": {
+        "trianglesA": 2240,
+        "trianglesB": 7616,
+        "intersectingTrianglePairs": 92,
+        "maxRamusArc": 5.504250129993284,
+        "maxOtherArcFromLM": 5.1808060664538385,
+        "maxCombinedArc": 10.685056196447121,
+        "intersectionBeyondCombined8": 58,
+        "intersectionBeyondCombined10": 20
+      },
+      "LCX": {
+        "trianglesA": 2240,
+        "trianglesB": 3808,
+        "intersectingTrianglePairs": 66,
+        "maxRamusArc": 3.061165238299389,
+        "maxOtherArcFromLM": 2.829734527337086,
+        "maxCombinedArc": 5.890899765636475,
+        "intersectionBeyondCombined8": 0,
+        "intersectionBeyondCombined10": 0
+      },
+      "LCX-left": {
+        "trianglesA": 2240,
+        "trianglesB": 6752,
+        "intersectingTrianglePairs": 70,
+        "maxRamusArc": 3.3889059661282306,
+        "maxOtherArcFromLM": 3.0459084824789158,
+        "maxCombinedArc": 6.43361898719459,
+        "intersectionBeyondCombined8": 0,
+        "intersectionBeyondCombined10": 0
+      },
+      "LCX-co": {
+        "trianglesA": 2240,
+        "trianglesB": 3808,
+        "intersectingTrianglePairs": 66,
+        "maxRamusArc": 3.061165238299389,
+        "maxOtherArcFromLM": 2.829734527337086,
+        "maxCombinedArc": 5.890899765636475,
+        "intersectionBeyondCombined8": 0,
+        "intersectionBeyondCombined10": 0
+      },
+      "D1": {
+        "trianglesA": 2240,
+        "trianglesB": 2240,
+        "intersectingTrianglePairs": 0,
+        "maxRamusArc": 0,
+        "maxOtherArcFromLM": 0,
+        "maxCombinedArc": 0,
+        "intersectionBeyondCombined8": 0,
+        "intersectionBeyondCombined10": 0
+      }
+    }
+  },
+  "ramusCandidateScreen": {
+    "method": "72 trial local displacements of original RI points in direction towards LAD/LCx bisector and +/- normal, preserve root, original samples beyond 10/12/15/18 arc units and terminal, radii 1 to .3, .2 maximum sampling step; amplitude .5–3 units. Exploratory threshold minimum nonnegative sampled sphere clearance beyond combined arc 8 and 10, max turning angle <20 degrees at ~1-unit samples. Not clinical tolerances.",
+    "n": 72,
+    "pass": 0,
+    "baseline": {
+      "length": 36.12449554628929,
+      "min8": -0.6320047239411545,
+      "min10": -0.2068845282420515,
+      "maxTurn": 7.879857823150441,
+      "angles5Units": {
+        "LAD_LCx": 70.96374918214877,
+        "RI_LAD": 26.970264064205725,
+        "RI_LCx": 46.82123274889077
+      }
+    },
+    "bestClearance": {
+      "end": 18,
+      "amp": 1.5,
+      "normalCoefficient": -0.6,
+      "min8": -0.19970493869346906,
+      "maxTurn": 14.709336389377176,
+      "maxPointShift": 1.46734959118348
+    },
+    "decision": "Reject candidate changes. Existing RI is optional; actual web triangles show overlap beyond proximal joint; no independently confirmed matched trifurcation to justify geometry change. Review local fusion or matched exemplar."
+  },
+  "sources": [
+    "https://doi.org/10.1038/s41597-023-02016-2",
+    "https://doi.org/10.1016/j.jcct.2026.08.014",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6462694/",
+    "https://pubmed.ncbi.nlm.nih.gov/41175009/",
+    "https://doi.org/10.1186/s12880-023-01009-2"
+  ],
+  "limitations": [
+    "The actual web triangle audit is not a full solid intersection/boolean check or real-browser WebGL test.",
+    "BodyParts3D cavities not matched to original cohort anatomy; wall nonmanifold; no true epicardial classification.",
+    "No held-out raw CCTA; Case 329 source PLB identity still low contrast.",
+    "No claim of clinical or population geometry validation."
+  ]
+}

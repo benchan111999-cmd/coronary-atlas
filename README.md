@@ -74,3 +74,7 @@ The native and landmark pages are developer evidence tools only, not alternate l
 
 ## Alpha.12 population review checkpoint (2026-12-15)
 [Population evidence and merge gates](POPULATION_VALIDATION_ALPHA12.md) · [Full mechanical audit](population-validation-alpha12.json) · `node population-audit-alpha12.cjs`. Geometry unchanged. Not merge-ready; CAG split-supply terminology clarified.
+
+
+## Three-gate review (2026-12-15)
+[Independent CCTA, peri-crux/LV and Ramus review](THREE_GATE_REVIEW_ALPHA12.md) · [Numeric record](three-gate-review-alpha12.json) · `node ramus-mesh-audit-alpha12.cjs`. No geometry changes; all three gates remain open.

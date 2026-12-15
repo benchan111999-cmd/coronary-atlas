@@ -1,5 +1,8 @@
 # Changelog
 
+### Alpha.12 three-gate review — 2026-12-15
+- Record like-for-like LV/RV directional comparison, actual web Ramus triangle intersection audit and candidate-screen limitations. No geometry changes; independent raw CCTA and clinical anatomy gates remain open.
+
 ### Alpha.12 population review checkpoint — 2026-12-15
 - Document population evidence and whole-model numerical audit; clarify split posterior supply vs SCCT co-dominance in both teaching pages. Geometry unchanged; independent anatomical and browser validation remain open. No merge.
 
