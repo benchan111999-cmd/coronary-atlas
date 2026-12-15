@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-15",
+  "baselineCommit": "1b189e7020b05130de546ac8103c6b540ffff362",
+  "baselineModelBlob": "5e4d76c3bbdb9839d13709dee735a8b77d22083c",
+  "geometryChanged": false,
+  "webSurfaceChanged": false,
+  "mergeReady": false,
+  "sourceSnapshot": "35 active/optional curves; coordinates rounded to 1e-6 model units for container transfer; counts/profile lengths/anchors checked, max length difference 5.880284525972002e-7",
+  "method": "Separate RCA and LCA implicit tapered capsule unions, 32-cell grid tiles, Lewiner marching cubes, weld by grid-edge IDs; original radius profiles, artificial caps. At unshifted 0.12 resolution blend only LCX/OM1 and LCX-co/OM1-co, smooth-min width .24 fading from radial distance 4 to 6. Not exact Boolean of original web 16-sided tubes.",
+  "passCriteria": "Connected single watertight component, consistent winding, Euler=2, zero bad edges, no triangle with area <=1e-12, positive volume, all sampled centrelines inside trilinearly interpolated field.",
+  "sensitivity": [
+    {
+      "method": "hard union unshifted",
+      "spacing": 0.12,
+      "passed": 5,
+      "total": 9,
+      "fail": [
+        "LCA_right",
+        "LCA_right_RI",
+        "LCA_co",
+        "LCA_co_RI"
+      ],
+      "reason": "Euler=0 in four LCA meshes"
+    },
+    {
+      "method": "hard union unshifted",
+      "spacing": 0.1,
+      "passed": 2,
+      "total": 9,
+      "reason": "degenerate faces and/or bad edges; Euler not always 2"
+    },
+    {
+      "method": "local blend unshifted",
+      "spacing": 0.12,
+      "passed": 9,
+      "total": 9
+    },
+    {
+      "method": "local blend all three LCx/OM1 junctions, shifted grid",
+      "spacing": 0.12,
+      "passed": 6,
+      "total": 9,
+      "reason": "1–2 near-degenerate faces in each RCA"
+    },
+    {
+      "method": "local blend all three LCx/OM1 junctions, shifted grid",
+      "spacing": 0.1,
+      "passed": 7,
+      "total": 9,
+      "reason": "six bad edges in left LCA with and without Ramus"
+    }
+  ],
+  "isolation": [
+    {
+      "a": "LCX",
+      "b": "OM1",
+      "euler": 0,
+      "spacing": 0.12
+    },
+    {
+      "a": "LCX",
+      "b": "OM2",
+      "euler": 2,
+      "spacing": 0.12
+    },
+    {
+      "a": "LAD",
+      "b": "LCX",
+      "euler": 2,
+      "spacing": 0.12
+    },
+    {
+      "a": "LAD",
+      "b": "D1",
+      "euler": 2,
+      "spacing": 0.12
+    },
+    {
+      "a": "LAD",
+      "b": "D2",
+      "euler": 2,
+      "spacing": 0.12
+    },
+    {
+      "a": "LAD",
+      "b": "S1",
+      "euler": 2,
+      "spacing": 0.12
+    },
+    {
+      "a": "LAD",
+      "b": "S2",
+      "euler": 2,
+      "spacing": 0.12
+    },
+    {
+      "a": "LAD",
+      "b": "S3",
+      "euler": 2,
+      "spacing": 0.12
+    }
+  ],
+  "candidate": [
+    {
+      "name": "RCA_right",
+      "faces": 307264,
+      "volume": 824.224114,
+      "volumeChangePercent": 0,
+      "centerlineSamples": 1753,
+      "inside": 1753,
+      "glbBytes": 6146324,
+      "watertight": true,
+      "components": 1,
+      "euler": 2,
+      "badEdges": 0,
+      "degenerateFaces": 0,
+      "windingConsistent": true,
+      "reloadWatertight": true,
+      "reloadEuler": 2
+    },
+    {
+      "name": "LCA_right",
+      "faces": 397348,
+      "volume": 985.286023,
+      "volumeChangePercent": 0.01536,
+      "centerlineSamples": 2316,
+      "inside": 2316,
+      "glbBytes": 7948004,
+      "watertight": true,
+      "components": 1,
+      "euler": 2,
+      "badEdges": 0,
+      "degenerateFaces": 0,
+      "windingConsistent": true,
+      "reloadWatertight": true,
+      "reloadEuler": 2
+    },
+    {
+      "name": "LCA_right_RI",
+      "faces": 421758,
+      "volume": 1029.391143,
+      "volumeChangePercent": 0.014701,
+      "centerlineSamples": 2531,
+      "inside": 2531,
+      "glbBytes": 8436204,
+      "watertight": true,
+      "components": 1,
+      "euler": 2,
+      "badEdges": 0,
+      "degenerateFaces": 0,
+      "windingConsistent": true,
+      "reloadWatertight": true,
+      "reloadEuler": 2
+    },
+    {
+      "name": "RCA_left",
+      "faces": 177132,
+      "volume": 423.515442,
+      "volumeChangePercent": 0,
+      "centerlineSamples": 1180,
+      "inside": 1180,
+      "glbBytes": 3543684,
+      "watertight": true,
+      "components": 1,
+      "euler": 2,
+      "badEdges": 0,
+      "degenerateFaces": 0,
+      "windingConsistent": true,
+      "reloadWatertight": true,
+      "reloadEuler": 2
+    },
+    {
+      "name": "LCA_left",
+      "faces": 531556,
+      "volume": 1360.09238,
+      "volumeChangePercent": 0,
+      "centerlineSamples": 3111,
+      "inside": 3111,
+      "glbBytes": 10632164,
+      "watertight": true,
+      "components": 1,
+      "euler": 2,
+      "badEdges": 0,
+      "degenerateFaces": 0,
+      "windingConsistent": true,
+      "reloadWatertight": true,
+      "reloadEuler": 2
+    },
+    {
+      "name": "LCA_left_RI",
+      "faces": 555820,
+      "volume": 1403.873993,
+      "volumeChangePercent": 0,
+      "centerlineSamples": 3326,
+      "inside": 3326,
+      "glbBytes": 11117448,
+      "watertight": true,
+      "components": 1,
+      "euler": 2,
+      "badEdges": 0,
+      "degenerateFaces": 0,
+      "windingConsistent": true,
+      "reloadWatertight": true,
+      "reloadEuler": 2
+    },
+    {
+      "name": "RCA_co",
+      "faces": 273196,
+      "volume": 769.053242,
+      "volumeChangePercent": 0,
+      "centerlineSamples": 1484,
+      "inside": 1484,
+      "glbBytes": 5464964,
+      "watertight": true,
+      "components": 1,
+      "euler": 2,
+      "badEdges": 0,
+      "degenerateFaces": 0,
+      "windingConsistent": true,
+      "reloadWatertight": true,
+      "reloadEuler": 2
+    },
+    {
+      "name": "LCA_co",
+      "faces": 423276,
+      "volume": 1032.076838,
+      "volumeChangePercent": 0.014637,
+      "centerlineSamples": 2534,
+      "inside": 2534,
+      "glbBytes": 8466564,
+      "watertight": true,
+      "components": 1,
+      "euler": 2,
+      "badEdges": 0,
+      "degenerateFaces": 0,
+      "windingConsistent": true,
+      "reloadWatertight": true,
+      "reloadEuler": 2
+    },
+    {
+      "name": "LCA_co_RI",
+      "faces": 447686,
+      "volume": 1076.181959,
+      "volumeChangePercent": 0.014038,
+      "centerlineSamples": 2749,
+      "inside": 2749,
+      "glbBytes": 8954764,
+      "watertight": true,
+      "components": 1,
+      "euler": 2,
+      "badEdges": 0,
+      "degenerateFaces": 0,
+      "windingConsistent": true,
+      "reloadWatertight": true,
+      "reloadEuler": 2
+    }
+  ],
+  "aggregate": {
+    "centerlineSamples": 20984,
+    "inside": 20984,
+    "nonAdjacentPairOverlapVoxels": 0,
+    "bilateralOverlapVoxels": 0,
+    "bilateralConfigurations": 6,
+    "glbReloadPass": 9,
+    "glbTotalBytes": 70710120
+  },
+  "limits": [
+    "No held-out original CCTA or independent peri-crux epicardial confirmation.",
+    "A zero sampled overlap does not exclude subvoxel solid contact, disconnected or repeated adjacent contact.",
+    "Fused surface not clinically validated; artificial caps; Euler=2 does not prove physiological branch geometry.",
+    "Sensitivity tests not all passed; unshifted .12 is candidate only, not universally stable.",
+    "GLBs not integrated into existing learner website; no browser or clinical CAG validation."
+  ],
+  "artifact": "Alpha12_Full_Tree_Fusion_Study.zip (supplied separately in conversation; exact reproduced snapshot, scripts, detailed raw results and nine research GLBs)"
+}

@@ -1,5 +1,8 @@
 # Changelog
 
+### Alpha.12 full-tree fusion checkpoint — 2026-12-15
+- Record separate complete RCA/LCA implicit fusion, LCx/OM1 handle isolation, targeted local blend 9/9 mesh tests at .12, sensitivity failures and 9 GLB reloads. No source or teaching-page geometry change. No merge.
+
 ### Alpha.12 local LM fusion research — 2026-12-15
 - Record twelve local implicit fusion checks and three exported local GLB reload checks. No learner-facing changes; independent CCTA and full-tree seam review remain open.
 

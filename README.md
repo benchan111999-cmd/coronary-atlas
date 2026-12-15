@@ -82,3 +82,7 @@ The native and landmark pages are developer evidence tools only, not alternate l
 
 ## Alpha.12 local LM fusion research
 [Local fusion results and remaining gates](LM_FUSION_ALPHA12.md) · [Numerical summary](lm-fusion-audit-alpha12.json) · [Pinned proximal snapshot](lm-fusion-snapshot-alpha12.json). Geometry and web surfaces unchanged; not merge-ready.
+
+
+## Alpha.12 full-tree fusion research
+[Complete RCA/LCA fusion research and review gates](FULL_TREE_FUSION_ALPHA12.md) · [Numerical summary](full-tree-fusion-audit-alpha12.json). Research GLBs provided separately; existing web mesh and geometry unchanged. Not merge-ready.
