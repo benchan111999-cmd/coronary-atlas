@@ -78,3 +78,7 @@ The native and landmark pages are developer evidence tools only, not alternate l
 
 ## Three-gate review (2026-12-15)
 [Independent CCTA, peri-crux/LV and Ramus review](THREE_GATE_REVIEW_ALPHA12.md) · [Numeric record](three-gate-review-alpha12.json) · `node ramus-mesh-audit-alpha12.cjs`. No geometry changes; all three gates remain open.
+
+
+## Alpha.12 local LM fusion research
+[Local fusion results and remaining gates](LM_FUSION_ALPHA12.md) · [Numerical summary](lm-fusion-audit-alpha12.json) · [Pinned proximal snapshot](lm-fusion-snapshot-alpha12.json). Geometry and web surfaces unchanged; not merge-ready.

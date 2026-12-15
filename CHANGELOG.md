@@ -1,5 +1,8 @@
 # Changelog
 
+### Alpha.12 local LM fusion research — 2026-12-15
+- Record twelve local implicit fusion checks and three exported local GLB reload checks. No learner-facing changes; independent CCTA and full-tree seam review remain open.
+
 ### Alpha.12 three-gate review — 2026-12-15
 - Record like-for-like LV/RV directional comparison, actual web Ramus triangle intersection audit and candidate-screen limitations. No geometry changes; independent raw CCTA and clinical anatomy gates remain open.
 

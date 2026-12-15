@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-15",
+  "baselineCommit": "1750bddcb80a70c9ae45554cf326ef11f75cd63f",
+  "modelBlob": "5e4d76c3bbdb9839d13709dee735a8b77d22083c",
+  "geometryChanged": false,
+  "webSurfaceChanged": false,
+  "mergeReady": false,
+  "method": "Local tapered capsule implicit union, marching cubes, optional sequential smooth minimum width 0.24 tapered to zero at radius 6; truncate at LM+16 / LCx+16 / RI+16, resample <=0.2; artificial terminal caps. Not exact boolean of web 16-sided meshes. Local model coordinates, not mm.",
+  "rows": [
+    {
+      "mode": "right",
+      "spacing": 0.2,
+      "blendWidth": 0,
+      "volume": 380.48615691594097,
+      "faces": 38284,
+      "watertight": true,
+      "windingConsistent": true,
+      "connectedComponents": 1,
+      "euler": 2,
+      "nonManifoldOrBoundaryEdges": 0,
+      "degenerateFaces": 0,
+      "insideCenterlinePoints": 311,
+      "totalCenterlinePoints": 311,
+      "componentsAtRadius6_8_10": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "mode": "right",
+      "spacing": 0.2,
+      "blendWidth": 0.24,
+      "volume": 380.7887570225582,
+      "faces": 38248,
+      "watertight": true,
+      "windingConsistent": true,
+      "connectedComponents": 1,
+      "euler": 2,
+      "nonManifoldOrBoundaryEdges": 0,
+      "degenerateFaces": 0,
+      "insideCenterlinePoints": 311,
+      "totalCenterlinePoints": 311,
+      "componentsAtRadius6_8_10": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "mode": "right",
+      "spacing": 0.1,
+      "blendWidth": 0,
+      "volume": 381.54684858848304,
+      "faces": 153252,
+      "watertight": true,
+      "windingConsistent": true,
+      "connectedComponents": 1,
+      "euler": 2,
+      "nonManifoldOrBoundaryEdges": 0,
+      "degenerateFaces": 0,
+      "insideCenterlinePoints": 311,
+      "totalCenterlinePoints": 311,
+      "componentsAtRadius6_8_10": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "mode": "right",
+      "spacing": 0.1,
+      "blendWidth": 0.24,
+      "volume": 381.8603857111951,
+      "faces": 152920,
+      "watertight": true,
+      "windingConsistent": true,
+      "connectedComponents": 1,
+      "euler": 2,
+      "nonManifoldOrBoundaryEdges": 0,
+      "degenerateFaces": 0,
+      "insideCenterlinePoints": 311,
+      "totalCenterlinePoints": 311,
+      "componentsAtRadius6_8_10": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "mode": "left",
+      "spacing": 0.2,
+      "blendWidth": 0,
+      "volume": 419.80934298699214,
+      "faces": 40300,
+      "watertight": true,
+      "windingConsistent": true,
+      "connectedComponents": 1,
+      "euler": 2,
+      "nonManifoldOrBoundaryEdges": 0,
+      "degenerateFaces": 0,
+      "insideCenterlinePoints": 311,
+      "totalCenterlinePoints": 311,
+      "componentsAtRadius6_8_10": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "mode": "left",
+      "spacing": 0.2,
+      "blendWidth": 0.24,
+      "volume": 420.33419825678544,
+      "faces": 40244,
+      "watertight": true,
+      "windingConsistent": true,
+      "connectedComponents": 1,
+      "euler": 2,
+      "nonManifoldOrBoundaryEdges": 0,
+      "degenerateFaces": 0,
+      "insideCenterlinePoints": 311,
+      "totalCenterlinePoints": 311,
+      "componentsAtRadius6_8_10": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "mode": "left",
+      "spacing": 0.1,
+      "blendWidth": 0,
+      "volume": 420.8705503368889,
+      "faces": 161332,
+      "watertight": true,
+      "windingConsistent": true,
+      "connectedComponents": 1,
+      "euler": 2,
+      "nonManifoldOrBoundaryEdges": 0,
+      "degenerateFaces": 0,
+      "insideCenterlinePoints": 311,
+      "totalCenterlinePoints": 311,
+      "componentsAtRadius6_8_10": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "mode": "left",
+      "spacing": 0.1,
+      "blendWidth": 0.24,
+      "volume": 421.3970147521075,
+      "faces": 161084,
+      "watertight": true,
+      "windingConsistent": true,
+      "connectedComponents": 1,
+      "euler": 2,
+      "nonManifoldOrBoundaryEdges": 0,
+      "degenerateFaces": 0,
+      "insideCenterlinePoints": 311,
+      "totalCenterlinePoints": 311,
+      "componentsAtRadius6_8_10": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "mode": "co",
+      "spacing": 0.2,
+      "blendWidth": 0,
+      "volume": 380.48615691594097,
+      "faces": 38284,
+      "watertight": true,
+      "windingConsistent": true,
+      "connectedComponents": 1,
+      "euler": 2,
+      "nonManifoldOrBoundaryEdges": 0,
+      "degenerateFaces": 0,
+      "insideCenterlinePoints": 311,
+      "totalCenterlinePoints": 311,
+      "componentsAtRadius6_8_10": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "mode": "co",
+      "spacing": 0.2,
+      "blendWidth": 0.24,
+      "volume": 380.7887570225582,
+      "faces": 38248,
+      "watertight": true,
+      "windingConsistent": true,
+      "connectedComponents": 1,
+      "euler": 2,
+      "nonManifoldOrBoundaryEdges": 0,
+      "degenerateFaces": 0,
+      "insideCenterlinePoints": 311,
+      "totalCenterlinePoints": 311,
+      "componentsAtRadius6_8_10": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "mode": "co",
+      "spacing": 0.1,
+      "blendWidth": 0,
+      "volume": 381.54684858848304,
+      "faces": 153252,
+      "watertight": true,
+      "windingConsistent": true,
+      "connectedComponents": 1,
+      "euler": 2,
+      "nonManifoldOrBoundaryEdges": 0,
+      "degenerateFaces": 0,
+      "insideCenterlinePoints": 311,
+      "totalCenterlinePoints": 311,
+      "componentsAtRadius6_8_10": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "mode": "co",
+      "spacing": 0.1,
+      "blendWidth": 0.24,
+      "volume": 381.8603857111951,
+      "faces": 152920,
+      "watertight": true,
+      "windingConsistent": true,
+      "connectedComponents": 1,
+      "euler": 2,
+      "nonManifoldOrBoundaryEdges": 0,
+      "degenerateFaces": 0,
+      "insideCenterlinePoints": 311,
+      "totalCenterlinePoints": 311,
+      "componentsAtRadius6_8_10": [
+        4,
+        4,
+        4
+      ]
+    }
+  ],
+  "exportReload": [
+    {
+      "mode": "right",
+      "faces": 153252,
+      "watertight": true,
+      "euler": 2
+    },
+    {
+      "mode": "left",
+      "faces": 161332,
+      "watertight": true,
+      "euler": 2
+    },
+    {
+      "mode": "co",
+      "faces": 153252,
+      "watertight": true,
+      "euler": 2
+    }
+  ],
+  "limits": [
+    "No independent original CCTA acquired. Zenodo DNS failure, ASOCA registration required.",
+    "Case329 is development data, not held out.",
+    "True peri-crux and epicardial course unconfirmed.",
+    "Sphere-cut connected components not clinical ostial separation.",
+    "Capped local model not stitched to full tree, no actual browser integration or clinical shape approval.",
+    "Right/co proximal geometry identical in crop, not independent anatomy."
+  ],
+  "references": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5786031/",
+    "https://doi.org/10.1038/s41598-023-40257-8",
+    "https://zenodo.org/records/23894668",
+    "https://reshare.ukdataservice.ac.uk/855916/",
+    "https://doi.org/10.1038/s41597-023-02016-2"
+  ]
+}
