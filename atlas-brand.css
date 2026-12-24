@@ -1,0 +1,29 @@
+/* Official Coronary Atlas mark. Keep the approved compact B+ header and its controls. */
+.app-header .atlas-brand{
+  display:flex;
+  align-items:center;
+  gap:clamp(6px,1vw,12px);
+  min-width:0;
+}
+.app-header .atlas-logo{
+  display:block;
+  flex:none;
+  width:clamp(54px,5.2vw,72px);
+  height:auto;
+  aspect-ratio:1;
+  object-fit:contain;
+  background:#fff;
+  border-radius:8px;
+}
+.app-header .atlas-brand-title{min-width:0}
+@media(max-width:670px){
+  .app-header .atlas-logo{width:48px;border-radius:6px}
+  .app-header .atlas-brand .eyebrow{letter-spacing:.04em}
+  html[lang=en] .app-header .atlas-brand h1{font-size:clamp(16px,4.6vw,19px);overflow-wrap:anywhere}
+}
+@media(max-width:350px){
+  .app-header .atlas-logo{width:40px}
+  .app-header .atlas-brand{gap:5px}
+  .app-header .atlas-brand h1{font-size:17px}
+  html[lang=en] .app-header .atlas-brand h1{font-size:16px}
+}
