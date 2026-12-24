@@ -1,0 +1,63 @@
+/* B projection workbench: controls stay with the view; teaching aids are secondary. */
+html.compare-open,html.compare-open body{overflow:hidden;overscroll-behavior:none}
+.view .view-controls{padding:7px 10px;gap:4px;border-top:1px solid var(--line)}
+.view-controls .slider-row{min-height:40px;gap:6px;grid-template-columns:83px minmax(0,1fr) 45px}
+.view-controls input[type=range]{min-width:0;width:100%;margin:0;min-height:40px}
+.view-controls .gfx-arm{padding:6px 0 1px;border-top:1px solid var(--line);border-bottom:0}
+.view-controls .gfx-arm-text{font-size:12px}
+.view-learning{border-top:1px solid var(--line)}
+.view-learning summary{min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;cursor:pointer;font-size:13px;font-weight:650;background:var(--panel);color:var(--ink)}
+.view-learning summary::after{content:'+';color:var(--muted)}
+.view-learning[open] summary::after{content:'−'}
+.view-learning .gfx-aids{border-top:0}
+.shortcuts-left{flex-wrap:wrap}
+#compareOpen{background:var(--control);color:var(--ink);border-color:var(--line);font-weight:650;white-space:nowrap}
+#projectionCompare{box-sizing:border-box;position:fixed;inset:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;border:0;background:var(--bg);color:var(--ink);padding: max(6px,env(safe-area-inset-top)) max(7px,env(safe-area-inset-right)) max(6px,env(safe-area-inset-bottom)) max(7px,env(safe-area-inset-left));overflow:hidden}
+#projectionCompare[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:5px}
+.compare-bar{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}
+.compare-title{min-width:0;display:flex;flex-direction:column;line-height:1.25}
+.compare-title strong{font-size:15px}
+#compareSelection{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:34vw}
+.compare-target{display:flex;align-items:center;gap:3px;flex:none}
+.compare-target button,.compare-close{min-height:44px;padding:5px 9px;font-size:13px}
+.compare-target button{min-width:44px}
+.compare-target .compare-adjust-label{font-size:11px;color:var(--muted);font-weight:650}
+.compare-close{white-space:nowrap}
+#compareViews{min-height:0;min-width:0;overflow:hidden}
+#compareViews .views{height:100%;min-height:0;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr);gap:5px}
+#compareViews .view{display:grid;grid-template-rows:auto minmax(0,1fr);min-height:0;min-width:0;border-radius:8px;border-width:2px}
+#compareViews .view.compare-active{border-color:var(--accent)}
+#compareViews .view-head{padding:3px 7px;min-height:40px}
+#compareViews .view-head strong{font-size:clamp(12px,2vw,17px)}
+#compareViews .view-head .eyebrow{font-size:10px}
+#compareViews .view-head select{min-height:36px;max-width:54%;padding:3px 5px;font-size:12px}
+#compareViews .screen{height:100%;min-height:0;width:100%}
+#compareViews .view-learning,#compareViews .atlas-heart-ref{display:none!important}
+#compareDock{min-width:0;min-height:0;max-height:45dvh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+#compareDock .view-controls{padding:5px 8px;display:grid;gap:2px}
+#compareDock .slider-row{min-height:35px;grid-template-columns:82px minmax(0,1fr) 45px;gap:6px}
+#compareDock input[type=range]{min-height:35px}
+#compareDock .view-actions{display:flex;flex-wrap:nowrap;gap:4px}
+#compareDock .view-actions button{min-height:38px;font-size:12px;white-space:nowrap}
+#compareDock .view-jump,#compareDock .note,#compareDock .qa-metric,#compareDock .gfx-arm{display:none!important}
+#compareDock .pan-steps:not([hidden]){font-size:11px}
+#compareDock .pan-steps summary{min-height:30px;font-size:11px}
+#compareDock .pan-steps button{min-height:34px}
+@media(max-width:650px) and (orientation:portrait){
+ #compareViews .views{grid-template-columns:1fr;grid-template-rows:repeat(2,minmax(0,1fr))}
+ #compareSelection{max-width:35vw}
+}
+@media (orientation:landscape) and (max-height:610px){
+ #projectionCompare[open]{grid-template-columns:minmax(0,1fr) minmax(190px,30vw);grid-template-rows:auto minmax(0,1fr)}
+ .compare-bar{grid-column:1/-1}
+ #compareDock{max-height:100%;align-self:stretch}
+ #compareDock .view-actions{flex-wrap:wrap}
+}
+@media(min-width:900px) and (min-height:611px){
+ #compareDock{width:min(780px,100%);justify-self:center}
+ #compareDock .view-controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px}
+ #compareDock .view-actions{justify-content:flex-start;align-items:center}
+}
+
+#compareViews .view:not(.compare-active) .screen{cursor:pointer}
+@media(max-width:390px){.compare-target .compare-adjust-label{max-width:50px;line-height:1.15;text-align:center;font-size:10px}.compare-target button{padding-inline:5px;min-width:44px}.compare-title strong{font-size:14px}}

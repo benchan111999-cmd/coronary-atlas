@@ -1,6 +1,21 @@
-<!doctype html><html lang="zh-Hant-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Coronary Angiography Atlas | Henry HUNG, RN</title><meta name="description" content="Scientific data-based coronary anatomy and virtual C-arm education. Educational research prototype."><meta name="author" content="Henry HUNG, RN"><style>
+<!doctype html><html lang="zh-Hant-HK"><head><script>
+try{document.documentElement.dataset.theme=localStorage.getItem('atlas.theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{document.documentElement.dataset.theme='light'}
+try{if(location.pathname.endsWith('/')&&localStorage.getItem('atlas.language')==='en')location.replace('en.html'+location.search+location.hash)}catch{}
+</script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Coronary Angiography Atlas | Henry HUNG, RN</title><meta name="description" content="Scientific data-based coronary anatomy and virtual C-arm education. Clinical Education Edition."><meta name="author" content="Henry HUNG, RN"><style>
 :root{color-scheme:dark;--bg:#10171b;--panel:#151f24;--line:#304047;--muted:#a2b4ba;--accent:#9fdfcd;--gold:#f0c779}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#eef3f2;font:15px/1.6 system-ui,-apple-system,BlinkMacSystemFont,'Noto Sans TC',sans-serif}main{max-width:1500px;margin:auto;padding:24px clamp(14px,3vw,42px) 48px}header{display:flex;justify-content:space-between;align-items:end;gap:16px;border-bottom:1px solid var(--line);padding-bottom:22px}h1{font-size:clamp(30px,5vw,56px);font-weight:580;letter-spacing:-.055em;line-height:1.08;margin:6px 0 12px}h2,h3,p{margin:0}h2{font-size:20px;font-weight:620}h3{font-size:15px}.eyebrow{font:600 11px/1.4 ui-monospace,monospace;letter-spacing:.14em;color:var(--accent)}.muted,small{color:var(--muted)}.state{font-size:12px;color:var(--gold);text-align:right;max-width:240px}.toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:18px 0}.group{display:flex;flex-wrap:wrap;gap:6px}button,select{font:inherit;color:inherit;background:#1b292f;border:1px solid var(--line);border-radius:7px;padding:8px 13px;cursor:pointer}button:hover,select:hover{border-color:var(--accent)}button.active{background:var(--accent);color:#142c28;border-color:var(--accent);font-weight:700}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 252px;gap:16px}.views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;min-width:0}.view{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;min-width:0}.view-head{display:flex;align-items:center;justify-content:space-between;padding:14px 14px 10px;gap:10px}.view-head strong{font-size:18px;letter-spacing:-.035em;line-height:1.2}.view-head select{max-width:48%;font-size:12px;padding:6px}.screen{position:relative;height:clamp(300px,36vw,490px);background:#090f12;overflow:hidden;touch-action:none}.screen canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.screen .overlay{pointer-events:none}.screen .hit{pointer-events:auto;cursor:crosshair}.view-controls{padding:14px;display:grid;gap:10px}.slider-row{display:grid;grid-template-columns:92px 1fr 52px;align-items:center;gap:8px;font-size:12px;color:var(--muted)}input[type=range]{width:100%;accent-color:var(--accent);margin:0}.slider-row output{text-align:right;color:#eff4f3;font:600 12px ui-monospace,monospace}.note{font-size:12px;min-height:38px;color:var(--muted);border-top:1px solid var(--line);padding-top:8px}.side{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px;display:flex;flex-direction:column;gap:12px}.segments{display:grid;gap:4px;max-height:410px;overflow:auto}.seg{display:flex;align-items:center;text-align:left;gap:9px;font-size:13px;padding:7px 9px;border-color:transparent;background:transparent}.seg.active{background:#2c4248;color:#fff;border-color:#5d7d81}.swatch{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none}.seg small{margin-left:auto;font-size:10px}.details{border-top:1px solid var(--line);padding-top:12px;font-size:13px;min-height:80px}.details strong{color:var(--accent)}.bottom{margin-top:24px;border-top:1px solid var(--line);padding-top:20px;display:grid;grid-template-columns:1.1fr 1fr;gap:26px;font-size:13px;color:var(--muted)}.bottom h2{color:#ecf5f1;margin-bottom:8px}.bottom a{color:var(--accent)}.bottom p+p{margin-top:9px}.tag{display:inline-block;color:var(--accent);border:1px solid #395951;border-radius:99px;padding:3px 8px;font-size:11px;white-space:nowrap}.toggle{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}.toggle input{accent-color:var(--accent)}@media(max-width:980px){.workspace{grid-template-columns:1fr}.side{display:grid;grid-template-columns:1fr 1fr}.side h2,.side .hint{grid-column:1/-1}.segments{grid-template-columns:repeat(2,minmax(0,1fr));max-height:300px}.screen{height:clamp(300px,48vw,450px)}}@media(max-width:610px){header{align-items:start;flex-direction:column}.state{text-align:left}.views,.bottom{grid-template-columns:1fr}.screen{height:350px}.side{display:flex}.toolbar{align-items:start}.view-head strong{font-size:17px}}
-.language{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}.language a{color:var(--accent);border:1px solid var(--line);padding:5px 11px;border-radius:7px;text-decoration:none}.language a[aria-current=page]{background:var(--accent);color:#142c28}.credit{margin-top:12px;color:var(--muted);font-size:12px}.release-note{margin:16px 0 0;padding:10px 13px;border-left:3px solid var(--gold);color:var(--muted);font-size:13px}.site-footer{margin-top:20px;border-top:1px solid var(--line);padding-top:14px;font-size:12px;color:var(--muted)}.site-footer a{color:var(--accent)}.qa-bar{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:12px 0 15px}.qa-bar input[type=range]{width:min(180px,35vw)}.qa-bar .muted{font-size:12px}.qa-metric{border-top:1px solid var(--line);padding-top:8px;font-size:12px;color:var(--accent);font-variant-numeric:tabular-nums}.reference{border-top:1px solid var(--line);padding:10px 14px;color:var(--muted);font-size:12px}.reference summary{cursor:pointer;color:var(--accent);padding:6px 0}.reference img{display:block;max-width:100%;max-height:300px;object-fit:contain;margin:10px auto;background:#090f12}.reference img[hidden]{display:none}.reference a{color:var(--accent)}.reference input{max-width:100%;margin:8px 0}.reference button{font-size:12px}.qa-links a{color:var(--accent)}.screen canvas{max-width:100%}@media(pointer:coarse){button,select,.seg{min-height:44px}.slider-row{min-height:36px}.screen{touch-action:pan-y}.screen.drag-enabled{touch-action:none}.view-controls{gap:12px}.qa-bar{gap:12px}}@media(max-width:610px){.screen{height:clamp(330px,95vw,470px)}.view-head select{max-width:52%}.toolbar .group{flex-wrap:wrap}.qa-bar input[type=range]{width:45vw}.slider-row{grid-template-columns:90px 1fr 50px}}.composite-warning{display:none;margin:0 0 14px;padding:10px 12px;border-left:3px solid var(--gold);font-size:13px;color:var(--muted)}.composite-warning.visible{display:block}.branch-source{font-size:12px;color:var(--gold)}.branch-source a{color:var(--accent)}.side .seg small{white-space:nowrap}.anatomy-panel{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 14px}.anatomy-head,.anatomy-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.anatomy-head{justify-content:space-between}.anatomy-controls{margin-top:10px}.anatomy-controls label{display:flex;gap:6px;align-items:center;font-size:13px}.anatomy-status{font-size:12px;color:var(--muted);margin:9px 0}.anatomy-status a{color:var(--accent)}#anatomyLegend{font-size:12px}#anatomyLegend span{font-weight:700;margin-right:8px}.legend-lv{color:#d28a8b}.legend-rv{color:#739cce}.legend-ao{color:#d4b269}.screen .anatomy-canvas{pointer-events:none}@media(max-width:610px){.side .segments{max-height:220px}.view-head select{min-height:40px}.view-controls .note{min-height:0}.toolbar{gap:8px}.screen{touch-action:pan-y}.screen.drag-enabled{touch-action:none}}.screen .overlay{pointer-events:none}.dominance-panel{padding:12px 14px;margin:12px 0;border:1px solid var(--line);border-radius:12px}.dominance-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.dominance-panel p{margin:7px 0 0;font-size:13px}.dominance-panel button{min-height:42px}@media(max-width:550px){.dominance-controls{gap:6px}.dominance-controls .group{width:100%;display:flex}.dominance-controls button{flex:1;padding:8px 5px;font-size:12px}}</style></head><body><main><header><div><div class="eyebrow">CORONARY / PROJECTION LAB · 01</div><h1>Coronary Angiography Atlas</h1><p class="muted">冠狀動脈造影圖譜 · Virtual C-arm</p><p class="credit">Henry HUNG, RN · 0.3.0-beta.1</p><nav class="language" aria-label="Language"><a href="index.html" lang="zh-Hant-HK" aria-current="page">繁體中文</a><a href="en.html" lang="en">English</a></nav></div><div class="state" id="engine">離線投影模式<br>正在檢查 Three.js</div></header><p class="release-note">教學 Beta 版｜供 CCL 督導下學習冠脈分段、供應型態及投照原理。代表性合成模型，非病人專屬解剖、診斷、精確投照選擇或 PCI 規劃。 <a href="EDUCATION_BETA_REVIEW.md">證據與限制</a></p><section class="dominance-panel"><div class="dominance-controls"><strong>冠脈優勢型</strong><div class="group" role="group" aria-label="冠脈優勢型"><button data-dominance="right" aria-pressed="true" class="active">右冠優勢型</button><button data-dominance="left" aria-pressed="false">左冠優勢型</button><button data-dominance="co" aria-pressed="false">共同供應型（CAG）</button></div></div><p class="muted" id="dominanceNote" role="status">RCA 發出 PDA 及主要 PLB。</p></section><div class="toolbar"><div class="group" id="arteries"><button data-tree="RCA" class="active">RCA</button><button data-tree="LCA">LCA</button><button data-tree="BOTH">全冠脈</button></div><div class="group" id="modes"><button data-mode="angio" class="active">造影示意</button><button data-mode="segment">分段色彩</button><button data-mode="3d">3D 表面</button><button data-mode="fused">融合管腔</button></div><label class="toggle"><input type="checkbox" id="labels" checked>血管標籤</label><label class="toggle"><input type="checkbox" id="variants">Ramus 解剖變異</label><label class="toggle"><input type="checkbox" id="atlasBranches" checked autocomplete="off">額外圖譜分支（AM／Conus／RV／Septal）</label><button id="reset">重設</button></div><p class="muted" id="fusionStatus" role="status" hidden></p><p id="compositeWarning" class="composite-warning" role="status">星號側支為解剖圖譜衍生教學曲線。主幹及 OM／Diagonal 保留 CCTA；部分側支按地標修訂。S1* 已修訂為代表性教學走向；仍待真實造影驗證。 <a href="REFINEMENT_ALPHA.md" style="color:var(--accent)">來源與限制</a></p><section class="workspace"><div class="views" id="views"></div><aside class="side"><h2>血管辨認</h2><p class="hint muted" style="font-size:12px">點選分段，兩個投照畫面同步突出。</p><div class="segments" id="segments"></div><div class="details" id="details"></div></aside></section><section class="bottom"><div><h2>投照學習重點</h2><p>RCA：LAO straight 觀察近段；當 PDA 由 RCA 發出時，LAO／AP Cranial 比較 Crux 及分叉。LCA：Caudal 觀察 LM／LCx／OM，Cranial 觀察 LAD／Diagonal／Septal。實際最佳角度因人而異。 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1768997/">造影文獻</a>.</p></div><div><h2>分支及模型限制</h2><p>星號為圖譜衍生代表性分支。S1* 並非經核實的第一主要室間隔穿支；SA／AV nodal arteries 未重建。管徑、分段及座標方向未經臨床驗證。 <a href="ANGIO_ALPHA6.md">來源及驗證</a>.</p></div></section><section class="bottom"><div><h2>數據來源與模型限制</h2><p><span class="tag">CCTA cohort mean</span> Yang et al. Nature Communications 16, 10616 (2025). 16,300 人研究之平均冠脈中心線，使用原始公開 <a href="https://github.com/MEI243/PS-CTA-Plaque-Atlas/blob/main/sample_data/average_shape_results/mean_TREE_shapes.json">mean_TREE_shapes.json</a> 的抽樣座標及分叉點（四捨五入至 0.01）。<a href="https://doi.org/10.1038/s41467-025-64940-8">研究全文</a>。</p><p>中心線平均模型並非單一正常病人；三種供應型態不等於全部解剖變異。Ramus 為選用代表性變異；融合模式移除內部交疊表面，真實分叉形態仍待驗證。左側遠段 LCx 及 L-PDA† 屬教學重建。血管半徑為教學估值，按路徑連續過渡；p/m/d 邊界是近似標記。原始研究不含 Conus、SA/AV nodal、RV/acute marginal 及 septal perforator 中心線；星號為另行標示的 BodyParts3D 衍生合成分支。</p></div><div><h2>投照方法</h2><p>以同一套三維座標作正交投影（雙畫面在相同尺寸及放大設定下使用一致比例），依 <a href="https://dicom.nema.org/medical/dicom/2026c/output/chtml/part03/sect_C.8.7.5.html">DICOM XA</a>：LAO/CRA 正角、RAO/CAU 負角。依解剖推定原始軸為 LPS，尚未以原始 CCTA 或同病例 CAG 校準。投照角度參考 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1768997/">Di Mario & Sutaria, Heart 2005</a>。</p><p>造影模式為管腔投影示意，非物理 X-ray / DRR。不是診斷或 PCI 規劃工具。Three.js 需要網絡載入；如不可用，保留相同中心線的 Canvas 投影及操作。</p></div></section><section class="bottom"><div><h2>冠脈分段地標</h2><p>按 SCCT 2026：RCA 以右室銳緣及其路徑中點分段；LAD 以第一大型 Septal branch 及其至心尖的中點分段；LCx 以 OM1 分段。此模型 AM*、S1* 和 LAD 末端僅為教學近似。SYNTAX 遠段 LCx 定義有別。 <a href="https://doi.org/10.1016/j.jcct.2026.08.014">SCCT 2026</a>.</p></div><div><h2>後外側分支</h2><p>† L-PLB 已按左冠及共同優勢型獨立重建；L-PDA 近端獨立重建，僅共用遠端室間溝參考地標，兩者仍待臨床驗證。 <a href="TERMINAL_BIFURCATION_ALPHA12.md">分段及驗證紀錄</a>.</p></div></section><footer class="site-footer">教學平台作者：Henry HUNG, RN · 2026 · 0.3.0-beta.1<br>科學數據：Yang et al.（2025）；原始資料版權及授權見 <a href="NOTICE.txt">NOTICE</a> ／ <a href="THIRD_PARTY_LICENSE.txt">Apache 2.0</a>。<br>切換語言會重設投照畫面。<br>Starred branches: BodyParts3D © The Database Center for Life Science, via <a href="https://github.com/samuelheuts/GraftViewer">GraftViewer</a> (AM*) and <a href="https://github.com/jixiangying/anatomy/tree/main/isa_BP3D_4.0_obj_99">BodyParts3D 4.0 OBJ mirror</a>; <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/">CC BY-SA 2.1 Japan</a>; <a href="SIDE_BRANCHES.md">配接記錄</a>.<br>原有 3D 表面模式使用獨立管道；融合管腔使用固定連續網格，分叉交界可列出多個候選。 <a href="LUMEN_ALPHA5.md">修訂及限制</a>.</footer></main><script>
+.language{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}.language a{color:var(--accent);border:1px solid var(--line);padding:5px 11px;border-radius:7px;text-decoration:none}.language a[aria-current=page]{background:var(--accent);color:#142c28}.credit{margin-top:12px;color:var(--muted);font-size:12px}.release-note{margin:16px 0 0;padding:10px 13px;border-left:3px solid var(--gold);color:var(--muted);font-size:13px}.site-footer{margin-top:20px;border-top:1px solid var(--line);padding-top:14px;font-size:12px;color:var(--muted)}.site-footer a{color:var(--accent)}.qa-bar{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:12px 0 15px}.qa-bar input[type=range]{width:min(180px,35vw)}.qa-bar .muted{font-size:12px}.qa-metric{border-top:1px solid var(--line);padding-top:8px;font-size:12px;color:var(--accent);font-variant-numeric:tabular-nums}.reference{border-top:1px solid var(--line);padding:10px 14px;color:var(--muted);font-size:12px}.reference summary{cursor:pointer;color:var(--accent);padding:6px 0}.reference img{display:block;max-width:100%;max-height:300px;object-fit:contain;margin:10px auto;background:#090f12}.reference img[hidden]{display:none}.reference a{color:var(--accent)}.reference input{max-width:100%;margin:8px 0}.reference button{font-size:12px}.qa-links a{color:var(--accent)}.screen canvas{max-width:100%}@media(pointer:coarse){button,select,.seg{min-height:44px}.slider-row{min-height:36px}.screen{touch-action:pan-y}.screen.drag-enabled{touch-action:none}.view-controls{gap:12px}.qa-bar{gap:12px}}@media(max-width:610px){.screen{height:clamp(330px,95vw,470px)}.view-head select{max-width:52%}.toolbar .group{flex-wrap:wrap}.qa-bar input[type=range]{width:45vw}.slider-row{grid-template-columns:90px 1fr 50px}}.composite-warning{display:none;margin:0 0 14px;padding:10px 12px;border-left:3px solid var(--gold);font-size:13px;color:var(--muted)}.composite-warning.visible{display:block}.branch-source{font-size:12px;color:var(--gold)}.branch-source a{color:var(--accent)}.side .seg small{white-space:nowrap}.anatomy-panel{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 14px}.anatomy-head,.anatomy-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.anatomy-head{justify-content:space-between}.anatomy-controls{margin-top:10px}.anatomy-controls label{display:flex;gap:6px;align-items:center;font-size:13px}.anatomy-status{font-size:12px;color:var(--muted);margin:9px 0}.anatomy-status a{color:var(--accent)}#anatomyLegend{font-size:12px}#anatomyLegend span{font-weight:700;margin-right:8px}.legend-lv{color:#d28a8b}.legend-rv{color:#739cce}.legend-ao{color:#d4b269}.screen .anatomy-canvas{pointer-events:none}@media(max-width:610px){.side .segments{max-height:220px}.view-head select{min-height:40px}.view-controls .note{min-height:0}.toolbar{gap:8px}.screen{touch-action:pan-y}.screen.drag-enabled{touch-action:none}}.screen .overlay{pointer-events:none}.dominance-panel{padding:12px 14px;margin:12px 0;border:1px solid var(--line);border-radius:12px}.dominance-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.dominance-panel p{margin:7px 0 0;font-size:13px}.dominance-panel button{min-height:42px}@media(max-width:550px){.dominance-controls{gap:6px}.dominance-controls .group{width:100%;display:flex}.dominance-controls button{flex:1;padding:8px 5px;font-size:12px}}</style><link rel="stylesheet" href="beta2.css"><link rel="stylesheet" href="workbench.css"><link rel="stylesheet" href="atlas-graphics.css?v=b3"><link rel="stylesheet" href="compare-layout.css?v=2"><link rel="stylesheet" href="compact-toolbar.css?v=2"><link rel="stylesheet" href="heart-reference.css"><script src="heart-reference.js"></script></head><body><main><header class="app-header"><div>
+<div class="eyebrow">臨床教學版</div><h1>冠狀動脈造影圖譜</h1>
+
+</div><div class="header-tools">
+<button type="button" id="themeSwitch" data-theme-current="light" aria-label="切換明暗主題" title="切換明暗主題"></button>
+<nav class="language" aria-label="語言"><a href="index.html" lang="zh-Hant-HK" aria-current="page">繁體中文</a><a href="en.html" lang="en">English</a><select id="languageSelect" aria-label="語言"><option value="index.html" selected>繁中</option><option value="en.html">English</option></select></nav>
+</div><span id="engine" hidden></span></header><section class="dominance-panel"><div class="dominance-controls"><strong>冠脈優勢型</strong><div class="group" role="group" aria-label="冠脈優勢型"><button data-dominance="left" aria-pressed="false">左優勢型</button><button data-dominance="right" aria-pressed="true" class="active">右優勢型</button><button data-dominance="co" aria-pressed="false">均衡優勢型</button></div></div><p class="muted" id="dominanceNote" role="status">RCA 發出 PDA 及主要 PLB。</p><div class="coronary-range"><strong id="artery-scope-label">顯示範圍</strong><div class="group" id="arteries" role="group" aria-labelledby="artery-scope-label"><button type="button" data-tree="LCA" aria-pressed="false">左冠動脈</button><button type="button" data-tree="RCA" aria-pressed="true" class="active">右冠動脈</button><button type="button" data-tree="BOTH" aria-pressed="false">全冠動脈</button></div></div><div class="compact-mode"><strong>顯示模式</strong><div class="group" id="modes" role="group" aria-label="顯示模式"><button type="button" data-mode="fused" aria-pressed="true" class="active">分段色彩</button><button type="button" data-mode="angio" aria-pressed="false">造影示意</button></div></div></section><div class="toolbar compact-actions" aria-label="影像工具"><button type="button" id="playContrast" aria-label="播放充填">充填</button><button type="button" data-vessel-picker aria-label="選取血管">血管</button>
+<details id="displayOptions"><summary aria-label="顯示選項">設定</summary><div class="options-sheet"><label class="toggle"><input type="checkbox" id="labels" checked>血管標籤</label><label class="toggle"><input type="checkbox" id="variants">顯示中間支（RI）</label><label class="toggle" id="extraBranchesControl"><input type="checkbox" id="atlasBranches" checked autocomplete="off">額外圖譜分支</label><label class="toggle"><input type="checkbox" id="gfxOrientation" checked>C-arm 投照方向</label><label class="toggle"><input type="checkbox" id="gfxIntervals" checked>分段圖例及界線</label><label class="toggle"><input type="checkbox" id="gfxHeart">獨立心臟解剖參考</label><div id="fillControls"></div><button id="reset">重設</button></div></details></div>
+<div class="compact-status"><p class="micro-muted">教學示意，非病人影像。</p><span id="modelSelection" role="status" aria-atomic="true">未選血管</span></div>
+<dialog id="vesselPicker" aria-labelledby="vesselPickerTitle"><div class="picker-title"><h2 id="vesselPickerTitle">選取血管</h2><button type="button" data-picker-close>關閉</button></div><label for="vesselSearch">血管名稱或縮寫</label><input id="vesselSearch" type="search" autocomplete="off" placeholder="例如 dLCx"><div id="pickerList"></div><p id="pickerEmpty" hidden>找不到相符血管。</p></dialog>
+<p class="muted" id="fusionStatus" role="status" hidden></p><p id="compositeWarning" hidden></p><section class="workspace"><div class="main-views"><div class="views" id="views"></div></div><aside class="side"><h2>血管辨認</h2><p class="hint muted" style="font-size:12px">點選分段，兩個投照畫面同步突出。</p><div class="segments" id="segments"></div><div class="details" id="details"></div><button type="button" id="septalCompare">LAD／PDA 室間隔穿支對照</button></aside></section><section class="support" aria-label="學習資料"><details class="support-panel" id="glossary"><summary>詞彙表</summary><div class="support-content"><label for="glossary-filter">搜尋詞彙或縮寫</label><input type="search" id="glossary-filter" class="glossary-filter" autocomplete="off" placeholder="例如：銳緣支、AM"><p class="glossary-empty" role="status" hidden>找不到相符詞彙。</p><div class="glossary-group"><h3>血管</h3><ul class="glossary-list"><li data-term="右冠狀動脈 Right coronary artery RCA"><strong>RCA</strong> · 右冠狀動脈</li><li data-term="左冠狀動脈系統 Left coronary artery system LCA"><strong>LCA</strong> · 左冠狀動脈系統</li><li data-term="左主幹 Left main coronary artery LM"><strong>LM</strong> · 左主幹</li><li data-term="左前降支 Left anterior descending artery LAD"><strong>LAD</strong> · 左前降支</li><li data-term="左迴旋支 Left circumflex artery LCx"><strong>LCx</strong> · 左迴旋支</li><li data-term="對角支 Diagonal branch D1 / D2"><strong>D1 / D2</strong> · 對角支</li><li data-term="鈍緣支 Obtuse marginal branch OM1 / OM2"><strong>OM1 / OM2</strong> · 鈍緣支</li><li data-term="中間支 Ramus intermedius RI / Ramus"><strong>RI / Ramus</strong> · 中間支</li><li data-term="後降支 Posterior descending artery PDA"><strong>PDA</strong> · 後降支</li><li data-term="右冠／左迴旋支起源的後降支 PDA arising from the RCA / LCx R-PDA / L-PDA"><strong>R-PDA / L-PDA</strong> · 右冠／左迴旋支起源的後降支</li><li data-term="後外側支 Posterolateral branch PLB"><strong>PLB</strong> · 後外側支</li><li data-term="右／左後外側支 Right / left posterolateral branch R-PLB / L-PLB"><strong>R-PLB / L-PLB</strong> · 右／左後外側支</li><li data-term="銳緣支（又稱右緣支） Acute marginal branch (right marginal branch) AM"><strong>AM</strong> · 銳緣支（又稱右緣支）</li><li data-term="圓錐支 Conus branch Conus"><strong>Conus</strong> · 圓錐支</li><li data-term="右室支 Right ventricular branch RV branch / RV1"><strong>RV branch / RV1</strong> · 右室支</li><li data-term="終末右室支 Terminal right ventricular branch RVt1† / RVt2†"><strong>RVt1† / RVt2†</strong> · 終末右室支</li><li data-term="室間隔穿支（左前降支／後降支） Septal perforating branch (LAD / PDA) S1*–S3* / PS1*–PS2*"><strong>S1*–S3* / PS1*–PS2*</strong> · 室間隔穿支（左前降支／後降支）</li><li data-term="竇房結支／房室結支 Sinoatrial / atrioventricular nodal artery SA nodal / AV nodal"><strong>SA nodal / AV nodal</strong> · 竇房結支／房室結支</li></ul></div><div class="glossary-group"><h3>解剖與優勢型</h3><ul class="glossary-list"><li data-term="近段／中段／遠段 Proximal / mid / distal p / m / d"><strong>p / m / d</strong> · 近段／中段／遠段</li><li data-term="冠狀動脈開口 Coronary ostium RCA / LCA ostium"><strong>RCA / LCA ostium</strong> · 冠狀動脈開口</li><li data-term="左主幹分叉／三分叉 Left main bifurcation / trifurcation LM bifurcation / trifurcation"><strong>LM bifurcation / trifurcation</strong> · 左主幹分叉／三分叉</li><li data-term="左／右房室溝 Left / right atrioventricular groove Left / right AV groove"><strong>Left / right AV groove</strong> · 左／右房室溝</li><li data-term="前室間溝 Anterior interventricular groove Anterior IV groove"><strong>Anterior IV groove</strong> · 前室間溝</li><li data-term="下方室間溝（後室間溝） Inferior (posterior) interventricular groove Inferior IV groove"><strong>Inferior IV groove</strong> · 下方室間溝（後室間溝）</li><li data-term="右心室銳緣 Acute margin of the right ventricle Acute margin"><strong>Acute margin</strong> · 右心室銳緣</li><li data-term="心尖 Apex of the heart Apex"><strong>Apex</strong> · 心尖</li><li data-term="心臟十字部／附近 Crux of the heart / region around the crux Crux / peri-crux"><strong>Crux / peri-crux</strong> · 心臟十字部／附近</li><li data-term="冠脈優勢型 Coronary dominance —">冠脈優勢型</li><li data-term="右優勢型／左優勢型 Right dominance / left dominance Right / Left"><strong>Right / Left</strong> · 右優勢型／左優勢型</li><li data-term="均衡優勢型 Co-dominance Co-dominance"><strong>Co-dominance</strong> · 均衡優勢型<small>本圖採 STS 示例：RCA → PDA、LCx → 左後外側支；不代表兩側血流各半。</small></li></ul></div><div class="glossary-group"><h3>投照</h3><ul class="glossary-list"><li data-term="冠狀動脈造影 Coronary angiography CAG"><strong>CAG</strong> · 冠狀動脈造影</li><li data-term="電腦掃描冠狀動脈造影 Coronary CT angiography CCTA"><strong>CCTA</strong> · 電腦掃描冠狀動脈造影</li><li data-term="左前斜／右前斜投照 Left / right anterior oblique projection LAO / RAO"><strong>LAO / RAO</strong> · 左前斜／右前斜投照</li><li data-term="頭傾／足傾 Cranial / caudal angulation CRA / CAU"><strong>CRA / CAU</strong> · 頭傾／足傾</li><li data-term="前後位／左側位 Anteroposterior / left lateral projection AP / Left lateral"><strong>AP / Left lateral</strong> · 前後位／左側位</li><li data-term="左前斜足傾（蜘蛛位） LAO caudal (spider view) LAO spider"><strong>LAO spider</strong> · 左前斜足傾（蜘蛛位）</li><li data-term="左／右前斜（無頭足傾） Left / right anterior oblique without cranial or caudal tilt LAO straight / RAO straight"><strong>LAO straight / RAO straight</strong> · 左／右前斜（無頭足傾）</li><li data-term="投影縮短／血管重疊 Foreshortening / vessel overlap —">投影縮短／血管重疊</li></ul></div><div class="glossary-group"><h3>顯示</h3><ul class="glossary-list"><li data-term="全冠脈 Both coronary systems Both"><strong>Both</strong> · 全冠脈</li><li data-term="造影示意 Angiographic schematic —">造影示意</li><li data-term="分段色彩 Colour-coded segments —">分段色彩</li><li data-term="融合管腔 Fused lumen —">融合管腔</li><li data-term="額外圖譜分支 Additional atlas branches —">額外圖譜分支</li><li data-term="造影劑充填示意 Simulated contrast filling —">造影劑充填示意</li></ul></div></div></details><details class="support-panel" id="references"><summary>參考資料</summary><div class="support-content"><h3>冠脈分段與優勢型</h3><ul><li><a href="https://doi.org/10.1016/j.jcct.2026.08.014">SCCT 冠脈分段共識（2026）</a></li><li><a href="https://www.sts.org/sites/default/files/ACSD_Training%20ManualV2-9_April2020.pdf#page=93">STS 資料字典：冠脈優勢型</a></li></ul><h3>造影投照</h3><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1768997/">Di Mario &amp; Sutaria, Heart (2005)</a></li><li><a href="https://dicom.nema.org/medical/dicom/2026c/output/chtml/part03/sect_C.8.7.5.html">DICOM XA：投照方向與角度</a></li></ul><h3>模型資料及授權</h3><ul><li><a href="https://doi.org/10.1038/s41467-025-64940-8">Yang et al., Nature Communications 16, 10616 (2025)</a> · <a href="https://github.com/MEI243/PS-CTA-Plaque-Atlas/blob/main/sample_data/average_shape_results/mean_TREE_shapes.json">平均 CCTA 中心線</a> · © 2024 Shanghai United Imaging Healthcare Technology Co., Ltd. · <a href="NOTICE.txt">NOTICE</a> · <a href="THIRD_PARTY_LICENSE.txt">Apache 2.0</a></li><li>星號分支：BodyParts3D © The Database Center for Life Science; <a href="https://github.com/samuelheuts/GraftViewer">GraftViewer</a> (AM*), <a href="https://github.com/jixiangying/anatomy/tree/main/isa_BP3D_4.0_obj_99">BodyParts3D 4.0 OBJ mirror</a> · <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/">CC BY-SA 2.1 Japan</a> · <a href="SIDE_BRANCHES.md">配接紀錄</a></li><li><a href="EDUCATION_BETA_REVIEW.md">驗證與教學範圍</a></li></ul></div></details><details class="support-panel" id="disclaimer"><summary>免責聲明</summary><div class="support-content"><p>本圖譜供冠脈解剖及造影投照教學。血管走向、分段界線及管徑為教學近似；部分分支為代表性重建，並非個別病人影像。造影示意並非真實 X 光影像；充填動畫只示意先後次序，並非實際血流。圖中 Crux／Peri-crux 為模型近似參考；解剖 crux 位於後房室溝與下方室間溝交會附近，並非特指 RCA 或 LCx 分叉。請勿用作臨床診斷、量度、選定病人投照角度或 PCI 規劃。</p></div></details></section>
+<footer class="site-footer"><span>Henry HUNG, RN · 2026 · v0.3.0-beta.2</span></footer></main><script>
+const zh=document.documentElement.lang!=='en', tr=(a,b)=>zh?a:b;
 // Adapted from PS-CTA-Plaque-Atlas cohort mean centerlines. Copyright (c) 2024, Shanghai United Imaging Healthcare Technology Co., Ltd. Apache-2.0. Coordinates sampled and rounded; see NOTICE.txt.
 const DATA={"D1":[[115.03,97.33,-37.03],[116.49,97.75,-37.18],[119.49,97.3,-37.86],[122.22,96.13,-38.85],[124.72,94.79,-40.1],[127.06,93.51,-41.6],[129.28,92.34,-43.26],[131.4,91.3,-45.05],[133.46,90.41,-46.95],[135.46,89.66,-48.95],[137.39,89.01,-51.05],[139.23,88.43,-53.26],[140.92,87.9,-55.59],[142.85,87.25,-58.84]],"D2":[[124.68,80.03,-44.39],[125.91,80.03,-44.57],[128.19,79.19,-45.3],[130.06,77.86,-46.38],[131.64,76.39,-47.69],[133.12,75.01,-49.18],[134.59,73.82,-50.77],[136.06,72.82,-52.43],[137.55,72.02,-54.13],[139.06,71.4,-55.87],[140.56,70.92,-57.67],[142.05,70.58,-59.54],[143.48,70.33,-61.46],[145.99,70.05,-65.47]],"L-PDA":[[117.22,128.3,-82.54],[117.34,126.43,-84.25],[117.67,124.63,-85.98],[118.33,122.93,-87.6],[119.33,121.3,-89.01],[120.6,119.73,-90.21],[122.12,118.21,-91.2],[123.78,116.69,-92.01],[125.51,115.19,-92.77],[127.22,113.66,-93.44],[128.96,112.07,-93.99],[130.7,110.52,-94.49],[132.47,108.97,-94.91],[134.16,107.37,-95.24]],"L-PLB":[[116.36,130.64,-78.09],[117.35,130.14,-80.15],[118.22,129.33,-82.23],[119.19,128.23,-84.15],[120.37,126.95,-85.82],[121.75,125.56,-87.17],[123.26,124.08,-88.29],[124.79,122.48,-89.24],[126.3,120.79,-90.07],[127.84,119.04,-90.76],[129.39,117.25,-91.33],[130.87,115.39,-91.85],[132.3,113.47,-92.32],[133.6,111.48,-92.77],[135.75,107.33,-93.76]],"LAD":[[92.21,105.93,-39],[96.45,107.46,-36.79],[101.54,106.6,-35.9],[106.27,104.24,-35.73],[110.62,101.17,-36.14],[114.63,97.71,-36.93],[115.03,97.33,-37.03],[118.2,93.93,-38.02],[121.1,89.78,-39.46],[123.15,85.39,-41.39],[124.48,80.96,-43.82],[124.68,80.03,-44.39],[125.26,76.59,-46.6],[125.73,72.3,-49.56],[126.07,68.15,-52.7],[126.42,64.25,-56.07],[126.86,60.74,-59.76],[127.42,57.69,-63.74],[128.13,55.12,-67.96],[129.08,53.08,-72.34],[130.23,51.53,-76.78],[131.44,50.4,-81.26],[132.66,49.68,-85.79],[133.82,49.45,-90.35],[134.81,49.79,-94.89],[135.52,50.88,-99.27],[135.96,52.84,-103.21],[136,55.58,-106.45],[135.61,58.88,-108.83],[135.06,62.45,-110.32],[134.84,64.47,-110.84]],"LCX":[[101.54,106.6,-35.9],[103.1,107.98,-36.97],[104.64,109.19,-38.32],[106.13,110.39,-39.76],[107.67,111.64,-41.16],[109.26,113,-42.44],[110.86,114.5,-43.55],[112.39,116.13,-44.54],[112.72,116.51,-44.75],[113.81,117.87,-45.49],[115.06,119.67,-46.5],[116.11,121.46,-47.64],[116.95,123.19,-48.96],[117.59,124.81,-50.47],[118.03,126.29,-52.15],[118.1,126.6,-52.55],[118.3,127.61,-53.99],[118.41,128.76,-55.95],[118.39,129.74,-58],[118.27,130.55,-60.12],[118.06,131.2,-62.28],[117.79,131.67,-64.45],[117.47,131.97,-66.63],[117.14,132.1,-68.8],[116.83,132.06,-70.95],[116.56,131.85,-73.05],[116.39,131.49,-75.1],[116.33,130.99,-77.05],[116.36,130.64,-78.09],[116.42,130.33,-78.89],[116.65,129.54,-80.58],[117.06,128.6,-82.09],[117.22,128.3,-82.54]],"OM1":[[112.72,116.51,-44.75],[114.97,116.75,-45.02],[117.15,116.98,-45.95],[119.13,117.21,-47.24],[120.99,117.35,-48.66],[122.82,117.22,-50.08],[124.61,116.87,-51.48],[126.33,116.33,-52.89],[127.96,115.62,-54.29],[129.53,114.78,-55.65],[130.99,113.8,-56.98],[132.35,112.7,-58.31],[134.42,110.39,-60.72]],"OM2":[[118.1,126.6,-52.55],[120.1,127.12,-53.49],[121.93,127.46,-54.96],[123.55,127.6,-56.69],[125.07,127.54,-58.47],[126.61,127.19,-60.13],[128.18,126.53,-61.67],[129.7,125.63,-63.15],[131.18,124.56,-64.55],[132.58,123.34,-65.89],[133.93,121.98,-67.12],[135.21,120.49,-68.29],[136.42,118.88,-69.39],[137.5,117.18,-70.5],[139.06,113.93,-72.45]],"R-PDA":[[76.75,97.06,-103.87],[79.73,97.35,-104.93],[82.87,97.86,-105.59],[86,98.24,-106.12],[89.05,98.2,-106.64],[91.95,97.6,-107.18],[94.7,96.54,-107.71],[97.38,95.22,-108.2],[100.05,93.8,-108.66],[102.68,92.32,-109.1],[105.26,90.79,-109.53],[107.8,89.22,-109.94],[110.31,87.66,-110.31],[114.71,84.86,-110.71]],"R-PLB":[[76.75,97.06,-103.87],[78.72,99.96,-102.83],[81.07,102.66,-101.82],[83.5,105.24,-100.86],[85.9,107.72,-100.19],[88.32,109.99,-99.96],[90.87,111.79,-100.13],[93.57,113.02,-100.51],[96.39,113.75,-100.9],[99.3,114.1,-101.23],[102.27,114.07,-101.51],[105.26,113.69,-101.73],[108.24,113,-101.88],[111.17,112,-101.95],[114.49,110.39,-102.03]],"RAMUS":[[101.54,106.6,-35.9],[104.13,106.8,-35.88],[106.85,106.57,-36.22],[109.5,106.28,-36.84],[112.08,106.06,-37.68],[114.52,105.84,-38.67],[116.83,105.6,-39.79],[119.05,105.35,-41.02],[121.15,105.09,-42.38],[123.14,104.81,-43.82],[125.03,104.47,-45.34],[126.83,104.06,-46.95],[128.52,103.57,-48.62],[130.08,103,-50.37],[131.69,102.19,-52.54]],"RCA":[[80.81,80.57,-52.16],[78.78,77.9,-52.15],[76.08,75.78,-51.74],[73.1,74.22,-51.59],[70.11,72.9,-52.03],[67.29,71.68,-53.25],[64.8,70.55,-55.23],[62.72,69.55,-57.8],[60.97,68.71,-60.75],[59.44,68.08,-63.91],[58.04,67.67,-67.19],[56.76,67.51,-70.54],[55.65,67.62,-73.95],[54.8,67.98,-77.39],[54.28,68.54,-80.85],[54.16,69.26,-84.25],[54.44,70.14,-87.53],[55.12,71.24,-90.6],[56.13,72.68,-93.33],[57.39,74.52,-95.65],[58.82,76.74,-97.54],[60.39,79.26,-99.05],[62.12,81.96,-100.25],[64.02,84.73,-101.24],[66.13,87.46,-102.05],[68.45,90.09,-102.73],[70.97,92.58,-103.26],[73.68,94.89,-103.62],[76.54,96.91,-103.86],[76.75,97.06,-103.87]]};
 const V=(p)=>[p[0]-100,p[2]+73,95-p[1]]; // assumed LPS → left/superior/anterior
@@ -13,29 +28,199 @@ const sideBranchManifest={"version":"0.3.0-alpha.12","branches":[{"id":"AM","par
 let showAtlasBranches=true;
 function branchRoot(b){let p=raw[b.parent];if(!p)return null;if(Number.isInteger(b.anchorSegment)&&Number.isFinite(b.anchorT)&&b.anchorT>=0&&b.anchorT<=1&&p[b.anchorSegment]&&p[b.anchorSegment+1])return p[b.anchorSegment].map((x,i)=>x+(p[b.anchorSegment+1][i]-x)*b.anchorT);return Number.isInteger(b.anchorIndex)?p[b.anchorIndex]:null}
 for(const b of sideBranchManifest.branches){let root=branchRoot(b);if(raw[b.id]||!root||b.points.length<2||b.points.some(p=>p.length!==3||p.some(x=>!Number.isFinite(x)))||Math.hypot(...b.points[0].map((v,i)=>v-root[i]))>1e-6)throw Error('Invalid branch: '+b.id);raw[b.id]=b.points.map(p=>p.slice());list.push({id:b.id,key:b.id,side:b.side,pts:raw[b.id],r0:b.r0,r1:b.r1,color:b.color,desc:b.descriptionZh,atlasComposite:true,display:b.label,parent:b.parent});}
-const segmentColors={pRCA:'#f2c58c',mRCA:'#dc955f',dRCA:'#b96d46',LM:'#b8eee4',pLAD:'#8de3cf',mLAD:'#48bca6',dLAD:'#299589',D1:'#e5dd9a',D2:'#c5b66d',pLCx:'#8bb9f5',dLCx:'#517fc6',OM1:'#bcaaf0',OM2:'#9384d5'};for(const s of list)if(segmentColors[s.id])s.color=segmentColors[s.id];
-const variants=new Set(['Ramus']);let dominance='right';const dominanceSets={"right":["pRCA","mRCA","dRCA","R-PDA","R-PLB","LM","pLAD","mLAD","dLAD","D1","D2","pLCx","dLCx","OM1","OM2","AM","Conus","RV1","S1","S2","PS1","PS2","S3"],"left":["pRCA-left","mRCA-left","dRCA-left","LM","pLAD","mLAD","dLAD","D1","D2","pLCx-left","dLCx-left","OM1-left","OM2-left","L-PLB-left","AM-left","Conus-left","RV1-left","S1","S2","PS1-left","PS2-left","S3","L-PDA-left","RVt1-left","RVt2-left"],"co":["pRCA","mRCA","dRCA","R-PDA","LM","pLAD","mLAD","dLAD","D1","D2","pLCx-co","dLCx-co","OM1-co","OM2-co","L-PLB-co","AM","Conus","RV1","S1","S2","PS1","PS2","S3"]};const dominanceNotes={"right":"RCA 發出 PDA 及主要 PLB。","left":"左冠優勢型示例：LCx 至 Peri-crux 形成 L-PDA／L-PLB 共同末端分叉；RCA 較短。此為文獻支持的代表性教學配置，並非所有左優勢型的共同特徵。","co":"共同供應型（STS／CAG 慣例）：RCA 發出 R-PDA，LCx 發出 L-PLB。SCCT 2026 的 co-dominance 指 RCA 與 LCx 均參與 PDA 供應；本模式不是雙 PDA 的代表。"};let tree='RCA',mode='angio',selected=null,showLabels=true,showVariants=false;const presets=[["LAO caudal",40,-20],["LAO cranial",40,30],["RAO caudal",-30,-30],["RAO cranial",-10,40],["LAO spider",45,-30],["LAO straight",45,0],["RAO straight",-30,0],["AP cranial",0,30],["Shallow RAO caudal",-10,-30],["AP steep cranial",0,40],["AP",0,0],["Left lateral",90,0]];
+const segmentColors=Object.freeze({"pRCA":"#FF9A87","mRCA":"#E7473D","dRCA":"#B72238","Conus":"#8E4B09","RV1":"#C27318","AM":"#E4A02A","R-PDA":"#E9B745","R-PLB":"#FFBE85","RVt1":"#F3B063","RVt2":"#F6D354","PS1":"#A74A77","PS2":"#F28BB5","pLAD":"#B7E37B","mLAD":"#47AE51","dLAD":"#08783A","D1":"#6E811C","D2":"#B0BF44","S1":"#12766F","S2":"#22AF9A","S3":"#66D9C1","pLCx":"#7CC2F8","dLCx":"#315FC9","OM1":"#6C489F","OM2":"#9670C2","L-PLB":"#BF91D4","L-PDA":"#A8B7EF","PS1-left":"#81608E","PS2-left":"#C997BC","LM":"#A5A9B0","Ramus":"#626D79"});
+const variants=new Set(['Ramus']);let dominance='right';const dominanceSets={"right":["pRCA","mRCA","dRCA","R-PDA","R-PLB","LM","pLAD","mLAD","dLAD","D1","D2","pLCx","dLCx","OM1","OM2","AM","Conus","RV1","S1","S2","PS1","PS2","S3"],"left":["pRCA-left","mRCA-left","dRCA-left","LM","pLAD","mLAD","dLAD","D1","D2","pLCx-left","dLCx-left","OM1-left","OM2-left","L-PLB-left","AM-left","Conus-left","RV1-left","S1","S2","PS1-left","PS2-left","S3","L-PDA-left","RVt1-left","RVt2-left"],"co":["pRCA","mRCA","dRCA","R-PDA","LM","pLAD","mLAD","dLAD","D1","D2","pLCx-co","dLCx-co","OM1-co","OM2-co","L-PLB-co","AM","Conus","RV1","S1","S2","PS1","PS2","S3"]};const dominanceNotes={
+right:tr('RCA → PDA 及主要後外側支。','RCA → PDA and principal posterolateral branch.'),
+left:tr('遠段 LCx → L-PDA 及 L-PLB。','Distal LCx → L-PDA and L-PLB.'),
+co:tr('STS 示例：RCA → PDA；LCx → 左後外側支。','STS example: RCA → PDA; LCx → left posterolateral branch.')
+};let tree='RCA',mode='angio',selected=null,showLabels=true,showVariants=false;const presets=[["LAO caudal",40,-20],["LAO cranial",40,30],["RAO caudal",-30,-30],["RAO cranial",-10,40],["LAO spider",45,-30],["LAO straight",45,0],["RAO straight",-30,0],["AP cranial",0,30],["Shallow RAO caudal",-10,-30],["AP steep cranial",0,40],["AP",0,0],["Left lateral",90,0]];
 const notes={"LAO caudal":["額外比較角度，非 RCA 常規首選。","LM／LCx 分叉；較深 Caudal 可用 Spider。","Additional view, not a routine first choice for RCA.","LM / LCx bifurcation; steeper caudal tilt gives a spider view."],"LAO cranial":["RCA 近端及 Crux、PDA／PLB 分叉。","LAD／Diagonal 分叉及 Septal 走向；遠端 LAD 可能縮短。","RCA proximal segment, crux and PDA / PLB origins.","LAD / diagonal junctions and septal course; distal LAD may be foreshortened."],"RAO caudal":["非 RCA 常規首選。","LCx、OM、近段 LAD；比較 OM 分叉。","Not a routine first-choice RCA view.","LCx, OM and proximal LAD; inspect OM origins."],"RAO cranial":["比較 Crux 及 PDA／PLB。","常用於中段 LAD 及 Diagonal。","Inspect crux and PDA / PLB.","Useful for mid LAD and diagonals."],"LAO spider":["非 RCA 常規首選。","LM bifurcation／trifurcation；中段 LAD 常縮短。","Not a routine first-choice RCA view.","LM bifurcation / trifurcation; mid LAD often foreshortened."],"LAO straight":["近段 RCA 及整體走向。","補充角度；依實際血管重疊調整。","Proximal RCA and overall course.","Supplementary view; adapt to vessel overlap."],"RAO straight":["中段 RCA、PDA 走向。","補充角度；可觀察遠段 LAD。","Mid RCA and PDA course.","Supplementary view for distal LAD."],"AP cranial":["Crux 及 PDA／PLB；可加深 Cranial。","比較 LAD 及 Septal／Diagonal。","Crux and PDA / PLB; steeper cranial may help.","Compare LAD and septal / diagonal branches."],"Shallow RAO caudal":["非 RCA 常規首選。","LM 分叉、LCx 近段及 OM 分叉。","Not a routine first-choice RCA view.","LM bifurcation, proximal LCx and OM origins."],"AP steep cranial":["Crux、PDA／PLB 分叉。","中段 LAD、Diagonal 及室間隔穿支。","Crux, PDA / PLB bifurcation.","Mid LAD, diagonal and septal perforators."],"AP":["補充比較，留意重疊。","補充比較，留意重疊。","Supplementary view; beware overlap.","Supplementary view; beware overlap."],"Left lateral":["中段 RCA。","遠段 LAD；補充比較。","Mid RCA.","Distal LAD; supplementary view."]};
 function projectionNote(name){let x=notes[name];if(!x)return tr('自訂角度；與另一投照互相核對。','Custom view; compare with the other projection.');let i=0,r=x[i],l=x[i+1];if(dominance==='left'){r=tr('非優勢型 RCA：觀察近中段、RV／AM 及短遠段；本模式無 R-PDA。','Non-dominant RCA: inspect proximal/mid RCA, RV/AM and short distal segment; no R-PDA in this mode.');if(/cranial/i.test(name))l+=' '+tr('亦可比較 LCx-derived PDA 及其穿支。','Also compare the LCx-derived PDA and its septal branches.');}else if(dominance==='co'&&/cranial/i.test(name)){r=tr('觀察 RCA、Crux 及 R-PDA；本模式主要 PLB 由 LCx 發出。','Inspect RCA, crux and R-PDA; the principal PLB arises from LCx in this example.');}return tree==='BOTH'?r+' / '+l:tree==='LCA'?l:r}
 const active=()=>list.filter(x=>(tree==='BOTH'||x.side===tree)&&(dominanceSets[dominance].includes(x.id)||(showVariants&&x.id==='Ramus'))&&(!x.atlasComposite||showAtlasBranches));const views=[];const deg=Math.PI/180;
 function basis(a,b){a*=deg;b*=deg;return {right:[Math.cos(a),0,-Math.sin(a)],up:[-Math.sin(a)*Math.sin(b),Math.cos(b),-Math.cos(a)*Math.sin(b)],eye:[Math.sin(a)*Math.cos(b),Math.sin(b),Math.cos(a)*Math.cos(b)]}}
 const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);const mix=(a,b,t)=>a.map((x,i)=>x+(b[i]-x)*t);
 function fmt(a,b){return `${a===0?'AP':(a>0?'LAO ':'RAO ')+Math.abs(a)+'°'} / ${b===0?'0°':(b>0?'CRA ':'CAU ')+Math.abs(b)+'°'}`}
-function fit(v,w,h){const b=basis(v.a,v.b),pts=active().flatMap(x=>x.pts),xp=pts.map(p=>dot(p,b.right)),yp=pts.map(p=>dot(p,b.up));let cx=(Math.min(...xp)+Math.max(...xp))/2,cy=(Math.min(...yp)+Math.max(...yp))/2;let ext=[0,1,2].map(i=>Math.max(...pts.map(p=>p[i]))-Math.min(...pts.map(p=>p[i])));let diameter=Math.hypot(...ext);let scale=Math.min(w*.74,h*.82)/Math.max(1,diameter)*v.zoom;return {b,cx,cy,scale,w,h,project:p=>[w/2+(dot(p,b.right)-cx)*scale,h/2-(dot(p,b.up)-cy)*scale,dot(p,b.eye)]}}
+function fit(v,w,h){
+ const b=basis(v.a,v.b),pts=active().flatMap(x=>x.pts),xp=pts.map(p=>dot(p,b.right)),yp=pts.map(p=>dot(p,b.up));
+ const ext=[0,1,2].map(i=>Math.max(...pts.map(p=>p[i]))-Math.min(...pts.map(p=>p[i]))), scale=Math.min(w*.74,h*.82)/Math.max(1,Math.hypot(...ext))*v.zoom;
+ const cx=(Math.min(...xp)+Math.max(...xp))/2-v.px/scale,cy=(Math.min(...yp)+Math.max(...yp))/2+v.py/scale;
+ return {b,cx,cy,scale,w,h,project:p=>[w/2+(dot(p,b.right)-cx)*scale,h/2-(dot(p,b.up)-cy)*scale,dot(p,b.eye)]};
+}
 function setupCanvas(c,w,h){let d=Math.min(matchMedia('(pointer:coarse)').matches?1.5:2,devicePixelRatio||1);if(c.width!==Math.round(w*d)||c.height!==Math.round(h*d)){c.width=Math.round(w*d);c.height=Math.round(h*d)}let ctx=c.getContext('2d');ctx.setTransform(d,0,0,d,0,0);ctx.clearRect(0,0,w,h);return ctx}
-function drawCanvas(v,f){let ctx=setupCanvas(v.canvas,f.w,f.h);ctx.fillStyle=mode==='angio'?'#d8dce0':'#090f12';ctx.fillRect(0,0,f.w,f.h);const paths=[];for(let s of active()){for(let i=0;i<s.pts.length-1;i++){let a=f.project(s.pts[i]),b=f.project(s.pts[i+1]),t=(i+.5)/(s.pts.length-1);paths.push({s,a,b,r:segmentRadius(s,i),z:(a[2]+b[2])/2})}}paths.sort((a,b)=>a.z-b.z);for(let {s,a,b,r} of paths){let dim=selected&&selected!==s.id;ctx.globalAlpha=dim?.27:1;let width=Math.max(1,2*r*f.scale);ctx.lineCap='round';ctx.lineJoin='round';ctx.strokeStyle=mode==='angio'?(selected===s.id?'#a65125':'#26353c'):mode==='segment'?s.color:'#bfced2';ctx.lineWidth=width;ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke();if(mode==='3d'){ctx.strokeStyle='#edf8ff';ctx.globalAlpha=dim?.10:.48;ctx.lineWidth=width*.32;ctx.beginPath();ctx.moveTo(a[0]-.2*width,a[1]-.15*width);ctx.lineTo(b[0]-.2*width,b[1]-.15*width);ctx.stroke()}}ctx.globalAlpha=1;}
-let THREE=null;function threeInit(v){if(!THREE||v.gl)return;try{let T=THREE;v.gl=new T.WebGLRenderer({alpha:false,antialias:true});v.gl.setPixelRatio(Math.min(2,devicePixelRatio||1));v.gl.domElement.style.position='absolute';v.gl.domElement.style.inset=0;v.screen.insertBefore(v.gl.domElement,v.overlay);v.scene=new T.Scene();v.camera=new T.OrthographicCamera(-1,1,1,-1,.1,1000);v.scene.add(new T.AmbientLight(0xffffff,1.5));let light=new T.DirectionalLight(0xffffff,2.2);light.position.set(70,120,150);v.scene.add(light);v.meshes=new Map();for(let s of list){let geo=tubeGeometry(s,T);let mesh=new T.Mesh(geo,new T.MeshStandardMaterial({color:s.color,roughness:.48,metalness:.08}));v.meshes.set(s.id,mesh);v.scene.add(mesh)} }catch(e){console.warn(e);if(v.gl)v.gl.domElement.remove();v.gl=null}}
-function drawThree(v,f){let T=THREE;v.gl.setSize(f.w,f.h,false);let {b,cx,cy,scale}=f;const target=new T.Vector3(...b.right).multiplyScalar(cx).addScaledVector(new T.Vector3(...b.up),cy);v.camera.position.copy(target).addScaledVector(new T.Vector3(...b.eye),300);v.camera.up.set(...b.up);v.camera.lookAt(target);v.camera.left=-f.w/(2*scale);v.camera.right=f.w/(2*scale);v.camera.top=f.h/(2*scale);v.camera.bottom=-f.h/(2*scale);v.camera.updateProjectionMatrix();v.scene.background=new T.Color('#090f12');let ids=new Set(active().map(s=>s.id));for(let s of list){let m=v.meshes.get(s.id);m.visible=ids.has(s.id);m.material.color.set(selected===s.id?'#f0c779':selected?'#33474e':mode==='segment'?s.color:'#cbd7db')}v.gl.render(v.scene,v.camera)}
-function drawLabels(v,f){let ctx=setupCanvas(v.overlay,f.w,f.h),dark=mode==='angio';ctx.fillStyle=dark?'#43515b':'#8aa0a8';ctx.font='10px ui-monospace, monospace';ctx.fillText('ORTHOGRAPHIC · '+(tree==='BOTH'?'BILATERAL':tree),12,19);ctx.fillText('ASSUMED LPS',12,f.h-13);if(!showLabels)return;let arr=active().map(s=>{let p=f.project(s.pts[Math.floor(s.pts.length*.55)]);return {s,p,side:p[0]<f.w/2?0:1}});if(tree!=='LCA')arr.push({s:{id:'RCA ostium'},p:f.project(raw.RCA[0]),side:0},{s:{id:dominance==='left'?'Terminal RV†':'Crux*'},p:f.project(raw[dominance==='left'?'RVt2-left':'RCA'].at(-1)),side:1});if(tree!=='RCA'&&dominance==='left')arr.push({s:{id:'Peri-crux*'},p:f.project(raw['LCX-left'].at(-1)),side:1});if(tree!=='RCA')arr.push({s:{id:'LCA ostium'},p:f.project(raw.LAD[0]),side:0},{s:{id:'LM split'},p:f.project(raw.LAD[2]),side:1});for(let side of [0,1]){let g=arr.filter(x=>x.side===side).sort((a,b)=>a.p[1]-b.p[1]);let lo=37,hi=f.h-29,gap=Math.min(18,(hi-lo)/Math.max(1,g.length-1));for(let i=0;i<g.length;i++)g[i].y=Math.max(lo+i*gap,Math.min(hi-(g.length-i-1)*gap,g[i].p[1]));for(let i=1;i<g.length;i++)g[i].y=Math.max(g[i].y,g[i-1].y+gap);for(let {s,p,y} of g){let tx=side?f.w-10:10;ctx.font='600 11px system-ui';ctx.textAlign=side?'right':'left';let tw=ctx.measureText(s.display||s.id).width;let end=side?tx-tw-5:tx+tw+5;ctx.globalAlpha=selected&&s.id!==selected?.48:1;ctx.strokeStyle=dark?'#667b7c':'#698b90';ctx.lineWidth=.8;ctx.beginPath();ctx.moveTo(p[0],p[1]);ctx.lineTo(end+(side?-6:6),y-4);ctx.lineTo(end,y-4);ctx.stroke();ctx.fillStyle=selected===s.id?'#e9a83c':dark?'#354c50':'#9fdfcd';ctx.beginPath();ctx.arc(p[0],p[1],2.3,0,Math.PI*2);ctx.fill();ctx.fillStyle=dark?'#182b33':'#e9f2f3';ctx.fillText(s.display||s.id,tx,y);ctx.globalAlpha=1}}ctx.textAlign='left';}
-function render(v){let w=v.screen.clientWidth,h=v.screen.clientHeight;if(!w||!h)return;let f=fit(v,w,h);v.f=f;threeInit(v);let use=!!v.gl&&mode!=='angio';if(v.gl)v.gl.domElement.style.display=use?'block':'none';v.canvas.style.display=use?'none':'block';if(use)drawThree(v,f);else drawCanvas(v,f);drawLabels(v,f);v.heading.textContent=fmt(v.a,v.b);v.oa.value=v.a+'°';v.ob.value=v.b+'°';v.oz.value=v.zoom.toFixed(1)+'×';v.sa.value=v.a;v.sb.value=v.b;v.sz.value=v.zoom;let p=presets.find(p=>p[1]===v.a&&p[2]===v.b);v.select.value=p?p[0]:'Custom';v.note.textContent=projectionNote(p?.[0]);}
+function drawCanvas(v,f){
+ const ctx=setupCanvas(v.canvas,f.w,f.h), light=document.documentElement.dataset.theme==='light';
+ ctx.fillStyle=light?'#f1f4f5':'#0d161b';ctx.fillRect(0,0,f.w,f.h);
+ const parts=active(),limit=fillProgress*Math.max(...parts.map(s=>s.travel.at(-1)))+1e-8, paths=[];
+ for(const s of parts)for(let i=0;i<s.pts.length-1;i++){
+  const t0=s.travel[i],t1=s.travel[i+1];if(t0>=limit)continue;
+  const a=f.project(s.pts[i]), b=f.project(t1<=limit?s.pts[i+1]:mix(s.pts[i],s.pts[i+1],(limit-t0)/(t1-t0)));
+  paths.push({s,a,b,r:segmentRadius(s,i),z:(a[2]+b[2])/2});
+ }
+ paths.sort((a,b)=>a.z-b.z);ctx.lineCap='round';
+ for(const {s,a,b,r} of paths){ctx.globalAlpha=selected&&selected!==s.id?.65:1;ctx.strokeStyle=displayColour(s);ctx.lineWidth=Math.max(1,2*r*f.scale);ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke()}
+ ctx.globalAlpha=1;
+}
+let THREE=null;function threeInit(v){if(!THREE||v.gl)return;try{let T=THREE;v.gl=new T.WebGLRenderer({alpha:false,antialias:true});v.gl.setPixelRatio(Math.min(2,devicePixelRatio||1));v.gl.domElement.style.position='absolute';v.gl.domElement.style.inset=0;v.screen.insertBefore(v.gl.domElement,v.overlay);v.scene=new T.Scene();v.camera=new T.OrthographicCamera(-1,1,1,-1,.1,1000);v.scene.add(new T.AmbientLight(0xffffff,1.5));let light=new T.DirectionalLight(0xffffff,2.2);light.position.set(70,120,150);v.scene.add(light);v.meshes=new Map();for(let s of list){let geo=tubeGeometry(s,T);let mesh=new T.Mesh(geo,new T.MeshStandardMaterial({color:displayColour(s),roughness:.48,metalness:.08}));v.meshes.set(s.id,mesh);v.scene.add(mesh)} }catch(e){console.warn(e);if(v.gl)v.gl.domElement.remove();v.gl=null}}
+function drawThree(v,f){let T=THREE;v.gl.setSize(f.w,f.h,false);let {b,cx,cy,scale}=f;const target=new T.Vector3(...b.right).multiplyScalar(cx).addScaledVector(new T.Vector3(...b.up),cy);v.camera.position.copy(target).addScaledVector(new T.Vector3(...b.eye),300);v.camera.up.set(...b.up);v.camera.lookAt(target);v.camera.left=-f.w/(2*scale);v.camera.right=f.w/(2*scale);v.camera.top=f.h/(2*scale);v.camera.bottom=-f.h/(2*scale);v.camera.updateProjectionMatrix();v.scene.background=new T.Color('#090f12');let ids=new Set(active().map(s=>s.id));for(let s of list){let m=v.meshes.get(s.id);m.visible=ids.has(s.id);m.material.color.set(displayColour(s));if(selected&&selected!==s.id)m.material.color.lerp(v.scene.background,.35)}v.gl.render(v.scene,v.camera)}
+function drawLabels(v,f){let ctx=setupCanvas(v.overlay,f.w,f.h),dark=mode==='angio'||document.documentElement.dataset.theme==='light';ctx.fillStyle=dark?'#43515b':'#8aa0a8';ctx.font='10px ui-monospace, monospace';if(!showLabels)return;let arr=active().map(s=>{let p=f.project(s.pts[Math.floor(s.pts.length*.55)]);return {s,p,side:p[0]<f.w/2?0:1}});if(tree!=='LCA')arr.push({s:{id:'RCA ostium'},p:f.project(raw.RCA[0]),side:0},{s:{id:dominance==='left'?'Terminal RV†':'Crux*'},p:f.project(raw[dominance==='left'?'RVt2-left':'RCA'].at(-1)),side:1});if(tree!=='RCA'&&dominance==='left')arr.push({s:{id:'Peri-crux*'},p:f.project(raw['LCX-left'].at(-1)),side:1});if(tree!=='RCA')arr.push({s:{id:'LCA ostium'},p:f.project(raw.LAD[0]),side:0},{s:{id:'LM split'},p:f.project(raw.LAD[2]),side:1});for(let side of [0,1]){let g=arr.filter(x=>x.side===side&&x.p[0]>=0&&x.p[0]<=f.w&&x.p[1]>=0&&x.p[1]<=f.h).sort((a,b)=>a.p[1]-b.p[1]);let lo=37,hi=f.h-29,gap=Math.min(18,(hi-lo)/Math.max(1,g.length-1));for(let i=0;i<g.length;i++)g[i].y=Math.max(lo+i*gap,Math.min(hi-(g.length-i-1)*gap,g[i].p[1]));for(let i=1;i<g.length;i++)g[i].y=Math.max(g[i].y,g[i-1].y+gap);for(let {s,p,y} of g){let tx=side?f.w-10:10;ctx.font='600 11px system-ui';ctx.textAlign=side?'right':'left';let tw=ctx.measureText(s.display||s.id).width;let end=side?tx-tw-5:tx+tw+5;ctx.globalAlpha=selected&&s.id!==selected?.48:1;ctx.strokeStyle=dark?'#667b7c':'#698b90';ctx.lineWidth=.8;ctx.beginPath();ctx.moveTo(p[0],p[1]);ctx.lineTo(end+(side?-6:6),y-4);ctx.lineTo(end,y-4);ctx.stroke();ctx.fillStyle=selected===s.id?(mode==='angio'?'#a65125':displayColour(s)):dark?'#253d40':'#b4e4d8';ctx.beginPath();ctx.arc(p[0],p[1],2.3,0,Math.PI*2);ctx.fill();ctx.fillStyle=dark?'#182b33':'#e9f2f3';ctx.fillText(s.display||s.id,tx,y);ctx.globalAlpha=1}}ctx.textAlign='left';}
+function render(v){let w=v.screen.clientWidth,h=v.screen.clientHeight;if(!w||!h)return;let f=fit(v,w,h);v.f=f;threeInit(v);let use=!!v.gl&&mode!=='angio';if(v.gl)v.gl.domElement.style.display=use?'block':'none';v.canvas.style.display=use?'none':'block';if(use)drawThree(v,f);else drawCanvas(v,f);drawLabels(v,f);v.heading.textContent=fmt(v.a,v.b);v.oa.value=v.a+'°';v.ob.value=v.b+'°';v.oz.value=v.zoom.toFixed(2).replace(/0$/,'')+'×';v.sa.value=v.a;v.sb.value=v.b;v.sz.value=v.zoom;let p=presets.find(p=>p[1]===v.a&&p[2]===v.b);v.select.value=p?p[0]:'Custom';v.note.textContent=projectionNote(p?.[0]);}
 const pendingViews=new Set();let viewFrame=0;function scheduleView(v){pendingViews.add(v);if(viewFrame)return;viewFrame=requestAnimationFrame(()=>{viewFrame=0;let q=[...pendingViews];pendingViews.clear();q.forEach(render)})}
-function renderAll(){if(viewFrame){cancelAnimationFrame(viewFrame);viewFrame=0}pendingViews.clear();views.forEach(render)}function buildView(i){let el=document.createElement('article');el.className='view';el.innerHTML=`<div class="view-head"><div><div class="eyebrow">VIEW 0${i+1}</div><strong></strong></div><select aria-label="投照預設"><option>Custom</option>${presets.map(p=>`<option>${p[0]}</option>`).join('')}</select></div><div class="screen"><canvas class="hit"></canvas><canvas class="overlay"></canvas></div><div class="view-controls"><label class="slider-row">RAO / LAO<input type="range" min="-90" max="90" step="1"><output></output></label><label class="slider-row">CAU / CRA<input type="range" min="-45" max="45" step="1"><output></output></label><label class="slider-row">放大<input type="range" min="0.65" max="1.35" step="0.05"><output></output></label><p class="note"></p></div>`;document.getElementById('views').appendChild(el);let [sa,sb,sz]=el.querySelectorAll('input'),[oa,ob,oz]=el.querySelectorAll('output');let v={el,screen:el.querySelector('.screen'),canvas:el.querySelector('.hit'),overlay:el.querySelector('.overlay'),heading:el.querySelector('strong'),select:el.querySelector('select'),note:el.querySelector('.note'),sa,sb,sz,oa,ob,oz,a:i?40:45,b:i?30:0,zoom:1};views.push(v);sa.oninput=()=>{v.a=+sa.value;scheduleView(v)};sb.oninput=()=>{v.b=+sb.value;scheduleView(v)};sz.oninput=()=>{v.zoom=+sz.value;scheduleView(v)};v.select.onchange=()=>{let p=presets.find(p=>p[0]===v.select.value);if(p){v.a=p[1];v.b=p[2];render(v)}};let drag=null;v.screen.addEventListener('pointerdown',e=>{if(!document.getElementById('dragToggle').checked)return;drag={x:e.clientX,y:e.clientY,a:v.a,b:v.b};v.screen.setPointerCapture(e.pointerId)});v.screen.addEventListener('pointermove',e=>{if(!drag)return;v.a=Math.max(-90,Math.min(90,Math.round(drag.a+(e.clientX-drag.x)*.35)));v.b=Math.max(-45,Math.min(45,Math.round(drag.b-(e.clientY-drag.y)*.35)));scheduleView(v)});v.screen.addEventListener('pointerup',e=>{if(mode==='fused'){if(!drag||Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<5)pickFused(v,e);drag=null;return}if(drag&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<5){let rect=v.screen.getBoundingClientRect(),x=e.clientX-rect.left,y=e.clientY-rect.top,best=16,id=null;for(let s of active())for(let i=1;i<s.pts.length;i++){let a=v.f.project(s.pts[i-1]),b=v.f.project(s.pts[i]),dx=b[0]-a[0],dy=b[1]-a[1],t=clamp(((x-a[0])*dx+(y-a[1])*dy)/Math.max(1e-9,dx*dx+dy*dy),0,1),d=Math.hypot(x-a[0]-t*dx,y-a[1]-t*dy);if(d<best){best=d;id=s.id}}if(id){selected=selected===id?null:id;updateList();renderAll()}}drag=null});v.screen.addEventListener('pointercancel',()=>drag=null);new ResizeObserver(()=>scheduleView(v)).observe(v.screen)}
-function updateList(){document.getElementById('segments').innerHTML='<button class="seg '+(!selected?'active':'')+'" data-id="">全部血管</button>'+active().map(s=>`<button class="seg ${selected===s.id?'active':''}" data-id="${s.id}"><span class="swatch" style="background:${s.color}"></span>${s.display||s.id}${s.atlasComposite?'<small>圖譜合成</small>':''}${variants.has(s.id)?'<small>變異</small>':''}</button>`).join('');document.querySelectorAll('.seg').forEach(b=>b.onclick=()=>{selected=b.dataset.id||null;updateList();renderAll()});let s=list.find(s=>s.id===selected);document.getElementById('details').innerHTML=s?`<strong>${s.display||s.id}</strong>${s.scct?'<p class="branch-source">SCCT 2026 · Segment '+s.scct+'</p>':''}<p>${s.desc}</p>${s.atlasComposite?'<p class="branch-source"><a href="SIDE_BRANCHES.md">BodyParts3D / CC BY-SA 2.1 JP</a></p>':''}`:'<strong>同一血管，不同投影</strong><p>拖動畫面或移動滑桿，觀察血管縮短、重疊與分叉展開。圖中 Crux／Peri-crux 為模型近似參考；解剖 crux 位於後房室溝與下方室間溝交會附近，並非特指 RCA 或 LCx 分叉。</p>'}
-function setTree(t){tree=t;selected=null;updateCompositeWarning();document.querySelectorAll('[data-tree]').forEach(b=>b.classList.toggle('active',b.dataset.tree===t));let angles=t==='RCA'?[[45,0],[40,30]]:[[-30,-30],[40,30]];views.forEach((v,i)=>{[v.a,v.b]=angles[i];v.zoom=1});updateList();renderAll()}
+function renderAll(){if(viewFrame){cancelAnimationFrame(viewFrame);viewFrame=0}pendingViews.clear();views.forEach(render)}function buildView(i){
+ const el=document.createElement('article');el.className='view';el.id=i?'view-b':'view-a';el.tabIndex=-1;el.innerHTML=`<div class="view-head"><div><div class="eyebrow">${tr('投照','VIEW')} ${i?'B':'A'}</div><strong></strong></div><select aria-label="${tr('投照預設','Projection preset')}"><option value="Custom">${tr('自訂','Custom')}</option>${presets.map(p=>`<option>${p[0]}</option>`).join('')}</select></div><div class="screen"><canvas class="hit"></canvas><canvas class="overlay"></canvas><div class="junction" hidden></div></div><div class="view-controls"><label class="slider-row">RAO / LAO<input type="range" min="-90" max="90" step="1"><output></output></label><label class="slider-row">CAU / CRA<input type="range" min="-45" max="45" step="1"><output></output></label><label class="slider-row">${tr('放大','Zoom')}<input class="zoom" type="range" min="0.65" max="3" step="0.05"><output></output></label><div class="view-actions"><button type="button" data-pan aria-pressed="false" disabled>${tr('平移','Pan')}</button><button type="button" data-unzoom>${tr('回到 1×','Back to 1×')}</button>
+ <button type="button" class="view-jump" data-jump="${i?0:1}">${i?tr('投照 A','View A'):tr('投照 B','View B')}</button>
+ <button type="button" data-vessel-picker>${tr('血管','Vessels')}</button></div>
+ <details class="pan-steps" hidden><summary>${tr('按掣平移','Pan with buttons')}</summary><div>
+ <button type="button" data-nudge="-1,0" aria-label="${tr('模型向左','Move model left')}">←</button>
+ <button type="button" data-nudge="0,-1" aria-label="${tr('模型向上','Move model up')}">↑</button>
+ <button type="button" data-nudge="0,1" aria-label="${tr('模型向下','Move model down')}">↓</button>
+ <button type="button" data-nudge="1,0" aria-label="${tr('模型向右','Move model right')}">→</button>
+ </div></details><p class="note"></p></div>`;
+ document.getElementById('views').appendChild(el);
+ const [sa,sb,sz]=el.querySelectorAll('input'),[oa,ob,oz]=el.querySelectorAll('output');
+ const v={el,screen:el.querySelector('.screen'),canvas:el.querySelector('.hit'),overlay:el.querySelector('.overlay'),heading:el.querySelector('strong'),select:el.querySelector('select'),note:el.querySelector('.note'),popover:el.querySelector('.junction'),panButton:el.querySelector('[data-pan]'),sa,sb,sz,oa,ob,oz,a:i?40:45,b:i?30:0,zoom:1,px:0,py:0,pan:false};
+ views.push(v);
+ function setZoom(z,auto){
+  const was=v.zoom;v.zoom=z;
+  if(z<=1){v.px=v.py=0;v.pan=false}
+  else if(auto&&was<=1)v.pan=true;
+  syncGesture(v);closeJunction();scheduleView(v);
+ }
+ sa.oninput=()=>{v.a=+sa.value;closeJunction();scheduleView(v)};
+ sb.oninput=()=>{v.b=+sb.value;closeJunction();scheduleView(v)};
+ sz.oninput=()=>setZoom(+sz.value,true);
+ el.querySelector('[data-unzoom]').onclick=()=>setZoom(1,false);
+ el.querySelectorAll('[data-nudge]').forEach(button=>button.onclick=()=>{
+  const [x,y]=button.dataset.nudge.split(',').map(Number);
+  v.px=clamp(v.px+x*32,-v.screen.clientWidth*v.zoom/2,v.screen.clientWidth*v.zoom/2);
+  v.py=clamp(v.py+y*32,-v.screen.clientHeight*v.zoom/2,v.screen.clientHeight*v.zoom/2);
+  closeJunction();render(v);
+ });
+ v.panButton.onclick=()=>{v.pan=!v.pan;syncGesture(v)};
+ v.select.onchange=()=>{const p=presets.find(p=>p[0]===v.select.value);if(p){v.a=p[1];v.b=p[2];v.px=v.py=0;closeJunction();render(v)}};
+ let drag=null;
+ v.screen.addEventListener('pointerdown',e=>{
+  if(!e.isPrimary||e.button!==0||e.target.closest('.junction'))return;
+  // First touch on the other comparison pane switches its controls, without selecting/deselecting a vessel.
+  if(v.activateComparePane?.()){drag=null;return;}
+  const kind=v.pan?'pan':document.getElementById('dragToggle').checked?'rotate':'tap';
+  drag={id:e.pointerId,kind,x:e.clientX,y:e.clientY,a:v.a,b:v.b,px:v.px,py:v.py,moved:false};
+  if(kind!=='tap')v.screen.setPointerCapture(e.pointerId);
+ });
+ v.screen.addEventListener('pointermove',e=>{
+  if(drag?.id!==e.pointerId)return;
+  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+  if(Math.hypot(dx,dy)>=7)drag.moved=true;
+  if(!drag.moved||drag.kind==='tap')return;
+  closeJunction();
+  if(drag.kind==='pan'){
+   v.px=clamp(drag.px+dx,-v.screen.clientWidth*v.zoom/2,v.screen.clientWidth*v.zoom/2);
+   v.py=clamp(drag.py+dy,-v.screen.clientHeight*v.zoom/2,v.screen.clientHeight*v.zoom/2);
+  }else{v.a=clamp(Math.round(drag.a+dx*.35),-90,90);v.b=clamp(Math.round(drag.b-dy*.35),-45,45)}
+  scheduleView(v);
+ });
+ v.screen.addEventListener('pointerup',e=>{
+  if(drag?.id!==e.pointerId)return;
+  const tap=!drag.moved&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<7;drag=null;
+  if(!tap)return;
+  closeJunction();
+  if(mode==='fused')pickFused(v,e);
+  else pickProjected(v,e);
+ });
+ v.screen.addEventListener('pointercancel',()=>drag=null);
+ v.screen.addEventListener('lostpointercapture',()=>drag=null);
+ syncGesture(v);
+ new ResizeObserver(()=>scheduleView(v)).observe(v.screen);
+}
+function syncGesture(v){
+ const enabled=v.pan||document.getElementById('dragToggle').checked;
+ v.screen.classList.toggle('drag-enabled',enabled);
+ v.screen.classList.toggle('panning',v.pan);
+ v.panButton.disabled=v.zoom<=1;
+ v.panButton.closest('.view-controls').querySelector('.pan-steps').hidden=v.zoom<=1;
+ v.panButton.setAttribute('aria-pressed',String(v.pan));
+}
+function pickProjected(v,e){
+ if(!v.f)return;
+ const r=v.screen.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,parts=active();
+ const limit=fillProgress*Math.max(...parts.map(s=>s.travel.at(-1)))+1e-8;
+ let best=e.pointerType==='touch'?15:10,id=null;
+ for(const s of parts)for(let i=1;i<s.pts.length;i++){
+  const lo=s.travel[i-1],hi=s.travel[i];if(lo>=limit)continue;
+  const a=v.f.project(s.pts[i-1]),b=v.f.project(hi<=limit?s.pts[i]:mix(s.pts[i-1],s.pts[i],(limit-lo)/(hi-lo)));
+  const dx=b[0]-a[0],dy=b[1]-a[1], t=clamp(((x-a[0])*dx+(y-a[1])*dy)/Math.max(1e-9,dx*dx+dy*dy),0,1);
+  const d=Math.hypot(x-a[0]-t*dx,y-a[1]-t*dy);
+  if(d<best){best=d;id=s.id;}
+ }
+ if(id){selected=selected===id?null:id;updateList();renderAll();}
+}
+function closeJunction(){views.forEach(v=>{v.popover.hidden=true;v.popover.replaceChildren()})}
+function cleanId(id){return id.replace(/-(?:left|co)$/,'')}
+function displayColour(s){
+ // Exact approved categorical palette; a left-origin posterior perforator uses its own hue.
+ return segmentColors[s.id]||segmentColors[cleanId(s.id)]||s.color;
+}
+function junction(v,options){
+ closeJunction();
+ const matches=options.map(id=>active().find(s=>cleanId(s.id)===id)).filter(Boolean);
+ if(matches.length<2)return;
+ const title=document.createElement('strong');title.textContent=tr('選擇分叉血管','Choose a branch');
+ const dismiss=document.createElement('button');dismiss.type='button';dismiss.className='dismiss';dismiss.textContent='×';dismiss.setAttribute('aria-label',tr('關閉','Close'));dismiss.onclick=closeJunction;
+ const chips=document.createElement('div');chips.className='junction-options';
+ for(const s of matches){
+  const btn=document.createElement('button');btn.type='button';btn.textContent=s.display||s.id;
+  btn.onclick=()=>{selected=s.id;closeJunction();updateList();renderAll()};
+  chips.append(btn);
+ }
+ v.popover.append(title,dismiss,chips);v.popover.hidden=false;
+}
+
+const lessonTerms={LM:['左主幹','Left main'],pLAD:['左前降支近段','Proximal LAD'],mLAD:['左前降支中段','Mid LAD'],dLAD:['左前降支遠段','Distal LAD'],pLCx:['左迴旋支近段','Proximal LCx'],dLCx:['左迴旋支遠段','Distal LCx'],pRCA:['右冠狀動脈近段','Proximal RCA'],mRCA:['右冠狀動脈中段','Mid RCA'],dRCA:['右冠狀動脈遠段','Distal RCA'],Ramus:['中間支','Ramus intermedius'],AM:['銳緣支','Acute marginal branch'],Conus:['圓錐支','Conus branch'],RV1:['右室支','Right ventricular branch'],'R-PDA':['右冠起源的後降支','PDA from RCA'],'L-PDA':['左迴旋支起源的後降支','PDA from LCx'],'R-PLB':['右後外側支','Right posterolateral branch'],'L-PLB':['左後外側支','Left posterolateral branch'],D1:['第一對角支','First diagonal branch'],D2:['第二對角支','Second diagonal branch'],OM1:['第一鈍緣支','First obtuse marginal branch'],OM2:['第二鈍緣支','Second obtuse marginal branch']};
+function updateList(){
+ const out=document.getElementById('segments');out.replaceChildren();
+ const show=(id,text,color)=>{
+  const btn=document.createElement('button');btn.type='button';btn.className='seg';
+  const current=selected===(id||null);
+  btn.classList.toggle('active',current);btn.setAttribute('aria-pressed',String(current));btn.dataset.id=id;
+  if(color){const dot=document.createElement('span');dot.className='swatch';dot.style.background=color;btn.append(dot)}
+  btn.append(document.createTextNode(text));
+  btn.onclick=()=>{selected=id||null;closeJunction();updateList();renderAll();const same=Array.from(out.children).find(x=>x.dataset.id===id);same?.focus({preventScroll:true})};
+  out.append(btn);
+ };
+ show('',tr('取消選取','Clear selection'));
+ for(const s of active())show(s.id,s.display||s.id,displayColour(s));
+ const seg=list.find(s=>s.id===selected);
+ const details=document.getElementById('details');details.replaceChildren();
+ const status=document.getElementById('modelSelection');
+ const statusText=seg?tr('已選：','Selected: ')+(seg.display||seg.id):tr('未選血管','No vessel selected');
+ if(status.textContent!==statusText)status.textContent=statusText;
+ if(seg){
+  const strong=document.createElement('strong');strong.textContent=seg.display||seg.id;
+  const pair=lessonTerms[cleanId(seg.id)]; if(pair){strong.textContent+=' · '+pair[0+(document.documentElement.lang==='en')];}
+  details.append(strong);
+  if(seg.scct){
+   const p=document.createElement('p');p.textContent=tr('對應 SCCT 2026 分段','Corresponding SCCT 2026 segment')+' '+seg.scct+tr('；模型界線為教學近似。','; model boundaries are approximate.');details.append(p);
+  }
+ }else details.textContent=tr('選取血管，比較兩個投照。','Select a vessel to compare both views.');
+}
+
+function setTree(t,resetView=false){
+ if(!['RCA','LCA','BOTH'].includes(t)||(!resetView&&t===tree))return;
+ closeJunction();tree=t;
+ if(resetView||!active().some(s=>s.id===selected))selected=null;
+ stopFill();fillProgress=1;progressControl.value=100;document.getElementById('fillOut').textContent='100%';
+ updateCompositeWarning();
+ document.querySelectorAll('[data-tree]').forEach(b=>{const on=b.dataset.tree===t;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});
+ const initial=t==='RCA'?[[45,0],[40,30]]:[[-30,-30],[40,30]];
+ views.forEach((v,i)=>{
+  if(resetView){[v.a,v.b]=initial[i];v.zoom=1;v.pan=false}
+  v.px=v.py=0;syncGesture(v)
+ });
+ updateList();renderAll();
+}
 function setMode(m){mode=m;document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===m));renderAll()}
 
 /* v0.2 development: derived geometry only; no patient-space registration claim. */
-const zh=document.documentElement.lang!=='en', tr=(a,b)=>zh?a:b;
+
 const clamp=(n,a,b)=>Math.min(b,Math.max(a,n));
 const dist=(a,b)=>Math.hypot(...a.map((x,i)=>x-b[i]));
 const cum=p=>p.reduce((out,q,i)=>(out.push(i?out[i-1]+dist(p[i-1],q):0),out),[]);
@@ -54,7 +239,7 @@ function pathAt(k,d){let c=curveLengths[k],p=raw[k];if(d<=0)return p[0];if(d>=c.
 function segmentRadius(s,i){let c=s.localArc;return radiusAt(s.key,(c[i]+c[i+1])/2)}
 const scctNumbers={"pRCA":1,"mRCA":2,"dRCA":3,"R-PDA":4,"LM":5,"pLAD":6,"mLAD":7,"dLAD":8,"D1":9,"D2":10,"pLCx":11,"OM1":12,"dLCx":13,"OM2":14,"L-PDA":15,"R-PLB":16,"Ramus":17,"L-PLB":18};
 const consensusDesc={"pRCA":"由 RCA 開口至右心室銳緣路徑中點。本圖以 AM* 起點近似銳緣。","mRCA":"由上述中點至右心室銳緣；AM* 開口僅為本圖參考地標，非必然分界。","dRCA":"由右心室銳緣至 R-PDA 起點；若無 R-PDA，則至後室間溝。本圖以 AM* 及 Crux 近似。","pLAD":"LM 終點至第一條大型室間隔穿支。本圖暫以 S1* 作教學地標，並非已確認第一主要穿支。","mLAD":"由第一大型室間隔穿支至該點往心尖路徑的中點。本圖以 S1* 及 LAD 末端近似。","dLAD":"由中段終點至 LAD 末端；心尖未獨立分割，本圖分界為近似。","pLCx":"由 LM 終點至 OM1 起點，沿左房室溝。","dLCx":"OM1 之後仍沿左房室溝的迴旋支，直至末端或 L-PDA 起點。本圖未獨立驗證房室溝末端；SYNTAX 對遠段的定義不同。","D1":"兩條最大 Diagonal branches 中較近端者；本圖保留原始研究標籤，管徑為估值。","D2":"兩條最大 Diagonal branches 中較遠端者；本圖保留原始研究標籤，管徑為估值。","L-PLB":"左冠後外側支：由 LCx 離開房室溝，向左室後外側壁延伸。保留原始 CCTA 圖譜標籤及座標；為開發版候選，未經心肌表面驗證。右側 PDA 優勢型亦可有此支。","L-PDA":"左冠起源後降支，沿後室間溝；此右側 PDA 示例不顯示。"};
-for(const s of list){let sp=lumenSpecs[s.id],a=sp.startArc,b=sp.endArc;s.localArc=[a,...curveLengths[s.key].filter(x=>x>a+1e-8&&x<b-1e-8),b];s.pts=s.localArc.map(x=>pathAt(s.key,x));s.r0=radiusAt(s.key,a);s.r1=radiusAt(s.key,b);s.scct=scctNumbers[s.id]||null;if(consensusDesc[s.id])s.desc=consensusDesc[s.id];if(s.id==='L-PLB'||s.id==='L-PLB-left'||s.id==='L-PLB-co')s.display='L-PLB†';if(dominanceMeta[s.id]){let original=dominanceMeta[s.id].base;s.scct=scctNumbers[original]||null;if(consensusDesc[original])s.desc=consensusDesc[original];if(s.id==='L-PLB-left')s.desc="左後外側支（SCCT 18）：與 L-PDA 共用 distal LCx 末端分叉，向左室下外側壁參考區域延伸；文獻及 Case 329 來源拓撲支持此候選配置，非同病例重建，完整心外膜走行未驗證。";if(s.id==='L-PLB-co')s.desc="共同優勢型示例：LCx 在末端轉為 L-PLB，供應左室後外側壁近似區域；R-PDA 由 RCA 發出。合成教學曲線。";if(s.id==='dLCx-co')s.desc="OM1 後沿房室溝延伸，末端接續 L-PLB；無左側 PDA。分界屬代表性近似。";if(s.id==='L-PDA-left'){s.display='L-PDA†';s.desc="在共同末端分叉處延續 LCx，斜向進入後室間溝參考路徑；原 Alpha.11 PDA 曲線保持不變，非同病例 CCTA 重建。";}if(s.id==='dRCA-left')s.desc="非優勢型 RCA：AM* 後漸細，延續至終末右室分支，不發出 R-PDA；長度及管徑為教學估值。";if(s.id==='dLCx-left')s.desc="優勢型 LCx：OM1 後沿左房室溝向 Crux 延伸；新增遠段為教學重建，未經心肌定位驗證。";if(s.id.startsWith('PS'))s.desc="後室間隔穿支，由 L-PDA 發出；按新 PDA 路徑比例及局部方向重新配接，未經心肌驗證。";}}
+for(const s of list){let sp=lumenSpecs[s.id],a=sp.startArc,b=sp.endArc;s.localArc=[a,...curveLengths[s.key].filter(x=>x>a+1e-8&&x<b-1e-8),b];s.pts=s.localArc.map(x=>pathAt(s.key,x));s.r0=radiusAt(s.key,a);s.r1=radiusAt(s.key,b);s.scct=scctNumbers[s.id]||null;if(consensusDesc[s.id])s.desc=consensusDesc[s.id];if(s.id==='L-PLB'||s.id==='L-PLB-left'||s.id==='L-PLB-co')s.display='L-PLB†';if(dominanceMeta[s.id]){let original=dominanceMeta[s.id].base;s.scct=scctNumbers[original]||null;if(consensusDesc[original])s.desc=consensusDesc[original];if(s.id==='L-PLB-left')s.desc="左後外側支（SCCT 18）：與 L-PDA 共用 distal LCx 末端分叉，向左室下外側壁參考區域延伸；文獻及 Case 329 來源拓撲支持此候選配置，非同病例重建，完整心外膜走行未驗證。";if(s.id==='L-PLB-co')s.desc="均衡優勢型示例：LCx 在末端轉為 L-PLB，供應左室後外側壁近似區域；R-PDA 由 RCA 發出。合成教學曲線。";if(s.id==='dLCx-co')s.desc="OM1 後沿房室溝延伸，末端接續 L-PLB；無左側 PDA。分界屬代表性近似。";if(s.id==='L-PDA-left'){s.display='L-PDA†';s.desc="在共同末端分叉處延續 LCx，斜向進入後室間溝參考路徑；原 Alpha.11 PDA 曲線保持不變，非同病例 CCTA 重建。";}if(s.id==='dRCA-left')s.desc="非優勢型 RCA：AM* 後漸細，延續至終末右室分支，不發出 R-PDA；長度及管徑為教學估值。";if(s.id==='dLCx-left')s.desc="優勢型 LCx：OM1 後沿左房室溝向 Crux 延伸；新增遠段為教學重建，未經心肌定位驗證。";if(s.id.startsWith('PS'))s.desc="後室間隔穿支，由 L-PDA 發出；按新 PDA 路徑比例及局部方向重新配接，未經心肌驗證。";}}
 
 const ringCache=new Map(),SIDES=16;
 function tubeRings(k){if(ringCache.has(k))return ringCache.get(k);const rvChain=k==='RCA-left'||k==='RVt2-left',coChain=k==='LCX-co'||k==='L-PLB-co',chain=rvChain||coChain||k==='LCX-left'||k==='L-PDA-left',K=rvChain?'RCA-left':coChain?'LCX-co':chain?'LCX-left':k,J=rvChain?'RVt2-left':coChain?'L-PLB-co':'L-PDA-left',L=curveLengths[K].at(-1),end=chain?L+curveLengths[J].at(-1):L,point=d=>chain&&d>L?pathAt(J,d-L):pathAt(K,d),rad=d=>chain&&d>L?radiusAt(J,d-L):radiusAt(K,d),collect=k=>[...curveLengths[k],...Object.values(lumenAnchors).filter(x=>x.parent===k).map(x=>x.arc),...Object.values(lumenSpecs).filter(x=>x.key===k).flatMap(x=>[x.startArc,x.endArc])];let knots=collect(K).concat(chain?collect(J).map(x=>x+L):[]);knots.sort((a,b)=>a-b);knots=knots.filter((d,i)=>!i||d-knots[i-1]>1e-8);let ds=[knots[0]];for(let i=1;i<knots.length;i++){let a=knots[i-1],b=knots[i],n=Math.max(1,Math.ceil((b-a)/.6));for(let j=1;j<=n;j++)ds.push(j===n?b:a+(b-a)*j/n)}let previous=null,normal=null;let rings=ds.map(d=>{let center=point(d),t=lunit(lsub(point(Math.min(end,d+.6)),point(Math.max(0,d-.6))));if(!normal){let seed=Math.abs(t[1])<.9?[0,1,0]:[1,0,0];normal=lunit(lsub(seed,lmul(t,dot(seed,t))))}else{let ax=lcross(previous,t),sin=lnorm(ax),cos=dot(previous,t);if(sin>1e-8){ax=lmul(ax,1/sin);normal=ladd(ladd(lmul(normal,cos),lmul(lcross(ax,normal),sin)),lmul(ax,dot(ax,normal)*(1-cos)))}normal=lunit(lsub(normal,lmul(t,dot(normal,t))))}previous=t;let binormal=lunit(lcross(t,normal)),r=rad(d),vertices=[],normals=[];for(let j=0;j<SIDES;j++){let a=j*2*Math.PI/SIDES,n=ladd(lmul(normal,Math.cos(a)),lmul(binormal,Math.sin(a)));normals.push(n);vertices.push(ladd(center,lmul(n,r)))}return {d,center,r,vertices,normals}});if(chain){ringCache.set(K,rings.filter(r=>r.d<=L+1e-8));ringCache.set(J,rings.filter(r=>r.d>=L-1e-8).map(r=>({...r,d:r.d-L})));return ringCache.get(k)}ringCache.set(k,rings);return rings}
@@ -67,17 +252,41 @@ const near=(p,q)=>q.reduce((best,x,i)=>dist(x,p)<dist(q[best],p)?i:best,0);
 const pathOffset={};
 function offset(k){if(k in pathOffset)return pathOffset[k];let a=lumenAnchors[k];return pathOffset[k]=a?offset(a.parent)+a.arc:0}
 for(const s of list){s.travel=s.localArc.map(n=>n+offset(s.key));}
-let fillProgress=1,playing=false,raf=0,axes=true;
+let fillProgress=1,playing=false,raf=0,axes=false;
 const qa=document.createElement('div');qa.className='qa-bar';
-qa.innerHTML='<button id="playContrast">'+tr('播放造影劑充填','Play contrast fill')+'</button><label class="toggle" for="fillRange">'+tr('充填進度','Fill progress')+'</label><input id="fillRange" aria-label="'+tr('充填進度','Fill progress')+'" type="range" min="0" max="100" value="100"><output id="fillOut">100%</output><label class="toggle"><input id="axisToggle" type="checkbox" checked>'+tr('解剖方向','Anatomical axes')+'</label><label class="toggle"><input id="dragToggle" type="checkbox" '+(matchMedia('(pointer:coarse)').matches?'':'checked')+'>'+tr('拖動旋轉','Drag to rotate')+'</label><span class="muted">'+tr('距離式充填示意，非血流速度或 X-ray 模擬','Distance-based fill; not flow velocity or X-ray physics')+'</span>';
-document.querySelector('.workspace').before(qa);
+qa.innerHTML='<label class="toggle"><input id="axisToggle" type="checkbox">'+tr('解剖方向','Anatomical axes')+'</label><label class="toggle"><input id="dragToggle" type="checkbox">'+tr('拖動旋轉','Drag to rotate')+'</label><div class="fill-scrub"><label for="fillRange">'+tr('充填進度','Fill progress')+'</label><input id="fillRange" type="range" min="0" max="100" value="100"><output id="fillOut">100%</output><button type="button" id="replayContrast">'+tr('重播充填','Replay fill')+'</button></div>';
+document.getElementById('fillControls').append(qa);
 const progressControl=document.getElementById('fillRange'),playControl=document.getElementById('playContrast');
-function stopFill(){playing=false;cancelAnimationFrame(raf);playControl.textContent=tr('播放造影劑充填','Play contrast fill')}
-function setFill(p){fillProgress=clamp(p,0,1);progressControl.value=Math.round(fillProgress*100);document.getElementById('fillOut').textContent=progressControl.value+'%';renderAll()}
-progressControl.oninput=()=>{stopFill();if(mode!=='angio'&&mode!=='fused')setMode('angio');setFill(+progressControl.value/100)};
-playControl.onclick=()=>{if(playing){stopFill();return}if(mode!=='fused')setMode('angio');playing=true;playControl.textContent=tr('暫停','Pause');const start=performance.now();let last=-Infinity;function step(now){if(!playing)return;const p=Math.min(1,(now-start)/2400),fallback=mode==='fused'&&views.some(v=>v.fused&&!v.fused.gl);if(!fallback||now-last>=100||p===1){setFill(p);last=now}if(p<1)raf=requestAnimationFrame(step);else stopFill()}raf=requestAnimationFrame(step)};
+let fillPaused=false;
+function paintPlayback(){
+ playControl.textContent=playing?tr('暫停','Pause'):fillPaused?tr('續播','Resume'):tr('充填','Fill');
+ playControl.dataset.playing=String(playing);playControl.setAttribute('aria-label',playing?tr('暫停充填','Pause contrast fill'):fillPaused?tr('繼續充填','Resume contrast fill'):tr('播放充填','Play contrast fill'));
+}
+function stopFill(){playing=false;fillPaused=false;cancelAnimationFrame(raf);paintPlayback()}
+function setFill(p){
+ fillProgress=clamp(p,0,1);progressControl.value=Math.round(fillProgress*100);
+ document.getElementById('fillOut').textContent=progressControl.value+'%';renderAll();
+}
+function startFill(p){
+ cancelAnimationFrame(raf);playing=true;fillPaused=false;paintPlayback();
+ const duration=2400,start=performance.now()-p*duration;let last=-Infinity;
+ function step(now){
+  if(!playing)return;
+  const progress=clamp((now-start)/duration,0,1);
+  const fallback=mode==='fused'&&views.some(v=>v.fused&&!v.fused.gl);
+  if(!fallback||now-last>=100||progress===1){setFill(progress);last=now}
+  if(progress<1)raf=requestAnimationFrame(step);else stopFill();
+ }
+ setFill(p);raf=requestAnimationFrame(step);
+}
+progressControl.oninput=()=>{stopFill();setFill(+progressControl.value/100)};
+playControl.onclick=()=>{
+ if(playing){playing=false;fillPaused=true;cancelAnimationFrame(raf);paintPlayback()}
+ else startFill(fillPaused?fillProgress:0);
+};
+document.getElementById('replayContrast').onclick=()=>startFill(0);
 document.getElementById('axisToggle').onchange=e=>{axes=e.target.checked;renderAll()};
-document.getElementById('dragToggle').onchange=e=>{views.forEach(v=>v.screen.classList.toggle('drag-enabled',e.target.checked))};
+document.getElementById('dragToggle').onchange=e=>{views.forEach(syncGesture)};
 const oldDrawCanvas=drawCanvas;
 function segmentPath(ctx,s,f,limit,layer){for(let i=0;i<s.pts.length-1;i++){let d0=s.travel[i],d1=s.travel[i+1];if(d0>=limit)break;let t=clamp((limit-d0)/Math.max(1e-9,d1-d0),0,1),a=f.project(s.pts[i]),b=f.project(mix(s.pts[i],s.pts[i+1],t)),r=segmentRadius(s,i);ctx.lineWidth=Math.max(.9,2*r*f.scale*layer);ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke();}}
 drawCanvas=function(v,f){if(mode!=='angio')return oldDrawCanvas(v,f);const ctx=setupCanvas(v.canvas,f.w,f.h),bg=ctx.createRadialGradient(f.w/2,f.h/2,10,f.w/2,f.h/2,Math.max(f.w,f.h)*.7);bg.addColorStop(0,'#e2e4e5');bg.addColorStop(1,'#bfc4c7');ctx.fillStyle=bg;ctx.fillRect(0,0,f.w,f.h);let activeParts=active(),limit=fillProgress*Math.max(...activeParts.map(s=>s.travel.at(-1)))+1e-8;
@@ -86,7 +295,7 @@ for(const group of groups.values()){let m=setupCanvas(v.mask,f.w,f.h),dim=select
 if(selected){ctx.strokeStyle='#a65125';ctx.lineCap='round';for(const s of activeParts.filter(s=>s.id===selected))segmentPath(ctx,s,f,limit,.42)}
 };
 const oldLabels=drawLabels;
-drawLabels=function(v,f){oldLabels(v,f);if(!axes)return;let ctx=v.overlay.getContext('2d'),x=f.w-51,y=f.h-49;ctx.save();ctx.font='600 10px system-ui';ctx.textAlign='center';ctx.lineWidth=1.4;const bg=mode==='angio'?'rgba(238,240,241,.86)':'rgba(9,15,18,.86)';ctx.fillStyle=bg;ctx.fillRect(x-40,y-40,82,82);for(const [label,p,col] of [['L',[1,0,0],'#b76d50'],['S',[0,1,0],'#458f76'],['A',[0,0,1],'#658fc4']]){let dx=dot(p,f.b.right)*26,dy=-dot(p,f.b.up)*26;ctx.strokeStyle=col;ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+dx,y+dy);ctx.stroke();if(Math.hypot(dx,dy)<4){ctx.beginPath();ctx.arc(x,y,3,0,Math.PI*2);ctx.stroke();ctx.fillText(label,x+10,y+13)}else ctx.fillText(label,x+dx*1.22,y+dy*1.22+3)}ctx.restore()};
+drawLabels=function(v,f){oldLabels(v,f);if(!axes)return;let ctx=v.overlay.getContext('2d'),x=f.w-51,y=f.h-49;ctx.save();ctx.font='600 10px system-ui';ctx.textAlign='center';ctx.lineWidth=1.4;const bg=(mode==='angio'||document.documentElement.dataset.theme==='light')?'rgba(238,240,241,.86)':'rgba(9,15,18,.86)';ctx.fillStyle=bg;ctx.fillRect(x-40,y-40,82,82);for(const [label,p,col] of [['L',[1,0,0],'#b76d50'],['S',[0,1,0],'#458f76'],['A',[0,0,1],'#658fc4']]){let dx=dot(p,f.b.right)*26,dy=-dot(p,f.b.up)*26;ctx.strokeStyle=col;ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+dx,y+dy);ctx.stroke();if(Math.hypot(dx,dy)<4){ctx.beginPath();ctx.arc(x,y,3,0,Math.PI*2);ctx.stroke();ctx.fillText(label,x+10,y+13)}else ctx.fillText(label,x+dx*1.22,y+dy*1.22+3)}ctx.restore()};
 const oldThree=threeInit;
 threeInit=function(v){if(!THREE||mode==='angio'||v.webglFailed)return;if(v.gl)return;oldThree(v);if(!v.gl){v.webglFailed=true;return}v.gl.setPixelRatio(Math.min(matchMedia('(pointer:coarse)').matches?1.5:2,devicePixelRatio||1));v.gl.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();v.webglFailed=true;v.gl.domElement.remove();v.gl=null;document.getElementById('engine').textContent=tr('Canvas 備用模式：WebGL 已中斷','Canvas fallback: WebGL context lost');render(v)},{once:true})};
 const oldRender=render;
@@ -94,9 +303,9 @@ render=function(v){try{oldRender(v)}catch(e){if(!v.gl)throw e;v.webglFailed=true
 const oldBuild=buildView;
 buildView=function(i){oldBuild(i);let v=views[i];v.metric=document.createElement('div');v.metric.className='qa-metric';v.el.querySelector('.view-controls').appendChild(v.metric);v.screen.classList.toggle('drag-enabled',document.getElementById('dragToggle').checked)};
 const originalSetMode=setMode;setMode=function(m){if(m!=='angio')stopFill();originalSetMode(m);if(THREE&&m!=='angio')document.getElementById('engine').textContent=views.every(v=>v.gl)?tr('Three.js WebGL · 研究原型','Three.js WebGL · research prototype'):tr('Canvas 備用模式','Canvas fallback')};
-const oldSetTree=setTree;setTree=function(t){stopFill();fillProgress=1;progressControl.value=100;document.getElementById('fillOut').textContent='100%';oldSetTree(t)};
 
-function setDominance(value){if(!dominanceSets[value])return;dominance=value;selected=null;stopFill();fillProgress=1;progressControl.value=100;document.getElementById('fillOut').textContent='100%';document.getElementById('dominanceNote').textContent=dominanceNotes[value];document.querySelectorAll('[data-dominance]').forEach(b=>{b.classList.toggle('active',b.dataset.dominance===value);b.setAttribute('aria-pressed',String(b.dataset.dominance===value))});updateCompositeWarning();updateList();renderAll()}
+
+function setDominance(value){if(!dominanceSets[value])return;closeJunction();dominance=value;selected=null;stopFill();fillProgress=1;progressControl.value=100;document.getElementById('fillOut').textContent='100%';document.getElementById('dominanceNote').textContent=dominanceNotes[value];document.querySelectorAll('[data-dominance]').forEach(b=>{b.classList.toggle('active',b.dataset.dominance===value);b.setAttribute('aria-pressed',String(b.dataset.dominance===value))});updateCompositeWarning();updateList();renderAll()}
 function updateCompositeWarning(){document.getElementById('compositeWarning').classList.toggle('visible',showAtlasBranches&&sideBranchManifest.branches.some(b=>tree==='BOTH'||b.side===tree));}
 function setAtlasBranches(enabled){showAtlasBranches=!!enabled;document.getElementById('atlasBranches').checked=showAtlasBranches;if(!active().some(s=>s.id===selected))selected=null;stopFill();setFill(1);updateCompositeWarning();updateList();renderAll();}
 
@@ -104,31 +313,40 @@ const fusedNote=document.getElementById('fusionStatus'),atlasToggle=document.get
 let fusedLoad=null, fusion=null, wantedMode=mode, fusedSaved=null, candidateText='';
 const baseSetMode=setMode, baseDrawLabels=drawLabels, baseRender=render, baseUpdate=updateList, baseTree=setTree,baseDom=setDominance, baseThree=threeInit;
 function jsAsset(src){return new Promise((ok,no)=>{let s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>{s.remove();no(Error(src))};document.head.append(s)})}
-function maintainFusionNote(){
- if(mode!=='fused')return;
- const fb=views.some(v=>v.fused&&!v.fused.gl);
- document.getElementById('engine').textContent=fb?tr('融合管腔 · Canvas 備用','Fused lumen · Canvas fallback'):tr('融合管腔 · WebGL','Fused lumen · WebGL');
- fusedNote.textContent=tr('Review 2 固定融合網格 · 只供教學；充填表示表面到達次序，並非實際血流。','Fixed Review 2 meshes · Teaching only. Fill shows surface arrival order, not physiological flow.')+(fb?' · Canvas':' · WebGL');
-}
+function maintainFusionNote(){}
 setMode=function(m){
- wantedMode=m;
- if(m==='fused'&&!fusion&&window.createAtlasFusion&&window.AtlasFusionData){fusion=window.createAtlasFusion(window.AtlasFusionData);delete window.AtlasFusionData;}
- if(m==='fused'&&!fusion){
-  fusedNote.hidden=false;fusedNote.textContent=tr('載入固定融合網格…','Loading fixed fused meshes…');
-  fusedLoad??=Promise.all([jsAsset('fused-roadmap-renderer.js'),jsAsset('fusion-review2-data.js')]).then(()=>window.AtlasFusionReady).then(()=>{fusion=window.createAtlasFusion(window.AtlasFusionData);delete window.AtlasFusionData;}).catch(()=>{fusedLoad=null;if(wantedMode==='fused'){fusedNote.textContent=tr('融合資料未能載入；原有模式仍可使用。','Fused data could not load; existing modes remain available.')}});
-  fusedLoad.then(()=>{if(fusion&&wantedMode==='fused')setMode('fused')});return;
+ const colour=m==='fused'||m==='segment',nextMode=colour?'fused':'angio',changed=wantedMode!==nextMode;wantedMode=nextMode;
+ stopFill();closeJunction();
+ // A display-mode change is not a continuation of a paused contrast animation.
+ // Restore the full vessel tree; playback remains available in either mode.
+ if(changed){fillProgress=1;progressControl.value=100;document.getElementById('fillOut').textContent='100%';}
+ if(colour&&mode!=='fused'&&mode!=='segment')fusedSaved=showAtlasBranches;
+ if(colour){showAtlasBranches=true;atlasToggle.checked=true;}
+ else if(fusedSaved!==null){showAtlasBranches=fusedSaved;atlasToggle.checked=fusedSaved;fusedSaved=null;}
+ document.getElementById('extraBranchesControl').hidden=colour;
+ mode=colour?(fusion?'fused':'segment'):'angio';
+ document.querySelectorAll('[data-mode]').forEach(b=>{
+  const value=b.dataset.mode===wantedMode;b.classList.toggle('active',value);b.setAttribute('aria-pressed',String(value));
+ });
+ if(selected&&!active().some(s=>s.id===selected))selected=null;
+ fusedNote.hidden=true;updateList();renderAll();
+ if(colour&&!fusion){
+  fusedLoad??=Promise.all([jsAsset('fused-roadmap-renderer.js?v=beta2b4'),jsAsset('fusion-review2-data.js')])
+  .then(()=>window.AtlasFusionReady)
+  .then(()=>{fusion=window.createAtlasFusion(window.AtlasFusionData);delete window.AtlasFusionData;
+    if(wantedMode==='fused'){mode='fused';renderAll();}
+  }).catch(()=>{fusedLoad=null;if(wantedMode==='fused'){
+    fusedNote.textContent=tr('管腔載入未完成，已用簡化分段色彩顯示。','Fused surface unavailable. Showing lightweight colour segments.');
+    fusedNote.hidden=false;
+  }});
  }
- if(m==='fused'&&mode!=='fused'){fusedSaved=showAtlasBranches;showAtlasBranches=true;atlasToggle.checked=true;atlasToggle.disabled=true;stopFill();fillProgress=1;progressControl.value=100;document.getElementById('fillOut').textContent='100%';}
- if(m!=='fused'&&mode==='fused'){showAtlasBranches=fusedSaved;atlasToggle.disabled=false;atlasToggle.checked=fusedSaved;stopFill();if(selected&&!active().some(s=>s.id===selected))selected=null;}
- candidateText='';fusedNote.hidden=m!=='fused';
- baseSetMode(m); if(m!=='fused')document.getElementById('engine').textContent=THREE&&m!=='angio'&&views.every(v=>v.gl)?tr('Three.js WebGL · 研究原型','Three.js WebGL · research prototype'):tr('Canvas 投影模式','Canvas projection mode'); updateCompositeWarning();updateList();maintainFusionNote();
 };
 threeInit=function(v){if(mode!=='fused')baseThree(v)};
 function ensureFusion(v){
  if(v.fused)return v.fused;
  let c=document.createElement('canvas');c.className='fused-surface';c.style.cssText='position:absolute;inset:0;width:100%;height:100%;pointer-events:none';
  v.screen.insertBefore(c,v.overlay);
- v.fused=fusion.init(c);
+ try{v.fused=fusion.init(c)}catch{v.fused=null}
  if(!v.fused){let repl=c.cloneNode();c.replaceWith(repl);c=repl;v.fused={canvas:c,ctx:c.getContext('2d')}}
  c.addEventListener('webglcontextlost',e=>{e.preventDefault();c.remove();v.fused=null;const q=document.createElement('canvas');q.className='fused-surface';q.style.cssText=c.style.cssText;v.screen.insertBefore(q,v.overlay);v.fused={canvas:q,ctx:q.getContext('2d')};render(v)},{once:true});
  return v.fused;
@@ -138,7 +356,8 @@ drawCanvas=function(v,f){
  if(mode!=='fused')return legacyDraw(v,f);
  const x=ensureFusion(v),label=selected;
  const display=label?.replace(/-(?:left|co)$/,'');
- v.fusedState=fusion.config({tree,dominance,ramus:showVariants,chosen:fusion.labels.indexOf(display)+1,progress:fillProgress},f);
+ const palette=Object.fromEntries(active().map(s=>[cleanId(s.id),displayColour(s)]));
+ v.fusedState=fusion.config({tree,dominance,ramus:showVariants,chosen:fusion.labels.indexOf(display)+1,progress:fillProgress,palette,theme:document.documentElement.dataset.theme},f);
  fusion.draw(x,v.fusedState);
 };
 render=function(v){
@@ -152,20 +371,229 @@ function pickFused(v,e){
  if(!v.fused||!v.fusedState)return;
  const r=v.screen.getBoundingClientRect();
  const code=fusion.pick(v.fused,v.fusedState,e.clientX-r.left,e.clientY-r.top);
- const ids=fusion.candidates[code-1]||[], options=ids.map(n=>fusion.labels[n-1]);
- const match=active().find(s=>options.includes(s.id.replace(/-(?:left|co)$/,'')));
- selected=ids.length===1&&match?match.id:null;
- candidateText=ids.length>1?options.join(' / '):'';
- updateList();renderAll();
+ const options=(fusion.candidates[code-1]||[]).map(n=>fusion.labels[n-1]);
+ if(options.length>1){junction(v,options);return;}
+ const match=active().find(s=>options.includes(cleanId(s.id)));
+ if(match){selected=selected===match.id?null:match.id;updateList();renderAll();}
 }
-updateList=function(){baseUpdate();const p=document.getElementById('details');if(mode==='fused'&&candidateText&&!selected){const n=document.createElement('p');n.textContent=tr('分叉交界，候選分段：','Junction candidates: ')+candidateText+tr('。請從血管清單選取。','. Select one from the vessel list.');p.prepend(n)}document.querySelectorAll('.seg').forEach(b=>b.addEventListener('click',()=>candidateText='',{capture:true}))};
-setTree=function(t){candidateText='';baseTree(t)};
+setTree=function(t,resetView=false){candidateText='';baseTree(t,resetView)};
 setDominance=function(t){candidateText='';baseDom(t)};
 const priorAtlasBranches=setAtlasBranches;
 setAtlasBranches=function(enabled){if(mode==='fused'&&!enabled)return;priorAtlasBranches(enabled)};
 
-buildView(0);buildView(1);document.querySelectorAll('[data-dominance]').forEach(b=>b.onclick=()=>setDominance(b.dataset.dominance));const septalCompare=document.createElement('button');septalCompare.type='button';septalCompare.textContent="前／後室間隔穿支對照";septalCompare.title="顯示全冠脈及兩個 Cranial 投照；比較 LAD 與 PDA 穿支。";septalCompare.onclick=()=>{setTree('BOTH');setAtlasBranches(true);[[ -10,40],[40,30]].forEach((p,i)=>{[views[i].a,views[i].b]=p});renderAll()};document.querySelector('.toolbar').appendChild(septalCompare);document.getElementById('atlasBranches').onchange=e=>setAtlasBranches(e.target.checked);document.querySelectorAll('[data-tree]').forEach(b=>b.onclick=()=>setTree(b.dataset.tree));document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));document.getElementById('labels').onchange=e=>{showLabels=e.target.checked;renderAll()};document.getElementById('variants').onchange=e=>{candidateText='';showVariants=e.target.checked;selected=null;updateList();renderAll()};document.getElementById('reset').onclick=()=>{showVariants=false;showAtlasBranches=true;document.getElementById('atlasBranches').checked=true;updateCompositeWarning();showLabels=true;document.getElementById('labels').checked=true;document.getElementById('variants').checked=false;setMode('angio');setDominance('right');setTree('RCA')};document.getElementById('atlasBranches').checked=showAtlasBranches;updateCompositeWarning();updateList();renderAll();
-// Load pinned Three.js, while retaining complete offline orthographic fallback.
-let script=document.createElement('script');script.src='https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js';script.onload=()=>{THREE=window.THREE;if(THREE){renderAll();if(mode==='fused')return;document.getElementById('engine').innerHTML='Three.js 已載入；選取 3D 表面啟用 WebGL'}else fail()};function fail(){if(mode==='fused')return;document.getElementById('engine').innerHTML='Canvas 離線投影模式<br>Three.js 未載入'}script.onerror=fail;document.head.appendChild(script);setTimeout(()=>{if(!THREE)fail()},3500);
+// B graphical learning aids: use existing active model & angle state; no geometry mutation.
+function gfxEl(tag, cls, msg){const n=document.createElement(tag);if(cls)n.className=cls;if(msg!==undefined)n.textContent=msg;return n}
+function gfxChain(id, parts=active()){
+ const byKey=new Map(), byId=new Map(parts.map(s=>[s.id,s]));for(const s of parts){const a=lumenSpecs[s.id];if(!a)continue;if(!byKey.has(a.key))byKey.set(a.key,[]);byKey.get(a.key).push(s)}
+ for(const a of byKey.values())a.sort((x,y)=>lumenSpecs[x.id].startArc-lumenSpecs[y.id].startArc);
+ let cur=byId.get(id),chain=[],seen=new Set(),eps=1e-6;
+ while(cur&&!seen.has(cur.id)){seen.add(cur.id);chain.unshift(cur);const spec=lumenSpecs[cur.id];if(!spec)break;
+  const previous=(byKey.get(spec.key)||[]).find(x=>x.id!==cur.id&&Math.abs(lumenSpecs[x.id].endArc-spec.startArc)<eps&&lumenSpecs[x.id].startArc<spec.startArc-eps);
+  if(previous){cur=previous;continue}
+  const anchor=lumenAnchors[spec.key];if(!anchor)break;
+  cur=(byKey.get(anchor.parent)||[]).find(x=>{let p=lumenSpecs[x.id];return anchor.arc>=p.startArc-eps&&anchor.arc<=p.endArc+eps});
+ }return chain;
+}
+function gfxSelect(id){if(!active().some(s=>s.id===id))return;selected=id;closeJunction();updateList();renderAll()}
+function gfxGauge(v){
+ const gauge=(angle,axis,left,right)=>{const r=24,cx=42,cy=36,dx=Math.sin(angle*deg)*r,dy=-Math.cos(angle*deg)*r;
+ return `<svg viewBox="0 0 84 78" aria-hidden="true"><circle cx="42" cy="36" r="24" class="gfx-orbit"/><path d="M42 12 A24 24 0 0 0 42 60" class="gfx-carm" transform="rotate(${angle},42,36)"/><path d="M42 12V60M18 36H66" class="gfx-axis"/><rect x="36" y="27" width="12" height="18" rx="5" class="gfx-patient"/><line x1="${cx-dx}" y1="${cy-dy}" x2="${cx+dx}" y2="${cy+dy}" class="gfx-beam"/><circle cx="${cx-dx}" cy="${cy-dy}" r="3" class="gfx-source"/><rect x="${cx+dx-8}" y="${cy+dy-3}" width="16" height="6" rx="2" class="gfx-detector" transform="rotate(${angle},${cx+dx},${cy+dy})"/><text x="42" y="7" text-anchor="middle">A</text><text x="42" y="73" text-anchor="middle">P</text><text x="8" y="39" text-anchor="middle">${left}</text><text x="76" y="39" text-anchor="middle">${right}</text></svg>`};
+ const label=(a,pos,neg)=>a===0?'0°':(a>0?pos:neg)+' '+Math.abs(a)+'°';
+ return `<div class="gfx-gauge"><span>${label(v.a,'LAO','RAO')}</span>${gauge(v.a,'primary','R','L')}</div><div class="gfx-gauge"><span>${label(v.b,'CRA','CAU')}</span>${gauge(v.b,'secondary','F','H')}</div>`
+}
+const gfxBuild=buildView;
+buildView=function(i){
+ gfxBuild(i);const v=views[i];
+ const aid=gfxEl('div','gfx-aids'),path=gfxEl('div','gfx-path'),intro=gfxEl('div','gfx-path-title',tr('血管路徑','Vessel path')),row=gfxEl('div','gfx-chain');
+ path.append(intro,row);row.setAttribute('aria-label',tr('由開口至所選血管的模型路徑','Model route from ostium to selected vessel'));
+ const leg=gfxEl('div','gfx-legend'),head=gfxEl('div','gfx-legend-title',tr('分段圖例 · 按段選取','Segment legend · tap to select')),legendList=gfxEl('div','gfx-legend-list'),caption=gfxEl('small','gfx-caption',tr('主幹近淺遠深；同類側支近深遠淺。短線為近似分段界線。','Main trunks: light proximal, dark distal. Within a branch family: dark proximal, light distal. Ticks are approximate.'));
+ leg.append(head,legendList,caption);const arm=gfxEl('div','gfx-arm'),armText=gfxEl('div','gfx-arm-text'),svg=gfxEl('div','gfx-gauges');armText.append(gfxEl('strong','',tr('C-arm 投照方向','C-arm orientation')),gfxEl('small','',tr('示意 · 非機器校準','Schematic · not calibrated')),gfxEl('small','',tr('方塊：探測器；圓點：X 光源','Bar: detector · Dot: source')),gfxEl('small','',tr('A 前 / P 後 / R 右 / L 左 / H 頭 / F 足','A anterior · P posterior · R right · L left · H head · F feet')));arm.append(armText,svg);
+ aid.append(path,leg);
+ const study=gfxEl('details','view-learning'),summary=gfxEl('summary','',tr('血管路徑與分段圖例','Vessel path & segment legend'));
+ study.open=!matchMedia('(max-width:670px)').matches;study.append(summary,aid);
+ const controls=v.el.querySelector('.view-controls');controls.append(arm);controls.insertAdjacentElement('afterend',study);v.controls=controls;
+ v.gfx={aid,row,leg,legendList,svg,arm,pathKey:null,legendKey:null,angleKey:null};
+};
+function gfxGuideColour(s){return mode==='angio'?(s.id===selected?'#a65125':'#828282'):displayColour(s)}
+function gfxLegendButton(s,cls){
+ const b=gfxEl('button',cls,s.display||cleanId(s.id));b.type='button';b.dataset.vessel=s.id;
+ b.style.setProperty('--seg',gfxGuideColour(s));b.setAttribute('aria-pressed',String(s.id===selected));b.onclick=()=>gfxSelect(s.id);return b
+}
+function gfxBranchGroup(s){
+ const spec=lumenSpecs[s.id],parent=lumenAnchors[spec?.key]?.parent||'',base=cleanId(parent);
+ if(cleanId(s.id)==='LM'||base==='LAD'&&cleanId(s.id)==='Ramus')return 'LM';
+ if(base==='RCA')return /^RVt[12]$/.test(cleanId(s.id))?'RVt':'RCA';
+ if(base==='LAD')return /^S[123]$/.test(cleanId(s.id))?'S':'D';
+ if(base==='LCX')return 'LCx';
+ if(base.endsWith('-PDA'))return base;
+ return 'Other';
+}
+function gfxRefresh(v){
+ const g=v.gfx;if(!g)return;const parts=active(),chain=gfxChain(selected,parts),theme=document.documentElement.dataset.theme;
+ const pathKey=theme+'|'+mode+'|'+chain.map(x=>x.id).join(',');
+ if(pathKey!==g.pathKey){g.pathKey=pathKey;g.row.replaceChildren();if(!chain.length)g.row.append(gfxEl('span','gfx-placeholder',tr('選取血管，即顯示由開口起的分支次序','Select a vessel to trace its model route from the ostium')));
+ else{const items=[...chain];items.forEach((s,i)=>{if(i)g.row.append(gfxEl('span','gfx-arrow','›'));g.row.append(gfxLegendButton(s,'gfx-path-node'))})}}
+ const enabled=document.getElementById('gfxIntervals').checked,armOn=document.getElementById('gfxOrientation').checked;
+ g.leg.hidden=!enabled||mode==='angio';g.arm.hidden=!armOn;
+ const legendKey=theme+'|'+mode+'|'+selected+'|'+parts.map(s=>s.id).join(',');
+ if(legendKey!==g.legendKey){g.legendKey=legendKey;g.legendList.replaceChildren();
+  const main=new Set();
+  for(const base of ['RCA','LAD','LCx']){
+   const partsOn=parts.filter(s=>new RegExp('^[pmd]'+base+'$').test(cleanId(s.id))).sort((a,b)=>lumenSpecs[a.id].startArc-lumenSpecs[b.id].startArc);
+   if(!partsOn.length)continue;const line=gfxEl('div','gfx-line');line.setAttribute('aria-label',base);
+   for(const s of partsOn){main.add(s.id);line.append(gfxLegendButton(s,'gfx-piece'))}g.legendList.append(line)
+  }
+  const groups=new Map();for(const s of parts){if(main.has(s.id))continue;const k=gfxBranchGroup(s);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(s)}
+  for(const k of ['LM','RCA','RVt','R-PDA','D','S','LCx','L-PDA','Other']){
+   const branches=groups.get(k);if(!branches?.length)continue;
+   branches.sort((a,b)=>(lumenAnchors[lumenSpecs[a.id]?.key]?.arc??0)-(lumenAnchors[lumenSpecs[b.id]?.key]?.arc??0));
+   const group=gfxEl('div','gfx-branch-group'),title=gfxEl('span','gfx-branch-label',k==='LM'?tr('左主幹／中間支','LM / Ramus'):k==='Other'?tr('其他血管','Other vessels'):k==='RVt'?tr('RCA 終末右室分支','RCA terminal RV branches'):k==='D'?tr('LAD 對角支','LAD diagonal branches'):k==='S'?tr('LAD 室間隔穿支','LAD septal perforators'):k+tr(' 分支',' branches')),row=gfxEl('div','gfx-branch-row');
+   for(const s of branches)row.append(gfxLegendButton(s,'gfx-branch-chip'));
+   group.append(title,row);g.legendList.append(group)
+  }
+ }
+ if(armOn){const angleKey=v.a+','+v.b;if(angleKey!==g.angleKey){g.angleKey=angleKey;g.svg.innerHTML=gfxGauge(v);g.svg.setAttribute('role','img');g.svg.setAttribute('aria-label',tr('探測器方向：','Detector orientation: ')+fmt(v.a,v.b));}}
+}
+const gfxPrevLabels=drawLabels;
+drawLabels=function(v,f){gfxPrevLabels(v,f);if(!document.getElementById('gfxIntervals').checked||mode==='angio')return;
+ const parts=active(),ctx=v.overlay.getContext('2d'),eps=1e-6,limit=fillProgress*Math.max(...parts.map(s=>s.travel.at(-1)))+1e-8;
+ ctx.save();ctx.lineCap='round';
+ for(const s of parts){const label=cleanId(s.id);if(!/^[pm](RCA|LAD|LCx)$/.test(label))continue;const spec=lumenSpecs[s.id];if(!spec||s.travel.at(-1)>limit)continue;
+ const next=parts.find(n=>{let a=lumenSpecs[n.id];return a&&n!==s&&a.key===spec.key&&Math.abs(a.startArc-spec.endArc)<eps});if(!next)continue;
+ const q=f.project(pathAt(spec.key,spec.endArc)),a=f.project(pathAt(spec.key,Math.max(0,spec.endArc-1))),b=f.project(pathAt(spec.key,spec.endArc+1));
+ const dx=b[0]-a[0],dy=b[1]-a[1],len=Math.hypot(dx,dy);if(len<1||q[0]<5||q[0]>f.w-5||q[1]<5||q[1]>f.h-5)continue;
+ const radius=radiusAt(spec.key,spec.endArc)*f.scale;
+ // At phone overview scale the colour transition alone marks the boundary.
+ if(radius<2.5)continue;
+ const tick=Math.min(6,radius*.76),nx=-dy/len*tick,ny=dx/len*tick;
+ ctx.globalAlpha=selected&&selected!==s.id&&selected!==next.id?.25:.65;
+ ctx.strokeStyle='#172b32';ctx.lineWidth=.75;ctx.beginPath();ctx.moveTo(q[0]-nx,q[1]-ny);ctx.lineTo(q[0]+nx,q[1]+ny);ctx.stroke();
+ }ctx.restore();
+};
+const gfxPrevRender=render;
+render=function(v){gfxPrevRender(v);gfxRefresh(v);window.AtlasHeartReference?.update(v,document.getElementById('gfxHeart').checked,zh)};
+for(const id of ['gfxIntervals','gfxOrientation','gfxHeart'])document.getElementById(id).addEventListener('change',()=>renderAll());
+
+buildView(0);buildView(1);
+
+function installProjectionCompare(){
+ const viewGrid=document.getElementById('views'),workspaceMarker=document.createComment('projection views');
+ viewGrid.before(workspaceMarker);
+ const open=gfxEl('button','',tr('雙窗比較','Compare A/B'));open.id='compareOpen';open.type='button';open.setAttribute('aria-haspopup','dialog');open.setAttribute('aria-expanded','false');open.setAttribute('aria-controls','projectionCompare');
+ open.textContent=tr('雙窗','Compare');open.setAttribute('aria-label',tr('雙窗比較','Compare A/B'));document.getElementById('displayOptions').before(open);
+ const dialog=gfxEl('dialog');dialog.id='projectionCompare';dialog.setAttribute('aria-labelledby','compareTitle');
+ const top=gfxEl('div','compare-bar'),title=gfxEl('div','compare-title'),h=gfxEl('strong','',tr('雙窗比較','Dual projection'));h.id='compareTitle';
+ const status=gfxEl('span','','');status.id='compareSelection';status.setAttribute('role','status');title.append(h,status);
+ const tabs=gfxEl('div','compare-target');tabs.setAttribute('role','group');tabs.setAttribute('aria-label',tr('調整投照','Adjust projection'));
+ tabs.append(gfxEl('span','compare-adjust-label',tr('點投照切換','Tap a view')));
+ const buttons=[0,1].map(i=>{const b=gfxEl('button','',i?'B':'A');b.type='button';b.setAttribute('aria-label',tr('調整投照 ','Adjust view ')+(i?'B':'A'));b.onclick=()=>activate(i);tabs.append(b);return b});
+ const close=gfxEl('button','compare-close',tr('完成','Done'));close.type='button';close.onclick=()=>dialog.close();
+ top.append(title,tabs,close);
+ const area=gfxEl('div');area.id='compareViews';const dock=gfxEl('div');dock.id='compareDock';
+ dialog.append(top,area,dock);document.body.append(dialog);
+ let focusedView=0;
+ function activate(i){focusedView=i;buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));views.forEach((v,j)=>{v.controls.hidden=i!==j;v.el.classList.toggle('compare-active',i===j)});closeJunction()}
+ function scales(){return views.map(v=>fit(v,Math.max(1,v.screen.clientWidth),Math.max(1,v.screen.clientHeight)).scale)}
+ function preservePan(prior){views.forEach((v,i)=>{const ratio=fit(v,Math.max(1,v.screen.clientWidth),Math.max(1,v.screen.clientHeight)).scale/prior[i];if(Number.isFinite(ratio)){v.px*=ratio;v.py*=ratio}})}
+ function statusUpdate(){status.textContent=document.getElementById('modelSelection').textContent}
+ new MutationObserver(statusUpdate).observe(document.getElementById('modelSelection'),{childList:true,characterData:true,subtree:true});
+ open.onclick=()=>{if(dialog.open)return;closeJunction();const before=scales();area.append(viewGrid);views.forEach(v=>{dock.append(v.controls)});activate(focusedView);statusUpdate();dialog.showModal();open.setAttribute('aria-expanded','true');document.documentElement.classList.add('compare-open');preservePan(before);renderAll();buttons[focusedView].focus({preventScroll:true})};
+ // Capture dimensions before close hides the dialog; native escape uses the same path.
+ function exit(){if(!dialog.open)return;const before=scales();dialog.close();restore(before)}
+ function restore(before){if(viewGrid.parentElement!==area)return;open.setAttribute('aria-expanded','false');document.documentElement.classList.remove('compare-open');workspaceMarker.after(viewGrid);views.forEach(v=>{v.controls.hidden=false;v.el.classList.remove('compare-active');v.screen.after(v.controls)});if(before)preservePan(before);closeJunction();renderAll();open.focus({preventScroll:true})}
+ close.onclick=exit;dialog.addEventListener('cancel',e=>{e.preventDefault();exit()});dialog.addEventListener('close',()=>restore(null));
+ // Changing the preset in either card also selects its slider dock.
+ views.forEach((v,i)=>{
+  v.activateComparePane=()=>{if(!dialog.open||focusedView===i)return false;activate(i);return true};
+  v.select.addEventListener('change',()=>{if(dialog.open&&focusedView!==i)activate(i)});
+  // Activate from the title, preset or inactive canvas. First canvas pointerdown above
+  // switches the dock; subsequent touches still use the original picking/pan handlers.
+  v.el.addEventListener('click',e=>{if(!e.target.closest('.junction'))v.activateComparePane()});
+  v.el.addEventListener('keydown',e=>{if(dialog.open&&e.target===v.el&&(e.key==='Enter'||e.key===' ')){e.preventDefault();v.activateComparePane()}});
+ });
+}
+installProjectionCompare();
+
+document.querySelectorAll('[data-dominance]').forEach(b=>b.onclick=()=>setDominance(b.dataset.dominance));
+document.querySelectorAll('[data-tree]').forEach(b=>b.onclick=()=>setTree(b.dataset.tree));
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
+document.getElementById('atlasBranches').onchange=e=>setAtlasBranches(e.target.checked);
+document.getElementById('septalCompare').onclick=()=>{setTree('BOTH');setAtlasBranches(true);[[-10,40],[40,30]].forEach((p,i)=>{[views[i].a,views[i].b]=p});renderAll()};
+document.getElementById('labels').onchange=e=>{showLabels=e.target.checked;renderAll()};
+document.getElementById('variants').onchange=e=>{closeJunction();showVariants=e.target.checked;selected=null;updateList();renderAll()};
+document.getElementById('reset').onclick=()=>{
+ document.getElementById("gfxOrientation").checked=true;document.getElementById("gfxIntervals").checked=true;document.getElementById("gfxHeart").checked=false;
+ showVariants=false;showLabels=true;showAtlasBranches=true;fusedSaved=null;axes=false;
+ for(const [id,val] of Object.entries({labels:true,variants:false,atlasBranches:true,axisToggle:false,dragToggle:false}))document.getElementById(id).checked=val;
+ setMode('fused');setDominance('right');setTree('RCA',true);
+};
+function setTheme(theme){
+ document.documentElement.dataset.theme=theme;
+ try{localStorage.setItem('atlas.theme',theme)}catch{}
+ const themeButton=document.getElementById('themeSwitch');themeButton.dataset.themeCurrent=theme;const action=theme==='light'?tr('目前淺色，切換至深色','Light theme, switch to dark'):tr('目前深色，切換至淺色','Dark theme, switch to light');themeButton.setAttribute('aria-label',action);themeButton.title=action;
+ updateList();renderAll();
+}
+document.getElementById('themeSwitch').onclick=()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+const picker=document.getElementById('vesselPicker'),pickerSearch=document.getElementById('vesselSearch'),pickerList=document.getElementById('pickerList');
+function populatePicker(){
+ const q=pickerSearch.value.trim().toLowerCase();pickerList.replaceChildren();
+ const options=active().filter(s=>[s.id,s.display,...(lessonTerms[cleanId(s.id)]||[])].join(' ').toLowerCase().includes(q));
+ document.getElementById('pickerEmpty').hidden=options.length>0;
+ for(const s of options){
+  const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',String(s.id===selected));
+  const swatch=document.createElement('span');swatch.className='swatch';swatch.style.background=displayColour(s);
+  b.append(swatch,document.createTextNode(s.display||s.id));
+  b.onclick=()=>{selected=s.id;closeJunction();updateList();renderAll();picker.close()};
+  pickerList.append(b);
+ }
+}
+pickerSearch.oninput=populatePicker;
+document.querySelector('[data-picker-close]').onclick=()=>picker.close();
+const motionReduced=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.addEventListener('click',e=>{
+ if(e.target.closest('[data-vessel-picker]')){pickerSearch.value='';populatePicker();picker.showModal();pickerSearch.focus();return;}
+ const go=e.target.closest('[data-jump]');
+ if(go){const v=views[+go.dataset.jump];v.el.focus({preventScroll:true});v.el.scrollIntoView({behavior:motionReduced()?'auto':'smooth',block:'start'});}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeJunction()});
+document.querySelectorAll('.language a:not([aria-current])').forEach(a=>a.addEventListener('click',(event)=>{
+ if(event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+ event.preventDefault();
+ const data={tree,dominance,mode:wantedMode,selected,fillProgress,showLabels,showVariants,showAtlasBranches,fusedSaved,axes,rotate:document.getElementById('dragToggle').checked,views:views.map(({a,b,zoom,px,py,pan})=>({a,b,zoom,px,py,pan})),gfx:[...["gfxOrientation","gfxIntervals","gfxHeart"].map(id=>document.getElementById(id).checked)],target:a.getAttribute('href')};
+ try{sessionStorage.setItem('atlas.language-transfer',JSON.stringify(data));localStorage.setItem('atlas.language',a.lang)}catch{}
+ location.assign(a.getAttribute('href')+location.search);
+}));
+document.getElementById('languageSelect').onchange=e=>{const link=[...document.querySelectorAll('.language a')].find(a=>a.getAttribute('href')===e.target.value);if(link&&!link.hasAttribute('aria-current'))link.click()};
+let carried=null;
+try{
+ const data=JSON.parse(sessionStorage.getItem('atlas.language-transfer'));
+ if(data&&data.target===(document.documentElement.lang==='en'?'en.html':'index.html')){
+   carried=data;sessionStorage.removeItem('atlas.language-transfer');
+ }
+}catch{}
+if(carried){
+ if(Array.isArray(carried.gfx))["gfxOrientation","gfxIntervals","gfxHeart"].forEach((id,i)=>document.getElementById(id).checked=!!carried.gfx[i]);
+ showVariants=Boolean(carried.showVariants);showLabels=Boolean(carried.showLabels);showAtlasBranches=Boolean(carried.showAtlasBranches);axes=Boolean(carried.axes);
+ for(const [id,val] of Object.entries({labels:showLabels,variants:showVariants,atlasBranches:showAtlasBranches,axisToggle:axes,dragToggle:carried.rotate}))document.getElementById(id).checked=val;
+ setDominance(carried.dominance);setTree(carried.tree,true);
+ if(Array.isArray(carried.views))views.forEach((v,i)=>{
+  const x=carried.views[i];if(!x||![x.a,x.b,x.zoom,x.px,x.py].every(Number.isFinite))return;
+  Object.assign(v,{a:clamp(x.a,-90,90),b:clamp(x.b,-45,45),zoom:clamp(x.zoom,.65,3),px:x.px,py:x.py,pan:x.pan&&x.zoom>1});syncGesture(v)
+ });
+ selected=active().some(s=>s.id===carried.selected)?carried.selected:null;
+ if(carried.mode==='fused'&&typeof carried.fusedSaved==='boolean')showAtlasBranches=carried.fusedSaved;
+ setMode(carried.mode==='angio'?'angio':'fused');setFill(carried.fillProgress??1);
+}else{setDominance('right');setTree('RCA',true);setMode('fused')}
+setTheme(document.documentElement.dataset.theme);
+document.querySelectorAll('.glossary-filter').forEach(input=>{
+ const box=input.closest('details'), entries=[...box.querySelectorAll('[data-term],.glossary-list li,.glossary-list tr:not(:has(th))')];
+ input.oninput=()=>{
+  const q=input.value.trim().toLocaleLowerCase();
+  entries.forEach(e=>e.hidden=!(e.textContent+' '+(e.dataset.term||'')).toLocaleLowerCase().includes(q));
+  box.querySelectorAll('.glossary-group').forEach(g=>g.hidden=!Array.from(g.querySelectorAll('[data-term]')).some(x=>!x.hidden));
+  const empty=box.querySelector('.glossary-empty');if(empty)empty.hidden=entries.some(e=>!e.hidden);
+ };
+});
+// The simplified interface does not load the legacy Three.js tube renderer.
 if(typeof window.addEventListener==='function')window.addEventListener('pageshow',()=>{document.getElementById('atlasBranches').checked=showAtlasBranches;updateCompositeWarning();updateList();renderAll()});
 </script></body></html>
