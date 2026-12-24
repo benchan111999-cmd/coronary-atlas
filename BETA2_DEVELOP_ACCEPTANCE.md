@@ -18,3 +18,9 @@ The owner selected the B+ compact toolbar and approved integration into `develop
 - CAG angles are uncalibrated; regional supply, segment intervals and branches are teaching approximations. No clinical diagnosis, measurement, patient-specific view selection or PCI planning.
 
 Prior accepted release: [Beta.1](BETA1_RELEASE_ACCEPTANCE.md).
+
+## Brand integration and narrow phone review — 2026-12-24
+- Approved `Coronary_Atlas.svg` added to bilingual headers and used as SVG favicon by commit `77ce2259b1e79cac4e24d36ae3944d4b784c9eb9`. The SVG is self-contained, has no scripts/external references, and is preserved unchanged.
+- Chromium at 390×730 (zh and en), 320×640 (en) and 1363×936 (en): artwork loaded, valid favicon reference, theme toggle, readable header and no horizontal overflow. At 320px the inline action labels crowded; stack icon over text at <=350px and hide the nonessential English edition subtitle, reducing tested header height from 110 to 68 CSS px. All four actions remain 44px high.
+- Re-tested co-dominance/BOTH/dLCx, A unchanged (LAO 45°/0°), B RAO 28°/CAU 30° with 3× zoom, exit/re-enter compare and paused contrast → full anatomy on mode change in both languages and narrow English layout. Language switch retains angles, selection and theme; desktop left-dominance L-PDA selection passed. No app-origin warning or error in mobile console check.
+- Known limit: on a 320×640 viewport with all coronary branches labelled simultaneously, the two small projections may have overlapping labels; use individual territory, zoom/pan or turn labels off in Options. New iPhone Safari/hardware WebGL and actual browser-tab favicon rendering remain unverified. This is not a clinical validation or release to main.

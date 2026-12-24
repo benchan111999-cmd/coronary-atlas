@@ -27,3 +27,20 @@
   .app-header .atlas-brand h1{font-size:17px}
   html[lang=en] .app-header .atlas-brand h1{font-size:16px}
 }
+
+/* Narrow phone widths: preserve the two header controls and four 44px actions
+   without crowding the full English title or overlapping toolbar labels. */
+@media(max-width:350px){
+  html[lang=en] .app-header .atlas-brand .eyebrow{display:none}
+  .compact-actions>button,.compact-actions #displayOptions summary{
+    flex-direction:column;
+    gap:2px;
+    padding:3px 2px;
+    line-height:1.1;
+  }
+  .compact-actions>button::before,.compact-actions #displayOptions summary::before{
+    width:15px;
+    height:15px;
+    flex-basis:15px;
+  }
+}
