@@ -1,6 +1,6 @@
 # Coronary Angiography Atlas | 冠狀動脈造影圖譜
 
-**Henry HUNG, RN · v0.3.0-beta.2 candidate (develop) · 2026**
+**Henry HUNG, RN · v0.3.0-beta.2 · Clinical Education Edition · 2026**
 
 A bilingual Clinical Education Edition for supervised CCL nurse and trainee learning. / 供心導管室護士及學員在督導下使用的雙語教學 Beta 版。
 
@@ -10,15 +10,15 @@ A bilingual Clinical Education Edition for supervised CCL nurse and trainee lear
 
 - Dual projections with independent RAO/LAO and cranial/caudal controls / 雙畫面獨立投照角度。
 - Synchronized segment selection and moving labels / 同步血管選擇及動態標籤。
-- Canvas offline projection and optional Three.js WebGL rendering / 離線投影及選用 WebGL。
+- Fixed-fusion WebGL rendering with Canvas fallback and offline angiographic schematic / 固定融合 WebGL、Canvas 後備及離線造影示意。
 - Fixed fused lumen with continuous surface filling and junction candidates / 固定融合管腔、連續充填及分叉候選。
 - Separate historical GLB models and sampled centreline JSON / 歷史模型及中心線數據。
-- Compact bilingual toolbar, light/dark theme, segment-coloured fused lumen, angiographic filling, 3× zoom and dual-projection compare workspace. / 精簡雙語工具列、明暗模式、分段色彩融合管腔、造影充填、3 倍放大及雙窗比較。
-- Shared segment selection, colour-matched route and legend, schematic C-arm orientation, and optional separate heart atlas (not registered to the roadmap). / 同步血管選取、同色路徑與圖例、C-arm 方向示意及獨立心臟參考（未與主圖配準）。
+- Compact bilingual toolbar, light/dark theme, segment-coloured fused lumen, angiographic filling, 3× zoom and full-screen dual-projection compare workspace. / 精簡雙語工具列、明暗模式、分段色彩融合管腔、造影充填、3 倍放大及雙窗比較。
+- Grouped segment selection (no search required), synchronized selection focus, one shared vessel information/route/legend card, model projected-length comparison, head-side sagittal C-arm orientation, and optional separate heart atlas (not registered to the roadmap). / 分組選段、同步選段焦點、共用血管資料／路徑／圖例、模型投影長度比較、頭側 C-arm 示意及獨立心臟參考（未與主圖配準）。
 
 ## Deployment / 發佈
 
-Upload the contents of this release directory (not the enclosing directory) to the root of the `main` branch. In Settings → Pages, select Deploy from a branch → main → /(root) → Save. The intended address is https://benchan111999-cmd.github.io/coronary-atlas/ . Open index.html locally for a preview; English is en.html. Switching languages resets view settings.
+Upload the contents of this release directory (not the enclosing directory) to the root of the `main` branch. In Settings → Pages, select Deploy from a branch → main → /(root) → Save. The intended address is https://benchan111999-cmd.github.io/coronary-atlas/ . Open index.html locally for a preview; English is en.html. Switching languages in the same tab preserves dominance, scope, mode, selection, theme and projection/zoom/pan settings; the full-screen compare dialog itself is not preserved. / 同一分頁切換語言會保留主要操作狀態，但不保留全屏比較視窗的開啟狀態。
 
 ## Data and limitations / 數據與限制
 

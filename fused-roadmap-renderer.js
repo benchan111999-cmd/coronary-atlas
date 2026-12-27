@@ -2,7 +2,7 @@
 window.createAtlasFusion = function (D) {
 const cache=new Map();
 const vs=`attribute vec3 p;attribute vec3 n;attribute float id;attribute float travel;attribute float pickid;uniform vec3 R,U,F;uniform vec2 offset;uniform vec2 aspect;varying vec3 N;varying float I,T,P;void main(){vec3 q=p;gl_Position=vec4((dot(q,R)-offset.x)*aspect.x,(dot(q,U)-offset.y)*aspect.y,-dot(q,F)/250.,1.);N=vec3(dot(n,R),dot(n,U),-dot(n,F));I=id;T=travel;P=pickid;}`;
-const fs=`precision mediump float;varying vec3 N;varying float I,T,P;uniform float selected,progress,pick;uniform vec3 base,backdrop;uniform sampler2D palette;void main(){if(T>progress+0.00001)discard;if(pick>0.5){gl_FragColor=vec4(P/255.0,0.,0.,1.);return;}vec4 swatch=texture2D(palette,vec2((floor(I+.5)+.5)/256.,.5));vec3 col=mix(base,swatch.rgb,swatch.a);bool isSelected=selected>0.5&&abs(I-selected)<0.4;float shade=.55+.45*max(0.,dot(normalize(N),normalize(vec3(-.4,.6,-1.))));vec3 lit=col*shade;if(selected>0.5&&!isSelected)lit=mix(backdrop,lit,.65);gl_FragColor=vec4(lit,1.);}`;
+const fs=`precision mediump float;varying vec3 N;varying float I,T,P;uniform float selected,progress,pick;uniform vec3 base,backdrop;uniform sampler2D palette;void main(){if(T>progress+0.00001)discard;if(pick>0.5){gl_FragColor=vec4(P/255.0,0.,0.,1.);return;}vec4 swatch=texture2D(palette,vec2((floor(I+.5)+.5)/256.,.5));vec3 col=mix(base,swatch.rgb,swatch.a);bool isSelected=selected>0.5&&abs(I-selected)<0.4;float shade=.55+.45*max(0.,dot(normalize(N),normalize(vec3(-.4,.6,-1.))));vec3 lit=col*shade;if(selected>0.5){if(isSelected){float focusShade=.78+.22*max(0.,dot(normalize(N),normalize(vec3(-.4,.6,-1.))));lit=col*focusShade;if(backdrop.r<.5)lit=mix(lit,vec3(1.),.10);}else{float grey=dot(lit,vec3(.2126,.7152,.0722));lit=mix(backdrop,mix(lit,vec3(grey),.82),.39);}}gl_FragColor=vec4(lit,1.);}`;
 function bytes(s){let t=atob(s),a=new Uint8Array(t.length);for(let i=0;i<t.length;i++)a[i]=t.charCodeAt(i);return a.buffer}
 function unpack(k){if(cache.has(k))return cache.get(k);let m=D.meshes[k],p=new Float32Array(bytes(m.v)),n=new Float32Array(bytes(m.n)),f=new Uint32Array(bytes(m.f)),id=new Uint8Array(bytes(m.id)),t=new Float32Array(bytes(m.t)),pk=new Uint8Array(bytes(m.pick)),buf=new Float32Array(f.length*9);for(let i=0;i<f.length;i++){let v=f[i]*3,b=i*9,j=Math.floor(i/3);buf.set(p.subarray(v,v+3),b);buf.set(n.subarray(v,v+3),b+3);buf[b+6]=id[j];buf[b+7]=t[f[i]];buf[b+8]=pk[j]}let out={buf,count:f.length};cache.set(k,out);return out}
 function shader(gl,t,s){let x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(x));return x}
@@ -55,11 +55,11 @@ function draw2d(v,{f,ids,progress,chosen,swatches,background}){
  if(resized){c.width=w;c.height=h}
  if(v.projectionKey!==key){
   const light=[0,1,2].map(i=>(-.4*f.b.right[i]+.6*f.b.up[i]+f.b.eye[i])/Math.sqrt(1.52)), faces=[];
-  const shadeColor=(rgb,shade,alpha=1)=>'rgb('+rgb.map((x,i)=>Math.round(alpha*shade*x+(1-alpha)*background[i])).join(',')+')';
+  const shadeColor=(rgb,shade,kind='normal')=>{let lit=rgb.map(x=>x*shade);if(kind==='dim'){const grey=.2126*lit[0]+.7152*lit[1]+.0722*lit[2];lit=lit.map((x,i)=>.39*(.18*x+.82*grey)+.61*background[i]);}else if(kind==='selected'){const focusShade=.78+.22*(shade-.55)/.45;lit=rgb.map(x=>x*focusShade);if(background[0]<128)lit=lit.map(x=>.9*x+25.5)}return 'rgb('+lit.map(Math.round).join(',')+')'};
   for(const k of ids){const z=unpack(k).buf,base=k.startsWith('RCA')?RCA:LCA;
    for(let i=0;i<z.length;i+=27){const t=[];let l=0;for(let j=0;j<3;j++){const q=i+j*9;t.push([...f.project([z[q],z[q+1],z[q+2]]),z[q+7]]);l+=z[q+3]*light[0]+z[q+4]*light[1]+z[q+5]*light[2]}
     const shade=.55+.45*Math.max(0,l/3),depth=(t[0][2]+t[1][2]+t[2][2])/3;
-    const id=z[i+6],tint=swatches.rgb[id]||base;faces.push({t,depth,id,code:z[i+8],min:Math.min(t[0][3],t[1][3],t[2][3]),max:Math.max(t[0][3],t[1][3],t[2][3]),normal:shadeColor(tint,shade),dim:shadeColor(tint,shade,.65),selected:shadeColor(tint,shade)});
+    const id=z[i+6],tint=swatches.rgb[id]||base;faces.push({t,depth,id,code:z[i+8],min:Math.min(t[0][3],t[1][3],t[2][3]),max:Math.max(t[0][3],t[1][3],t[2][3]),normal:shadeColor(tint,shade),dim:shadeColor(tint,shade,'dim'),selected:shadeColor(tint,shade,'selected')});
    }
   }
   faces.sort((a,b)=>a.depth-b.depth);v.projectionFaces=faces;v.projectionKey=key;v.paintKey=null;

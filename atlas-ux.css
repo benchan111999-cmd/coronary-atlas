@@ -1,0 +1,65 @@
+/* Shared learning context and segment selection: preserve the two model canvases. */
+.dominance-context{display:flex;align-items:center;flex-wrap:wrap;gap:3px 8px;max-width:720px}
+.dominance-context #dominanceNote{margin:3px 0}
+#dominanceJump{font-size:12px;min-height:36px;padding:4px 9px}
+#dominanceJump[hidden],#clearSegment[hidden]{display:none!important}
+.shared-vessel{padding:10px;min-width:0}
+.current-head{display:flex;justify-content:space-between;gap:5px;align-items:center}
+.current-head h2{margin:0;font-size:15px}
+.current-head button{min-height:40px;font-size:12px;padding:4px 8px}
+.shared-vessel .details{display:grid;gap:5px;min-height:0;margin:8px 0;padding:0;border:0;line-height:1.4}
+.shared-vessel .details p{font-size:13px;margin:0;overflow-wrap:anywhere}
+.shared-vessel .details small{font-size:12px;color:var(--muted);line-height:1.35}
+.shared-vessel .details small a{color:var(--accent);margin-inline-start:4px}
+.current-name{display:block;border-left:4px solid var(--seg);padding-left:7px;font-size:15px;overflow-wrap:anywhere}
+#sharedLearning .view-learning summary{padding-inline:0}
+#sharedLearning .gfx-aids{padding:0}
+#sharedLearning .gfx-piece{padding-inline:2px;font-size:11px}
+#sharedLearning .gfx-path,.shared-vessel .gfx-legend{padding-block:6px}
+#sharedLearning .gfx-path-node{padding-inline:6px}
+.shared-extra{margin-top:7px;border-top:1px solid var(--line)}
+.shared-extra summary{cursor:pointer;color:var(--muted);font-size:12px;min-height:40px;display:flex;align-items:center}
+.shared-extra button{font-size:12px;width:100%}
+#vesselPicker{width:min(520px,calc(100vw - 20px));max-height:min(80dvh,700px);overflow:auto;overscroll-behavior:contain}
+#vesselPicker .picker-title{position:sticky;top:-12px;padding:4px 0;background:var(--panel);z-index:2}
+.picker-hint{font-size:13px;margin:3px 0 8px;color:var(--muted);line-height:1.4}
+#pickerScope{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:0 0 8px}
+#pickerScope button{min-height:44px;font-size:13px}
+#pickerScope [aria-pressed=true]{border-color:var(--accent);color:var(--accent);font-weight:700}
+#pickerList{display:grid;gap:7px}
+.picker-family{min-width:0}
+.picker-family h3{font-size:12px;color:var(--muted);font-weight:700;margin:2px 0 3px}
+.picker-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.picker-grid button{min-width:0;min-height:44px;padding:5px 3px;white-space:nowrap;font-size:13px}
+.picker-grid button[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:-2px}
+#pickerClear{margin-top:9px;width:100%;min-height:44px}
+#pickerClear:disabled{opacity:.55}
+.view .qa-metric{border:0;border-top:1px solid var(--line);padding:5px 9px;background:var(--panel);font-size:12px;line-height:1.4;min-height:26px;color:var(--ink)}
+#compareViews .view{grid-template-rows:auto minmax(0,1fr) auto}
+#compareViews .qa-metric{font-size:12px;min-height:24px;padding:4px 6px;border-top:1px solid var(--line);white-space:normal}
+.view-compare-link{display:none}
+#compareDock .view-compare-link{display:none!important}
+@media(max-width:670px){
+ .view-compare-link{display:inline-flex;align-items:center;justify-content:center}
+ .view-actions{display:flex;flex-wrap:wrap;gap:4px}
+ .view-actions button{flex:1 1 auto;min-height:44px;padding-inline:6px}
+ .shared-vessel .shared-extra button{width:auto}
+ .dominance-context #dominanceJump{min-height:40px}
+}
+@media(max-width:390px){
+ .compact-actions>button,.compact-actions #displayOptions summary{font-size:11px;padding-inline:3px;gap:3px}
+ .view .qa-metric{font-size:11px}
+ .picker-grid button{font-size:12px}
+}
+/* The old flat picker was a three-column grid; groups now each occupy a full row. */
+#pickerList{grid-template-columns:minmax(0,1fr)}
+#pickerScope [aria-pressed=true]{background:var(--accent);color:var(--panel)}
+.picker-grid [aria-pressed=true]{background:var(--control);color:var(--ink);outline:2px solid var(--accent)}
+.view-info{min-width:0;background:var(--panel)}
+.view-info .note{padding:4px 9px 6px;margin:0;font-size:12px;min-height:0!important;line-height:1.35;color:var(--muted)}
+#compareViews .view-info .note{font-size:11px;padding:2px 6px 4px;min-height:0}
+#compareViews .view-info .qa-metric{font-weight:650}
+#compareViews .view-info .current-jump{display:none}
+.current-jump{display:none}
+@media(max-width:670px){.current-jump:not([hidden]){display:inline-flex;align-items:center;min-height:44px;font-size:12px;padding:4px 8px;margin:0 7px 4px}}
+@media(max-width:390px){#compareViews .view-info .note{font-size:10px;line-height:1.2}}

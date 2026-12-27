@@ -1,10 +1,12 @@
 # Changelog
 
-## v0.3.0-beta.2 candidate — 2026-12-24 (develop only)
-- Owner-selected B+ compact responsive toolbar; bilingual controls and theme switch; three separate dominance, vessel scope and display groups; contrast filling, searchable vessel picker and settings.
-- Segment-coloured fixed fused lumen, consistent arterial-family palette, route/legend matching and fine segment boundaries; 3× zoom and pan, two independent projection angles, full-screen compare with tap-to-select active view.
-- C-arm orientation schematic and optional independent BodyParts3D reference, not geometrically registered to the coronary roadmap.
-- Geometry and all 18 fixed fusion transport chunks unchanged from Beta.1; renderer changes presentation only. Preserve prior clinical limitations and attribution. No main or tag release.
+## v0.3.0-beta.2 — 2026-12-27 | Clinical Education Edition
+- Owner-selected B+ compact responsive toolbar, bilingual controls, theme toggle, three separate dominance/scope/display groups, contrast filling, and grouped segment selection without search.
+- Synchronized selection emphasis: selected vessel remains identifiable in its assigned color with brighter lighting; non-selected vessels are desaturated and reduced in contrast. Clearing selection restores the original palette.
+- Shared vessel information card with typical territory/variation caveat, path and color-matched legend (replacing redundant selectors); full-screen dual projection retains per-view model projected-length ratio and teaching notes. 3× zoom/pan, keyboard focus and semantic slider angles retained.
+- Corrected sagittal C-arm schematic to head-side support and stationary supine patient/table. Retain separate optional BodyParts3D reference, not geometrically registered to the coronary roadmap.
+- Approved SVG logo and responsive header; 6.2 Astra (high) independent UX review and desktop/narrow Chrome functional regression. Owner approved committing and merging on 2026-12-27; no general clinical validation or exact acute/patient-specific measurement claim.
+- Fixed lumen geometry, all 18 fusion transport chunks, source model and segment palette are unchanged. Renderer and UI presentation only. Detailed review: [Beta.2 acceptance](BETA2_DEVELOP_ACCEPTANCE.md).
 
 ## v0.3.0-beta.1 — 2026-12-15 | Clinical Education Edition
 - Approved RC Rev.1 at 2f519b670abd25e01c45a51fe11738adb9767cf8 for supervised CCL coronary anatomy and projection education.
