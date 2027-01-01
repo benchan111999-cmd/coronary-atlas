@@ -28,7 +28,9 @@ Yang X, Zhang J, Song Y et al. *Nature Communications* 16, 10616 (2025). https:/
 
 ## Attribution / 授權
 
-See [NOTICE](NOTICE.txt) and [third-party Apache 2.0 licence](THIRD_PARTY_LICENSE.txt). Original atlas contributions have no newly selected open-source licence.
+Original project software: [Apache-2.0](LICENSE). Original instructional text, diagrams and exercises: [CC BY-SA 4.0](LICENSE-CONTENT). These grants apply only to material the contributors may license. Project branding/logo is excluded. Embedded or combined third-party data retain their source-specific terms; see [NOTICE](NOTICE.txt) and [third-party Apache 2.0 licence](THIRD_PARTY_LICENSE.txt).
+
+直接來源 BodyParts3D 4.0 的 22 個 OBJ 已核對，官方授權為 CC BY 4.0；GraftViewer 衍生的 AM／歷史參考曲線及相關改編保留 CC BY-SA 2.1 Japan。見 [來源核對表](BODY_PARTS3D_SOURCE_AUDIT.csv) 及 [NOTICE](NOTICE.txt)。原創程式採 Apache-2.0，原創教學內容採 CC BY-SA 4.0，品牌除外。第三方資料、原始影像及研究數據不受此新授權覆蓋。 Existing per-file legacy licence fields remain historical source-provenance evidence; the updated NOTICE distinguishes the direct official grant from independent adaptations. The educational disclaimer is unchanged.
 
 ## Files
 
@@ -112,5 +114,5 @@ The native and landmark pages are developer evidence tools only, not alternate l
 
 Earlier alpha checkpoints below/above are historical, not current education-release gates. See [education review](EDUCATION_BETA_REVIEW.md) and [release acceptance](BETA1_RELEASE_ACCEPTANCE.md).
 
-## Beta.2 candidate (develop only) — 2026-12-24
-The owner selected the compact B+ interface for integration into develop. Public main remains Beta.1 until separately approved. See [candidate acceptance and limitations](BETA2_DEVELOP_ACCEPTANCE.md).
+## Beta.2 candidate history — 2026-12-24
+The owner selected the compact B+ interface for integration into develop; Beta.2 was subsequently approved and merged to main on 2026-12-27. See [candidate acceptance and limitations](BETA2_DEVELOP_ACCEPTANCE.md).

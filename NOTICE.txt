@@ -1,29 +1,47 @@
-Coronary Angiography Atlas v0.1.0 — Henry HUNG, RN
+PROJECT LICENSING / 項目授權 (2027-01-02 HKT)
+Original project software contributions, to the extent the contributors are entitled to license them, are under Apache License 2.0 (LICENSE).
+Original educational prose, instructional illustrations and exercises are under CC BY-SA 4.0 (LICENSE-CONTENT; https://creativecommons.org/licenses/by-sa/4.0/).
+The original code and educational-content licences do not replace third-party rights; embedded data and combined files retain the applicable component licences. No grant is made over third-party source material, research images, external references, names or marks not owned or controlled by project contributors.
+Project names/logos/branding are excluded from the project licence grants; rights reserved to their respective owners. No endorsement by hospitals, manufacturers or source authors is implied.
+No warranty is offered. Educational use only: not validated for clinical diagnosis, patient-specific measurement, clinical projection selection, dose or collision prediction, or PCI planning.
 
-Third-party source: PS-CTA-Plaque-Atlas, MEI243
-https://github.com/MEI243/PS-CTA-Plaque-Atlas
+CORONARY ANGIOGRAPHY ATLAS
+Project attribution: Henry HUNG, RN (original project, 2026–2027).
+
+1. PS-CTA-Plaque-Atlas, MEI243
 Copyright (c) 2024, Shanghai United Imaging Healthcare Technology Co., Ltd.
-Apache License 2.0; full text in THIRD_PARTY_LICENSE.txt.
+https://github.com/MEI243/PS-CTA-Plaque-Atlas
+Apache License 2.0; retain the full original THIRD_PARTY_LICENSE.txt.
+Yang X, Zhang J, Song Y et al. Nat Commun 16, 10616 (2025). https://doi.org/10.1038/s41467-025-64940-8
+Source: sample_data/average_shape_results/mean_TREE_shapes.json and TREE_concat_pts.json.
+Adaptations: sampled and rounded cohort-mean coordinates, retained junction references, approximate splits and radii, assumed orientation, representative variants and GLB/fused educational meshes. Not original research outputs; no individual patient records in the teaching model. Apache 2.0 rights and notices preserved for source and relevant adapted components (centerlines.json, index.html, en.html, GLBs, derived model/mesh assets).
 
-Yang X, Zhang J, Song Y et al. Nat Commun 16, 10616 (2025).
-https://doi.org/10.1038/s41467-025-64940-8
-Data source: sample_data/average_shape_results/mean_TREE_shapes.json
-Junction reference: sample_data/average_shape_results/TREE_concat_pts.json
-Adaptations: sampled and rounded cohort mean coordinates to two decimals; retained junctions; used approximate segment splits, assumed LPS orientation and illustrative radii; generated independent GLB tube meshes and interactive projection pages. These are modified data/derived models, not the original research outputs. No individual patient records included.
-Affected files: centerlines.json, index.html, en.html, coronary_mean_right_supply.glb, coronary_mean_all_variants.glb.
+2. BodyParts3D direct OBJ sources — CC BY 4.0
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+https://creativecommons.org/licenses/by/4.0/ (local copy: LICENSES/CC-BY-4.0.txt)
+Official 2026-11-26 clarification: https://dbarchive.biosciencedbc.jp/update_histories/180
+Official archive: https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip
+Original mirror: https://github.com/jixiangying/anatomy/tree/main/isa_BP3D_4.0_obj_99
+Verification 2027-01-02 HKT: 22 source OBJ files retrieved from official archive by HTTP byte ranges (ZIP entries CRC verified). All 22 mirror Git blob SHAs match the recorded Atlas source SHAs; all 22 match official OBJ bytes exactly after removal of OBJ comment lines only. 46,608 raw vertices and 82,836 faces; only the legacy licence/header comments differ. See BODY_PARTS3D_SOURCE_AUDIT.csv for each SHA-256 and Git blob SHA. This is source identity verification, not clinical validation or a full archive download.
+Vessels: FJ2737, FJ2631, FJ2649, FJ2723, FJ2692, FJ2642, FJ2635, FJ2670, FJ2671, FJ2672 (native acute marginal surface), FJ2714, FJ2734, FJ2733, FJ2732, FJ2735, FJ2736.
+Cardiac structures: FJ2422, FJ2423, FJ3413, FJ2428, FJ2438, FJ2439.
+Adaptations: welding, approximate centreline extraction and fitting, rounding, coordinate transforms, preview simplification and composite educational display. Directly sourced parts of native-coronary.json, native-heart.json, anatomy-reference.json, side-branches.json, refined-side-branches.json, landmark-mapping.json, associated HTML and derivative meshes retain BodyParts3D attribution under CC BY 4.0; historical provenance records may still quote the original OBJ's CC BY-SA 2.1 Japan header. The updated official source grant covers the verified direct OBJ data, not independent third-party adaptations.
 
-Three.js r160 is loaded from jsDelivr at runtime, not bundled. MIT license: https://github.com/mrdoob/three.js/blob/r160/LICENSE
+3. GraftViewer derived geometry — CC BY-SA 2.1 Japan
+BodyParts3D, © The Database Center for Life Science; derived centrelines by Sam Heuts, GraftViewer.
+https://github.com/samuelheuts/GraftViewer
+https://github.com/samuelheuts/GraftViewer/blob/main/LICENSE.md
+https://creativecommons.org/licenses/by-sa/2.1/jp/ (legal code: https://creativecommons.org/licenses/by-sa/2.1/jp/legalcode)
+Historical source blob: d1b69c32f920b7cc372da3e58bd931bab8dc8fa7.
+The main Atlas historical source AM centreline (56 coordinate triples and 56 radii) matches the GraftViewer source blob exactly in the stored donor record. Changes: approximate similarity placement, reorientation, illustrative radii, subsequent representative reconstruction and fused teaching surface. Retain the GraftViewer attribution and CC BY-SA 2.1 JP terms for that source and its adaptations, including embedded records, AM-containing derived surfaces as applicable, and historical bodyparts3d_rca_reference.json / side-branches.html (RCA, AM, PDA and PL reference records).
+A later direct-source BodyParts3D CC BY 4.0 grant does not relicense GraftViewer's independently processed data. Do not treat whole combined/fused assets as Apache-only or apply restrictions that override either source's terms. All mixed model distributions must retain both relevant source notices and the ShareAlike condition for the GraftViewer-derived adaptation. Geometry unchanged by the licensing update.
+No GraftViewer application code is claimed as original project code; if separately reused, GraftViewer code is MIT and requires its own notice.
 
-No blanket open-source licence is assigned to the original atlas contributions by this notice. Upstream rights and conditions remain intact.
+4. Three.js r160
+Copyright © three.js authors. MIT licence, dynamically loaded by historical/native views.
+https://github.com/mrdoob/three.js/blob/r160/LICENSE (local copy: LICENSES/THREE-R160-MIT.txt).
+The simplified current learner renderer may use Canvas; this notice is retained for referenced legacy/native code.
 
-Additional BodyParts3D 4.0 branch geometry (Conus*, RV1*, S1*, S2*) extracted from FJ2670, FJ2671, FJ2734, FJ2733 OBJ files via https://github.com/jixiangying/anatomy ; BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japan https://creativecommons.org/licenses/by-sa/2.1/jp/ . Adapted coordinates and embedded records retain the same license. See SIDE_BRANCHES.md and side-branches.json for provenance and fitting. Not patient-specific measurements.
-
-PS1* and PS2*: derived from BodyParts3D 4.0 OBJ FJ2735 and FJ2736, donor parent FJ2692, via https://github.com/jixiangying/anatomy . BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japan; adapted geometry and embedded records retain the same license. See POSTERIOR_SEPTALS.md.
-
-S3*: BodyParts3D 4.0 FJ2732, via https://github.com/jixiangying/anatomy ; BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japan; adapted geometry and embedded records retain same license. See ADDITIONAL_SEPTALS.md.
-
-Anatomical reference meshes FJ2422/FJ2423/FJ3413 and donor-derived landmark curves from BodyParts3D 4.0, © The Database Center for Life Science, CC BY-SA 2.1 Japan, via https://github.com/jixiangying/anatomy . Modified geometry retains same license; see ANATOMICAL_REFERENCE.md and anatomy-reference.json. Not matched patient anatomy.
-
-Ventricular/atrial walls FJ2428, FJ2438, FJ2439: BodyParts3D 4.0 © The Database Center for Life Science, CC BY-SA 2.1 Japan, via https://github.com/jixiangying/anatomy . Adapted meshes retain same license. See MYOCARDIAL_REFERENCE.md.
-
-Native module: BodyParts3D 4.0 coronary and cardiac surface meshes, © The Database Center for Life Science, legacy CC BY-SA 2.1 Japan per source OBJ; current archive terms at https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html . Source mirror https://github.com/jixiangying/anatomy . Modified geometry retains legacy attribution and share-alike terms. See NATIVE_ANATOMY.md, native-coronary.json, native-heart.json.
+5. Research and clinical sources
+Historical reports and citations are not blanket grants to redistribute underlying CCTA, third-party figures or externally licensed data (including ImageCAS-X, STACOM or ASOCA). Consult each upstream licence. No claim of same-case or clinical validation is made. 
